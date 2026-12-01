@@ -1,0 +1,8 @@
+# Archivos compilados y temporales
+*.pdf
+*.html
+*.docx
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

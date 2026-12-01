@@ -1,0 +1,45 @@
+= Proyecto PGPI: [Nombre del Proyecto]
+:toc: left
+:toclevels: 2
+:icons: font
+
+== Información del Grupo
+* **Asignatura:** Planificación y Gestión de Proyectos Informáticos (Curso 2026-2027)
+* **Grupo:** Grupo XX
+* **Fecha límite de propuesta de título:** 30 de octubre de 2026
+
+[cols="2,2,3", options="header"]
+|===
+| Nombre y Apellidos | Usuario GitHub | Roles principales desempeñados
+| Estudiante 1 | @usuario1 | Jefe de Proyecto / Arquitecto
+| Estudiante 2 | @usuario2 | Patrocinador / Analista Funcional
+| Estudiante 3 | @usuario3 | Director Funcional (Cliente) / QA
+| Estudiante 4 | @usuario4 | Responsable de Riesgos / Desarrollo
+|===
+
+== Resumen del Proyecto
+[Breve descripción en 4-5 líneas del problema de negocio u oportunidad que resuelve el sistema informático.]
+
+== Normas de Trabajo y Flujo en GitHub
+* **Composición y Temática:** Grupos de 3 a 4 estudiantes sobre un proyecto de naturaleza informática o TIC (interno o contratado a proveedor externo).
+* **Rotación de Roles:** Todos los miembros del equipo deben participar en la redacción y desempeñar los distintos roles del ciclo de vida (Alta Dirección/Patrocinador, Cliente/Director Funcional, Gerente/Jefe de Proyecto, Arquitecto/Analista y Equipo Técnico).
+* **Trazabilidad:**
+  . Los objetivos de negocio del *Mandato* deben trasladarse a los requisitos de la *Definición (RFP)* y encontrar respuesta exacta (*match*) en la *Propuesta*.
+  . La *Planificación Detallada* desglosará los hitos en actividades y tareas (WBS), aplicando un factor de productividad máximo del **85%** (15% margen para imponderables).
+  . Los informes de *Seguimiento Exitoso* y *Seguimiento Fallido* representan dos evoluciones alternativas sobre la misma línea base de planificación.
+* **Control de Versiones:**
+  * Prohibido hacer `push` directo a `main`. Trabajar mediante ramas (`feature/mandato`, `feature/planificacion`, etc.) y *Pull Requests* revisadas por al menos un compañero.
+  * Usar mensajes de commit descriptivos indicando documento y rol (ej. `docs(planificacion): añade matriz WBS y camino crítico`).
+
+== Índice de Entregables del Ciclo de Vida
+. link:docs/01-aprobacion/01-mandato-proyecto.adoc[01. Mandato del Proyecto (Fase 1: Aprobación)]
+. link:docs/02-definicion/02-definicion-proyecto-rfp.adoc[02. Definición del Proyecto / Call for Proposals (Fase 2: Definición)]
+. link:docs/02-definicion/03-propuesta-oferta.adoc[03. Propuesta en Respuesta a la RFP (Fase 2: Definición)]
+. link:docs/03-planificacion/04-planificacion-detallada.adoc[04. Planificación Detallada del Proyecto (Fase 3: Planificación)]
+. link:docs/04-ejecucion-seguimiento/05-seguimiento-exitoso.adoc[05. Informe de Seguimiento Exitoso (Fase 4: Ejecución)]
+. link:docs/04-ejecucion-seguimiento/06-seguimiento-fallido.adoc[06. Informe de Seguimiento Fallido (Fase 4: Ejecución)]
+. link:docs/05-cierre/07-cierre-proyecto.adoc[07. Informe de Cierre del Proyecto (Fase 5: Cierre)]
+
+=== Documentación Auxiliar
+* link:docs/04-ejecucion-seguimiento/registro-cambios-issues.adoc[Registro Vivo de Solicitudes de Cambio (RFC) e Issues]
+* link:actas/acta-YYYY-MM-DD.adoc[Plantilla de Actas de Reunión]

@@ -1,0 +1,17 @@
+= Registro Vivo de Solicitudes de Cambio (RFC) e Issues
+:toc:
+:icons: font
+
+== Registro de Solicitudes de Cambio en el Alcance (RFC)
+[cols="1,3,1,2,2,2,1", options="header"]
+|===
+| Ref. | Título y Descripción | Urgencia / Prioridad | Solicitante y Fecha | Impacto (Tiempo / Esfuerzo / Coste) | Autorizador y Fecha | Estado
+| RFC-01 | [Descripción] | Media | [Nombre - Fecha] | [+8h / +400€] | [Patrocinador - Fecha] | Aprobado
+|===
+
+== Lista de Issues (Acontecimientos Imprevistos)
+[cols="1,3,2,1,2,3,2,1", options="header"]
+|===
+| ID | Descripción del Tema | Fecha Identif. | Impacto | Propietario | Acciones para Resolverlo | Fecha Límite | Estatus
+| ISS-01 | [Descripción] | [Fecha] | Medio | [Nombre] | [Acción] | [Fecha] | Cerrado
+|===

@@ -1,0 +1,68 @@
+= Informe de Cierre del Proyecto: [Nombre del Proyecto]
+:author: [Jefe de Proyecto]
+:revnumber: 1.0
+:revdate: {docdate}
+:toc:
+:sectnums:
+:icons: font
+
+== Parte I: Cierre Ordinario (Escenario Exitoso)
+
+=== 1. Etapa 1: Entrega y Aceptación Formal
+==== Verificación de Finalización y Pruebas
+* **Resumen de pruebas ejecutadas:** [Confirmación de superación de pruebas funcionales, de rendimiento, carga y aceptación con usuarios (UAT).]
+* **Acta de aceptación de entregables:** [Listado de todos los productos entregados y firmados por el cliente.]
+
+==== Índice de Documentación Entregada
+* **Documentación del Diseño del Sistema:** [Especificaciones, lógica de desarrollo, diagramas de arquitectura, juegos de pruebas y procedimientos manuales.]
+* **Documentación de Operaciones del Sistema:** [Requisitos de ejecución, secuencia de procesos, tiempos y distribución de resultados.]
+* **Documentación de Usuarios:** [Guías de entrada/validación de datos, interpretación de resultados y gestión de errores orientadas al periodo de adaptación.]
+
+==== Apoyo al Cliente y Plan de Mantenimiento
+* **Soporte post-implantación (Estabilización / Help Desk):** [Equipo asignado, canales de atención y duración del periodo de garantía/estabilización.]
+* **Plan de Mantenimiento:**
+  * *Mantenimiento del Sistema / HW / Comunicaciones:* [Tareas de tuning, actualizaciones y monitorización.]
+  * *Mantenimiento Correctivo:* [Flujo de resolución de defectos en producción y SLAs.]
+  * *Mantenimiento Adaptativo y Evolutivo (Perfectivo):* [Bolsa de horas o procedimiento para futuras mejoras fuera del alcance cerrado.]
+
+=== 2. Etapa 2: Evaluación del Proyecto y Gestión del Conocimiento
+==== Balance Final (Objetivos, Alcance, Tiempo y Coste)
+[cols="2,2,2,2", options="header"]
+|===
+| Dimensión | Planificado (Línea Base) | Resultado Real | Cumplimiento
+| Alcance | [100% requisitos RFP] | [100% entregados] | Cumplido
+| Plazo | [X meses (Fecha fin)] | [Fecha real entrega] | Cumplido
+| Coste | [XX.XXX €] | [XX.XXX €] | Cumplido
+| Calidad | [SLAs y criterios UAT] | [Validado por cliente] | Cumplido
+|===
+
+==== Evaluación de la Actuación del Equipo y Lecciones Aprendidas
+* **Valoración del equipo:** [Desempeño por roles, colaboración y áreas de mejora.]
+* **Lecciones aprendidas (Base de Datos de Conocimiento):**
+  * *Qué funcionó bien (Asegurar éxitos):* [Ej. Uso de prototipos tempranos redujo la resistencia al cambio.]
+  * *Qué debe evitarse en futuros proyectos:* [Ej. Dependencia crítica de un único interlocutor en el área de sistemas.]
+
+=== 3. Etapa 3: Plan de Seguimiento Post-Implantación (3-6 meses)
+[Indicadores para evaluar el éxito real del proyecto tras su puesta en marcha:]
+
+* **Resultados de Negocio:** [Medición de ahorros de costes tangibles, incremento de ingresos, ROI/VAN real vs. estimado e intangibles.]
+* **Resultados Operativos:** [Mejoras en eficacia y eficiencia de los procesos departamentales.]
+* **Resultados de Aceptación (Gestión del Cambio):**
+  * *Indicadores objetivos:* [% de usuarios activos, % de procesos tramitados por el nuevo sistema.]
+  * *Indicadores subjetivos:* [Encuestas de satisfacción y preferencia respecto al sistema anterior.]
+* **Resultados Técnicos:** [Tiempos de respuesta bajo carga real, estabilidad y escalabilidad.]
+
+---
+
+== Parte II: Protocolo de Cierre Abrupto (Análisis del Escenario Fallido)
+[Este apartado documenta cómo se ejecutaría la detención controlada del proyecto en caso de aprobarse la Opción B del Informe de Seguimiento Fallido:]
+
+=== 1. Causas Justificativas de la Cancelación
+* [Desviación inasumible de coste (+48%) y plazo.]
+* [Pérdida de alineamiento estratégico / cambio de prioridades del patrocinador.]
+
+=== 2. Ejecución del Plan de Salida
+* **Designación del Champion de salida:** [Responsable con autoridad para gestionar la cancelación y mitigar resistencias políticas.]
+* **Desmovilización ordenada de recursos:** [Reasignación del equipo técnico y cierre de contratos con terceros.]
+* **Inventario de activos recuperables:** [Código, análisis o licencias reutilizables en otros proyectos de la organización.]
+* **Lecciones aprendidas del fracaso:** [Análisis sin culpabilizar (poniendo los hechos sobre la mesa) para mejorar la estimación y el control en futuros proyectos.]

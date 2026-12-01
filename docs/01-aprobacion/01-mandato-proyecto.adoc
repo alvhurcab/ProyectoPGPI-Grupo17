@@ -1,0 +1,49 @@
+= Mandato del Proyecto: [Nombre del Proyecto]
+:author: [Nombre del Patrocinador / Alta Dirección]
+:revnumber: 1.0
+:revdate: {docdate}
+:toc:
+:sectnums:
+:icons: font
+
+[cols="1,3"]
+|===
+| **Código de Proyecto** | PRJ-2026-XX
+| **Nombre del Proyecto** | [Nombre descriptivo]
+| **Espónsor / Patrocinador** | [Nombre y cargo directivo]
+| **Cliente / Área Promotora** | [Departamento interno u organización externa]
+| **Fecha de Aprobación** | [DD/MM/AAAA]
+|===
+
+== Información de Contexto (Background)
+[Describir la situación actual de la organización, el diagnóstico del problema u oportunidad de negocio identificada y por qué la situación actual es insostenible o mejorable.]
+
+== Justificación y Análisis de Viabilidad Previo
+=== Alineamiento Estratégico y Valor de Negocio
+* **Ejes estratégicos afectados:** [Ej. Mejora de eficiencia operacional, reducción de costes, incremento de ingresos, cumplimiento normativo.]
+* **Evaluación Coste-Beneficio / ROI preliminar:** [Justificar mediante comparación económica inversión vs. costes recurrentes o periodo de retorno de la inversión (Payback).]
+
+=== Alternativas Evaluadas (Screening / Scoring)
+[Explicar brevemente qué alternativas se descartaron (ej. solución manual vs. desarrollo a medida vs. adquisición de paquete) y los criterios de negocio y gestión que motivaron la aprobación.]
+
+== Objetivos del Cliente (Negocio)
+[Problemas de negocio que se desean resolver con el proyecto:]
+
+* **OBJ-NEG-01:** [Ej. Reducir en un 60% el tiempo dedicado a la gestión manual de incidencias.]
+* **OBJ-NEG-02:** [Ej. Centralizar la toma de decisiones de riesgo antes del Q3.]
+
+== Objetivos del Proyecto (Contenidos y Resultados)
+[Entregables tangibles y resultados del trabajo esperados:]
+
+* **OBJ-PRJ-01:** [Ej. Implantar e integrar una plataforma web/software de gestión automatizada.]
+* **OBJ-PRJ-02:** [Ej. Migrar los datos históricos y formar al personal operativo.]
+
+== Alcance Preliminar, Limitaciones y Asunciones
+* **Incluido en el alcance (QUÉ):** [Grandes bloques funcionales o subproyectos.]
+* **Excluido del alcance:** [Lo que explícitamente NO se hará en este proyecto.]
+* **Restricciones y asunciones:** [Normativas, disponibilidad de personal del cliente, compatibilidad con sistemas heredados, etc.]
+
+== Presupuesto Aproximado y Plazo Estimado
+* **Presupuesto máximo autorizado:** [X.XXX € (desglosado preliminarmente en licencias/HW, desarrollo/integración y contingencias).]
+* **Duración estimada:** [X meses / Fecha objetivo de puesta en marcha.]
+* **Jefe de Proyecto designado:** [Nombre del Gerente de Proyecto asignado por la Alta Dirección.]

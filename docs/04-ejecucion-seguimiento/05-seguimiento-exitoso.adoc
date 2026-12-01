@@ -1,0 +1,72 @@
+= Informe de Seguimiento del Proyecto (Escenario Exitoso)
+:author: [Jefe de Proyecto]
+:revnumber: 1.0
+:revdate: {docdate}
+:toc:
+:sectnums:
+:icons: font
+
+[cols="1,3"]
+|===
+| **Periodo Reportado** | [Fecha inicio] a [Fecha fin] (Corte en Hito H2)
+| **Estado General (Semáforo)** | **VERDE** (En plazo, coste y alcance)
+| **Jefe de Proyecto** | [Nombre]
+|===
+
+== Resumen Ejecutivo del Periodo
+[Síntesis del progreso alcanzado, hitos completados con éxito y confirmación de que no existen desviaciones críticas que comprometan la entrega final.]
+
+== Análisis de los 6 Componentes de Seguimiento
+
+=== 1. Cumplimiento de Hitos y Entregables
+* **Estado actual:** [Hitos alcanzados en fecha y entregables aceptados formalmente por el cliente.]
+* **Previsión futura:** [Proyección de cumplimiento para los próximos hitos (H3 y H4).]
+* **Acciones correctivas / preventivas:** [Ajustes menores para mantener el ritmo.]
+
+[cols="1,3,2,2,2", options="header"]
+|===
+| Hito | Descripción | Fecha Planificada | Fecha Real / Prevista | Estado
+| H1 | Aprobación especificaciones | [DD/MM/AAAA] | [DD/MM/AAAA] | Completado (OK)
+| H2 | Entrega de prototipo | [DD/MM/AAAA] | [DD/MM/AAAA] | Completado (OK)
+| H3 | Pruebas en preproducción | [DD/MM/AAAA] | [DD/MM/AAAA] | En curso (En plazo)
+|===
+
+=== 2. Seguimiento de Actividades, Tareas y Calidad
+* **Estado actual:** [Tareas iniciadas y completadas según calendario. Resultados de pruebas unitarias e integración conformes a los estándares.]
+* **Previsión futura:** [Carga de trabajo equilibrada para el siguiente periodo.]
+* **Acciones tomadas:** [Ninguna desviación relevante; se mantiene la matriz de responsabilidades.]
+
+=== 3. Revisión de Recursos, Esfuerzos y Presupuesto
+* **Estado actual:** [Contraste entre esfuerzo/coste presupuestado hasta la fecha y el consumo real.]
+* **Previsión futura:** [Estimación a la conclusión (EAC) dentro del presupuesto aprobado.]
+
+[cols="2,2,2,2", options="header"]
+|===
+| Concepto | Presupuestado a Fecha (€) | Real Consumido (€) | Desviación (€ / %)
+| Esfuerzo Equipo Técnico | [XX.XXX €] | [XX.XXX €] | -200 € (-1,5%)
+| Licencias e Infraestructura | [X.XXX €] | [X.XXX €] | 0 € (0%)
+| **TOTAL ACUMULADO** | **[XX.XXX €]** | **[XX.XXX €]** | **-200 € (-1,2%)**
+|===
+
+=== 4. Cambios en el Alcance (Gestión de RFCs)
+* **Estado actual:** [Detalle de Solicitudes de Cambio (RFC) recibidas, evaluadas y aprobadas/rechazadas sin impacto negativo en el camino crítico.]
+
+[cols="1,3,1,2,2", options="header"]
+|===
+| ID RFC | Título / Descripción | Prioridad | Impacto (Tiempo/Coste) | Estado
+| RFC-01 | [Ej. Ajuste formato informe exportación] | Baja | +4h (absorbido en margen) | Aprobada e impl.
+|===
+
+=== 5. Seguimiento de Riesgos
+* **Estado actual:** [Riesgos materializados controlados, riesgos mitigados y archivados, y nuevos riesgos detectados.]
+* **Previsión y acciones:** [Actualización de probabilidad/impacto.]
+
+=== 6. Actuación del Equipo y Gestión de Issues
+* **Desempeño del equipo:** [Grado de cumplimiento de roles, comunicación fluida con el cliente y retroalimentación positiva.]
+* **Lista de Issues (Acontecimientos imprevistos operativos):**
+
+[cols="1,3,2,2,2", options="header"]
+|===
+| ID | Descripción del Issue | Propietario | Acción de Resolución | Estado
+| ISS-01 | [Ej. Retraso de 1 día en permisos VPN] | Arquitecto | Escalado a IT cliente y resuelto | Cerrado
+|===

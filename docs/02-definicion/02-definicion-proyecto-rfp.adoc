@@ -1,0 +1,65 @@
+= Definición del Proyecto y Petición de Oferta (RFP / Call for Proposals)
+:author: [Cliente / Equipo Funcional]
+:revnumber: 1.0
+:revdate: {docdate}
+:toc:
+:sectnums:
+:icons: font
+
+== Misión, Objetivos y Resultados del Trabajo
+[Contextualizar el encargo para el proveedor (interno o externo) asegurando la total coincidencia (match) con los objetivos del cliente recogidos en el Mandato.]
+
+* **Misión del encargo:** [Propósito del contrato/proyecto.]
+* **Resultados esperados:** [Productos, aplicaciones, servicios y documentación a entregar.]
+
+== Alcance Funcional y Tareas del Contratista
+=== Requerimientos Funcionales (A alto nivel)
+[cols="1,2,4,1", options="header"]
+|===
+| ID | Módulo / Proceso | Descripción del Requerimiento | Prioridad
+| RF-01 | [Nombre] | [Descripción detallada de lo que debe hacer el sistema] | Alta
+| RF-02 | [Nombre] | [Descripción detallada] | Media
+|===
+
+=== Documentación de Datos y Procesos del Sistema
+* **Entidades de datos principales y volúmenes estimados:** [Ej. Clientes (400.000 registros), Transacciones (50.000/mes).]
+* **Procesos de negocio impactados:** [Describir cómo cambian los flujos de trabajo actuales.]
+
+=== Tareas Exigidas al Contratista y Estándares de Calidad
+* **Tareas obligatorias:** [Análisis detallado, desarrollo/parametrización, pruebas unitarias e integración, soporte a pruebas de aceptación (UAT), formación y documentación.]
+* **Estándares de calidad requeridos:** [Normativas técnicas, tiempos de respuesta, disponibilidad, seguridad y criterios de aceptación.]
+
+== Aspectos de Infraestructura y Entornos
+* **Equipamiento y Hardware:** [Servidores, cloud, puestos cliente.]
+* **Software base y Licencias:** [Sistemas operativos, SGBD, middleware, licencias existentes o a adquirir.]
+* **Instalaciones y Conectividad:** [Ubicación física o acceso remoto/VPN requerido.]
+* **Documentación exigida:** [Diseño del sistema, Operación y Manuales de usuario.]
+
+== Calendario e Hitos Principales del Proyecto
+[Descomposición preliminar del proyecto (Project Breakdown) en subproyectos e hitos de control (QUÉ, sin entrar en el CÓMO de las tareas internas):]
+
+[cols="1,3,2,3", options="header"]
+|===
+| Hito | Nombre del Hito | Fecha Objetivo | Entregable / Criterio de Verificación
+| H1 | Aprobación de especificaciones y diseño | [DD/MM/AAAA] | Documento de diseño funcional y técnico firmado
+| H2 | Entrega de prototipo / MVP | [DD/MM/AAAA] | Prototipo operativo validado en entorno de pruebas
+| H3 | Aceptación en entorno de pruebas | [DD/MM/AAAA] | Acta de pruebas de integración y rendimiento superadas
+| H4 | Puesta en producción y cierre | [DD/MM/AAAA] | Sistema en producción, usuarios formados y documentación entregada
+|===
+
+== Requerimientos de Equipo, Organización y Gestión
+* **Perfiles mínimos exigidos:** [Ej. 1 Jefe de Proyecto senior, 1 Arquitecto de Sistemas, X Analistas-Programadores.]
+* **Procesos de gestión y seguimiento:** [Periodicidad de reuniones de seguimiento, formato de informes de avance, gestión de incidencias y cambios.]
+
+== Aspectos Administrativos, Legales y Criterios de Adjudicación
+* **Propiedad intelectual:** [Titularidad del código fuente y entregables.]
+* **Condiciones económicas y penalizaciones:** [Forma de facturación por hitos, garantías y penalizaciones por retraso.]
+* **Criterios de valoración de ofertas (Scoring):**
+[cols="3,1", options="header"]
+|===
+| Criterio de Evaluación | Peso (%)
+| Calidad técnica de la solución y enfoque metodológico | 40%
+| Presupuesto económico | 30%
+| Equipo de trabajo y experiencia en proyectos similares | 20%
+| Plazos de entrega y plan de soporte/mantenimiento | 10%
+|===

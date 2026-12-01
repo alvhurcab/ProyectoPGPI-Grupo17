@@ -1,0 +1,73 @@
+= Propuesta Técnica y Económica: [Nombre del Proyecto]
+:author: [Empresa Proveedora / Equipo de Proyecto]
+:revnumber: 1.0
+:revdate: {docdate}
+:toc:
+:sectnums:
+:icons: font
+
+== Resumen para la Dirección (Ejecutivo)
+[Síntesis orientada a los órganos de decisión del cliente: comprensión del problema de negocio, valor diferencial de nuestra propuesta, plazo total e inversión requerida.]
+
+== Introducción
+=== Comprensión de la Situación de Partida
+[Demostrar que se entiende el negocio del cliente, sus puntos de dolor y el impacto organizativo del proyecto.]
+
+=== Comprensión de los Requerimientos
+[Confirmación de los requisitos de la RFP y aclaraciones técnicas o funcionales relevantes.]
+
+== Objetivos y Alcance de la Propuesta
+* **Objetivos comprometidos:** [Alineados con la RFP.]
+* **Alcance detallado y limitaciones:** [Qué incluye exactamente nuestra oferta y qué queda fuera o depende del cliente.]
+* **Productos entregables:** [Lista cerrada de entregables de software, infraestructura y documentación.]
+
+== Enfoque del Trabajo y Solución Técnica
+=== Método de Trabajo
+[Metodología de desarrollo y gestión propuesta (ej. ciclo iterativo/incremental por releases para minimizar riesgos de integración).]
+
+=== Productos, Arquitectura y Tecnología
+[Descripción de la arquitectura propuesta, tecnologías seleccionadas (justificando su madurez y estabilidad) y cumplimiento de requisitos no funcionales.]
+
+=== Temas Críticos y Variaciones respecto a la RFP
+* **Factores críticos identificados:** [Riesgos iniciales detectados y cómo nuestro enfoque los mitiga.]
+* **Variaciones o mejoras propuestas:** [Desviaciones justificadas respecto a la RFP o mejoras de valor añadido.]
+
+== Plan de Trabajo Preliminar
+=== Hitos y Entregables en el Tiempo
+[Tabla de hitos comprometidos y fechas relativas desde la firma del contrato (T0).]
+
+=== Especificación de Actividades y Calendario a Alto Nivel
+[Agrupación de trabajos por fases/paquetes de trabajo y cronograma macro.]
+
+=== Distribución de Tareas en el Equipo a Alto Nivel
+[Asignación preliminar de perfiles a cada paquete de trabajo.]
+
+== Organización del Proyecto
+* **Estructura del equipo del contratista:** [Organigrama, Jefe de Proyecto asignado y perfiles técnicos.]
+* **Interlocución y recursos requeridos del cliente:** [Dedicación esperada de usuarios clave, responsables funcionales y soporte técnico del cliente.]
+
+== Presupuesto del Proyecto
+=== Resumen de Esfuerzos
+[cols="2,1,1,1", options="header"]
+|===
+| Perfil Profesional | Dedicación (horas/días) | Tarifa Unitaria (€) | Coste Total (€)
+| Jefe de Proyecto | [XX] | [XX €] | [X.XXX €]
+| Arquitecto de Sistemas | [XX] | [XX €] | [X.XXX €]
+| Analista / Programador | [XX] | [XX €] | [X.XXX €]
+| **Subtotal Personal** | **[XX]** | - | **[XX.XXX €]**
+|===
+
+=== Otros Costes (Licencias, Infraestructura, Dietas) y Total
+[cols="3,1", options="header"]
+|===
+| Concepto | Importe (€)
+| Subtotal Recursos Humanos | [XX.XXX €]
+| Licencias de Software / Equipamiento | [X.XXX €]
+| Otros costes (formación, desplazamientos, etc.) | [X.XXX €]
+| **PRESUPUESTO TOTAL (sin IVA)** | **[XX.XXX €]**
+|===
+
+== Anexos de la Propuesta
+* **Anexo I:** Metodología detallada de pruebas y calidad.
+* **Anexo II:** Resúmenes profesionales (CVs) del equipo clave.
+* **Anexo III:** Referencias en proyectos similares y condiciones contractuales (garantías, acuerdos de nivel de servicio/mantenimiento).

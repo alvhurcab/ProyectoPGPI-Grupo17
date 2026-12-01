@@ -1,0 +1,23 @@
+= Acta de Reunión: [Tema de la Reunión]
+:revdate: YYYY-MM-DD
+:icons: font
+
+* **Fecha y Hora:** [DD/MM/AAAA - HH:MM]
+* **Tipo de Reunión:** [Interna de equipo / Seguimiento con Cliente / Comité de Dirección]
+* **Asistentes:** [Nombres y roles]
+
+== Orden del Día
+. Revisión de avance de hitos y tareas.
+. Revisión de riesgos e issues abiertos.
+. Toma de decisiones y próximos pasos.
+
+== Acuerdos y Decisiones Tomadas
+* [Acuerdo 1]
+* [Acuerdo 2]
+
+== Plan de Acción (Tareas Asignadas)
+[cols="3,2,2", options="header"]
+|===
+| Acción | Responsable | Fecha Límite
+| [Descripción de la tarea] | [Nombre] | [DD/MM/AAAA]
+|===

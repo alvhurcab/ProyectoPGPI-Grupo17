@@ -1,0 +1,70 @@
+= Informe de Seguimiento del Proyecto (Escenario Fallido / Desviación Crítica)
+:author: [Jefe de Proyecto]
+:revnumber: 1.0
+:revdate: {docdate}
+:toc:
+:sectnums:
+:icons: font
+
+[cols="1,3"]
+|===
+| **Periodo Reportado** | [Fecha inicio] a [Fecha fin] (Corte en Hito H3)
+| **Estado General (Semáforo)** | **ROJO** (Desviación crítica en plazo, coste y alcance)
+| **Jefe de Proyecto** | [Nombre]
+|===
+
+== Resumen Ejecutivo de la Crisis
+[Exposición honesta y realista (evitando el exceso de optimismo) de los motivos por los que el proyecto ha entrado en desviación crítica: falta de involucración de usuarios clave, cambios continuos sin control, infraestimación del camino crítico o fallos técnicos graves.]
+
+== Análisis de los 6 Componentes de Seguimiento (Desviaciones)
+
+=== 1. Incumplimiento de Hitos y Entregables
+* **Estado actual:** [Retraso acumulado en el camino crítico. Hito H3 no superado por fallos graves en pruebas de integración.]
+* **Previsión futura:** [De mantenerse la tendencia actual, la entrega final se retrasará X semanas.]
+* **Acciones correctivas propuestas:** [Replanificación urgente, paralelización de tareas o recorte de alcance no esencial.]
+
+[cols="1,3,2,2,2", options="header"]
+|===
+| Hito | Descripción | Fecha Planificada | Fecha Real / Prevista | Desviación
+| H2 | Entrega de prototipo | [DD/MM/AAAA] | [DD/MM/AAAA] (+10d) | Retrasado
+| H3 | Pruebas en preproducción | [DD/MM/AAAA] | [DD/MM/AAAA] (+25d) | Crítico (Bloqueado)
+|===
+
+=== 2. Seguimiento de Actividades y Problemas de Calidad
+* **Estado actual:** [Alta tasa de defectos detectados tardíamente en fase de pruebas (multiplicando el coste de resolución según curva de Boehm), rotación de personal y baja productividad.]
+* **Acciones correctivas:** [Detener nuevos desarrollos, asignar recursos senior a estabilización y reforzar pruebas.]
+
+=== 3. Desviación Presupuestaria y Consumo de Recursos
+* **Estado actual:** [Sobrecoste por retrabajo y horas extra no planificadas.]
+* **Previsión futura:** [Agotamiento total del presupuesto antes de alcanzar el Hito H4.]
+
+[cols="2,2,2,2", options="header"]
+|===
+| Concepto | Presupuestado a Fecha (€) | Real Consumido (€) | Desviación (€ / %)
+| Esfuerzo Equipo Técnico | [XX.XXX €] | [XX.XXX €] | +14.500 € (+42%)
+| Infraestructura / Contingencia | [X.XXX €] | [X.XXX €] | +3.000 € (+100%)
+| **TOTAL ACUMULADO** | **[XX.XXX €]** | **[XX.XXX €]** | **+17.500 € (+48%)**
+|===
+
+=== 4. Descontrol / Cambios en el Alcance
+* **Estado actual:** [Impacto de solicitudes de cambio (RFC) mal dimensionadas o cambios en los requisitos de negocio del cliente a mitad de ejecución.]
+
+=== 5. Materialización de Riesgos
+* **Riesgos materializados:** [Riesgos que han pasado a ser problemas reales (ej. marcha del patrocinador interno, oposición activa de usuarios clave, inmadurez tecnológica).]
+* **Nuevos riesgos críticos:** [Riesgo de pérdida de ventana de mercado (time-to-market) o inviabilidad económica.]
+
+=== 6. Actuación del Equipo e Issues Bloqueantes
+* **Situación del equipo:** [Desmotivación, conflictos internos o falta de disponibilidad de interlocutores del cliente.]
+* **Issues críticos abiertos:**
+
+[cols="1,3,2,2,2", options="header"]
+|===
+| ID | Descripción del Issue | Propietario | Impacto | Estado
+| ISS-08 | [Ej. Incompatibilidad grave con BD heredada] | Arquitecto | Bloquea pruebas H3 | Abierto (Crítico)
+|===
+
+== Propuesta de Decisión al Comité de Dirección (Replanificación vs. Cierre Abrupto)
+[Evaluación objetiva para evitar mantener un proyecto agotado por "fe ciega":]
+
+* **Opción A (Plan de Rescate / Replanificación):** [Ampliación de presupuesto en X € y plazo en X semanas, reduciendo alcance secundario.]
+* **Opción B (Activación del Plan de Salida / Cierre Abrupto):** [Recomendada si los beneficios esperados ya no justifican la inversión adicional o el proyecto ha perdido encaje estratégico.]
