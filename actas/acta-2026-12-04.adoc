@@ -2,7 +2,7 @@
 :revdate: 2026-12-04
 :icons: font
 
-* **Fecha y Hora:** 04/12/2026 - [HH:MM, poned la hora real de la reunión]
+* **Fecha y Hora:** 04/12/2026 - 12:00
 * **Tipo de Reunión:** Interna de equipo
 * **Asistentes:** Pablo Camino Pavón (@pabcampav), Álvaro Hurtado Caballero (@alvhurcab)
 
@@ -65,5 +65,5 @@ Mantenimiento anual posterior: 15 % del coste de construcción (supuesto del cas
 | Aceptar la invitación al repositorio y configurar git | Pablo Camino Pavón | 04/12/2026
 | Cambiar la contraseña de OpenProject y comprobar si el proyecto del grupo existe | Ambos | 07/12/2026
 | Abrir la PR `fase0/readme-grupo` con el README y esta acta | Pablo Camino Pavón | 04/12/2026
-| Revisar y mergear la PR del README | Álvaro Hurtado Caballero | 07/12/2026
+| Revisar y mergear la PR del README | Álvaro Hurtado Caballero | 04/12/2026
 |===
