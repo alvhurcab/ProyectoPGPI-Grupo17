@@ -1,27 +1,25 @@
-= Proyecto PGPI: [Nombre del Proyecto]
+= Proyecto PGPI: MathUp Lab
 :toc: left
 :toclevels: 2
 :icons: font
 
 == Información del Grupo
 * **Asignatura:** Planificación y Gestión de Proyectos Informáticos (Curso 2026-2027)
-* **Grupo:** Grupo XX
+* **Grupo:** Grupo 17
 * **Fecha límite de propuesta de título:** 30 de octubre de 2026
 
 [cols="2,2,3", options="header"]
 |===
 | Nombre y Apellidos | Usuario GitHub | Roles principales desempeñados
-| Estudiante 1 | @usuario1 | Jefe de Proyecto / Arquitecto
-| Estudiante 2 | @usuario2 | Patrocinador / Analista Funcional
-| Estudiante 3 | @usuario3 | Director Funcional (Cliente) / QA
-| Estudiante 4 | @usuario4 | Responsable de Riesgos / Desarrollo
+| Pablo Camino Pavón | @pabcampav | Patrocinador / Alta Dirección (Mandato, Cierre abrupto); Jefe de Proyecto (Propuesta, Seguimiento exitoso); Analista y Responsable de Riesgos / QA (Planificación: presupuesto, riesgos, calidad)
+| Álvaro Hurtado Caballero | @alvhurcab | Director Funcional / Cliente (Definición RFP, Cierre ordinario); Jefe de Proyecto (Planificación: hitos, WBS y Gantt; Seguimiento fallido)
 |===
 
 == Resumen del Proyecto
-[Breve descripción en 4-5 líneas del problema de negocio u oportunidad que resuelve el sistema informático.]
+MathUp Lab es una aplicación web de estadísticas deportivas interactiva dirigida a la liga española. Aborda un problema de negocio: el acceso a métricas avanzadas de fútbol está fragmentado y es poco interactivo para analistas y aficionados. El sistema ofrecerá comparación de jugadores y equipos, análisis de partidos (como xG y mapas de tiros) y estadísticas de pases y posesiones, con filtros por competición, equipo, jugador y temporada. El proyecto se documenta con un cliente ficticio y con el grupo en el papel de proveedor, a lo largo de las cinco fases del ciclo de vida.
 
 == Normas de Trabajo y Flujo en GitHub
-* **Composición y Temática:** Grupos de 3 a 4 estudiantes sobre un proyecto de naturaleza informática o TIC (interno o contratado a proveedor externo).
+* **Composición y Temática:** Grupos de 3 a 4 estudiantes sobre un proyecto de naturaleza informática o TIC (interno o contratado a proveedor externo). Este grupo está formado por 2 estudiantes, con autorización del profesor.
 * **Rotación de Roles:** Todos los miembros del equipo deben participar en la redacción y desempeñar los distintos roles del ciclo de vida (Alta Dirección/Patrocinador, Cliente/Director Funcional, Gerente/Jefe de Proyecto, Arquitecto/Analista y Equipo Técnico).
 * **Trazabilidad:**
   . Los objetivos de negocio del *Mandato* deben trasladarse a los requisitos de la *Definición (RFP)* y encontrar respuesta exacta (*match*) en la *Propuesta*.
