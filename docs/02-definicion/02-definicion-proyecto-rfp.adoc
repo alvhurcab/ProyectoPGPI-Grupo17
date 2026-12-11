@@ -13,6 +13,7 @@
 | **Organización contratante** | Cancha Datos Media, S.A. (medio deportivo digital)
 | **Patrocinadora** | Marta Olivares, Directora General
 | **Director Funcional** | Rubén Sandoval, Director de Producto Digital
+| **Jefa de Proyecto del cliente** | Laura Benítez, Responsable de Proyectos
 | **Fecha de publicación de la RFP** | 25/01/2027
 | **Fecha límite de entrega de propuestas** | 12/02/2027
 |===
@@ -81,8 +82,8 @@ Cancha Datos Media, S.A. solicita ofertas a proveedores externos para diseñar, 
 
 == Aspectos de Infraestructura y Entornos
 * **Equipamiento y Hardware:** despliegue en la nube (IaaS/PaaS) con los datos alojados en la Unión Europea. Se requieren al menos tres entornos separados: desarrollo, pruebas (preproducción) y producción.
-* **Software base y Licencias:** las licencias de datos deportivos y de la nube las contrata el cliente (presupuesto ya reservado). Se dará preferencia a software base de código abierto. Cualquier otra licencia debe indicarse y valorarse en la propuesta.
-* **Instalaciones y Conectividad:** trabajo en remoto. El cliente dará acceso a la API del proveedor de datos y a la cuenta de la nube. Las reuniones de hito se celebrarán de forma presencial o por videoconferencia.
+* **Software base y Licencias:** las licencias de datos deportivos y los servicios cloud están incluidos en el presupuesto máximo de licitación y deben detallarse en la oferta, con su coste anual y el proveedor propuesto. Se dará preferencia a software base de código abierto. Cualquier otra licencia debe indicarse y valorarse igualmente en la propuesta.
+* **Instalaciones y Conectividad:** trabajo en remoto. Las licencias y las cuentas de la nube se darán de alta a nombre de Cancha Datos Media, S.A., que facilitará al contratista los accesos necesarios. Las reuniones de hito se celebrarán de forma presencial o por videoconferencia.
 * **Documentación exigida:** documento de diseño funcional y técnico, manual de operación y despliegue, manual de usuario y manual de administración.
 
 == Calendario e Hitos Principales del Proyecto
@@ -100,9 +101,9 @@ Inicio del proyecto (T0): firma del contrato el 01/03/2027.
 == Requerimientos de Equipo, Organización y Gestión
 * **Perfiles mínimos exigidos:** 1 Jefe de Proyecto con experiencia en proyectos web, 1 Arquitecto de Sistemas con experiencia en la nube, 1 Consultor Funcional con conocimiento del dominio deportivo o de los medios digitales, y al menos 2 Analistas-Programadores.
 * **Procesos de gestión y seguimiento:**
-** Reunión de seguimiento quincenal con el Director Funcional y un informe de avance escrito.
+** Reunión de seguimiento quincenal con la Jefa de Proyecto del cliente (Laura Benítez) y el Director Funcional (Rubén Sandoval), con un informe de avance escrito.
 ** Comité de dirección con la Patrocinadora en cada hito (H1 a H4).
-** Gestión de incidencias y de solicitudes de cambio (RFC) en la herramienta de gestión del proyecto (OpenProject). Toda solicitud de cambio debe valorarse en coste y plazo antes de aprobarse.
+** Gestión de incidencias y de solicitudes de cambio (RFC) en la herramienta de gestión del proyecto (OpenProject), coordinada por la Jefa de Proyecto del cliente. Toda solicitud de cambio debe valorarse en coste y plazo antes de aprobarse.
 
 == Aspectos Administrativos, Legales y Criterios de Adjudicación
 * **Propiedad intelectual:** el código fuente, la documentación y todos los entregables pasan a ser propiedad de Cancha Datos Media, S.A.
