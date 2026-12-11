@@ -83,3 +83,45 @@ Se compararon tres alternativas con una puntuación de 1 (peor) a 5 (mejor) en c
 * **OBJ-PRJ-03:** Entregar las funcionalidades analíticas principales: comparación de jugadores y equipos, análisis de partidos (xG y mapas de tiros), estadísticas de pases y posesiones, y filtros por competición, equipo, jugador y temporada.
 * **OBJ-PRJ-04:** Formar al equipo editorial y entregar la documentación de usuario y de operación.
 
+== Alcance Preliminar, Limitaciones y Asunciones
+* **Incluido en el alcance (QUÉ):**
+** Modelo de datos e integración con proveedores de datos deportivos licenciados.
+** Aplicación web con comparación, análisis de partidos, pases y posesiones, y filtros.
+** Gestión de usuarios y del plan de suscripción premium.
+** Entornos de desarrollo, pruebas y producción en la nube.
+** Formación y documentación.
+* **Excluido del alcance:**
+** Aplicaciones móviles nativas.
+** Competiciones distintas de la liga española, salvo que la RFP las incluya expresamente.
+** Producción de contenido editorial y captación de suscriptores (marketing).
+** Predicciones o apuestas deportivas.
+* **Restricciones y asunciones:**
+** Cumplimiento del RGPD y alojamiento de los datos en la Unión Europea.
+** Disponibilidad de licencias de datos deportivos de un proveedor externo, cuyo coste está incluido en el presupuesto.
+** El director funcional del cliente dedica al menos 4 horas semanales a validaciones y decisiones.
+** El calendario de aprobaciones del cliente respeta las fechas de los hitos H1 a H4.
+** El presupuesto no incluye IVA.
+
+== Presupuesto Aproximado y Plazo Estimado
+* **Presupuesto máximo autorizado:** 140.000 € (sin IVA), desglosado preliminarmente así:
++
+[cols="3,1", options="header"]
+|===
+| Concepto | Importe (€)
+| Licencias de datos, hardware y servicios cloud | 22.000
+| Desarrollo e integración (personal del proveedor, formación y documentación) | 98.000
+| Contingencias | 20.000
+| **Total** | **140.000**
+|===
+* **Duración estimada:** unos seis meses de ejecución, desde la firma del contrato (01/03/2027) hasta la puesta en producción y el cierre (27/08/2027).
+* **Hitos de referencia:**
++
+[cols="1,3,2", options="header"]
+|===
+| Código | Hito | Fecha objetivo
+| H1 | Aprobación de especificaciones y diseño | 02/04/2027
+| H2 | Entrega de prototipo / MVP | 21/05/2027
+| H3 | Aceptación en entorno de pruebas | 09/07/2027
+| H4 | Puesta en producción y cierre | 27/08/2027
+|===
+* **Jefe de Proyecto designado:** Rubén Sandoval, Director de Producto Digital, será el responsable del proyecto por parte del cliente. El Jefe de Proyecto del proveedor se propondrá en la oferta.
