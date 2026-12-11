@@ -12,7 +12,7 @@
 . Alineación de objetivos de negocio, presupuesto y roles entre el Mandato y la RFP.
 
 == Acuerdos y Decisiones Tomadas
-* **OpenProject:** Álvaro ha accedido con su UVUS (la contraseña inicial debe escribirse a mano, no pegarse). El proyecto `pgpi-2627-grupo17` no existe todavía y Álvaro no dispone de la opción para crear proyectos. Pablo comprobará si le aparece "+ Proyecto" y, si no, el grupo escribirá al profesor para que lo cree. El resultado se registrará en la próxima acta.
+* **OpenProject:** Álvaro ha accedido con su UVUS (la contraseña inicial debe escribirse a mano, no pegarse). El proyecto `pgpi-2627-grupo17` no existe todavía y Álvaro no dispone de la opción para crear proyectos. Además, OpenProject no está disponible por el momento. El grupo lo ha hablado con el profesor, que avisará cuando vuelva a estar operativo. Hasta entonces, los documentos que dependen de OpenProject se redactan sin las capturas, que se añadirán después.
 * **Revisión del Mandato:** Álvaro aprueba y mergea la PR #4 el 11/12/2026 y deja dos correcciones pendientes, que Pablo aplica en una PR nueva sobre la rama `fase1/mandato-proyecto`:
 ** El ROI se calcula con el presupuesto máximo autorizado de 140.000 €, porque la oferta de 121.000 € aún no existe en la fecha del Mandato. Con esa base, el retorno de la inversión es de unos 16 meses, dentro del objetivo de 18 meses.
 ** Se separan los roles del cliente: Rubén Sandoval conserva el de Director Funcional y se designa a Laura Benítez, Responsable de Proyectos (personaje ficticio), como Jefe de Proyecto del cliente.
@@ -25,7 +25,7 @@
 [cols="3,2,2", options="header"]
 |===
 | Acción | Responsable | Fecha Límite
-| Comprobar si aparece "+ Proyecto" en OpenProject y, si no, escribir al profesor | Pablo Camino Pavón | 11/12/2026
+| Esperar el aviso del profesor sobre OpenProject y crear entonces el proyecto del grupo | Ambos | Cuando el profesor avise
 | Abrir la PR con las dos correcciones del Mandato | Pablo Camino Pavón | 11/12/2026
 | Revisar la PR de la RFP (#5) y dejar sus comentarios | Pablo Camino Pavón | 11/12/2026
 | Aprobar la PR de las correcciones del Mandato y mergearla otro día | Álvaro Hurtado Caballero | 14/12/2026
