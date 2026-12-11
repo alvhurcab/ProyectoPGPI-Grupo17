@@ -1,49 +1,69 @@
-= Mandato del Proyecto: [Nombre del Proyecto]
-:author: [Nombre del Patrocinador / Alta Dirección]
+= Mandato del Proyecto: MathUp Lab
+:author: Marta Olivares (Directora General, Cancha Datos Media, S.A.)
 :revnumber: 1.0
-:revdate: {docdate}
+:revdate: 11/01/2027
 :toc:
 :sectnums:
 :icons: font
 
 [cols="1,3"]
 |===
-| **Código de Proyecto** | PRJ-2026-XX
-| **Nombre del Proyecto** | [Nombre descriptivo]
-| **Espónsor / Patrocinador** | [Nombre y cargo directivo]
-| **Cliente / Área Promotora** | [Departamento interno u organización externa]
-| **Fecha de Aprobación** | [DD/MM/AAAA]
+| **Código de Proyecto** | PRJ-2026-17
+| **Nombre del Proyecto** | MathUp Lab: plataforma web interactiva de estadísticas deportivas de la liga española
+| **Espónsor / Patrocinador** | Marta Olivares, Directora General de Cancha Datos Media, S.A.
+| **Cliente / Área Promotora** | Dirección de Producto Digital de Cancha Datos Media, S.A. (director funcional: Rubén Sandoval)
+| **Fecha de Aprobación** | 11/01/2027
 |===
 
+NOTE: Cancha Datos Media, S.A. y las personas citadas son ficticias y se utilizan únicamente para el caso de estudio de la asignatura PGPI.
+
 == Información de Contexto (Background)
-[Describir la situación actual de la organización, el diagnóstico del problema u oportunidad de negocio identificada y por qué la situación actual es insostenible o mejorable.]
+Cancha Datos Media, S.A. es un medio deportivo digital centrado en el fútbol español. Su audiencia, formada por aficionados y analistas, demanda cada vez más estadísticas avanzadas (expected goals, mapas de tiros, redes de pases, posesiones), pero la empresa no dispone de una herramienta propia para ofrecerlas.
+
+Hoy el equipo editorial recopila los datos a mano desde webs de terceros y hojas de cálculo. Este proceso tiene tres problemas:
+
+* **Es lento y caro:** dos analistas dedican aproximadamente el 60 % de su jornada a recopilar y preparar cifras, en lugar de analizarlas.
+* **Es poco interactivo:** el lector solo ve tablas e imágenes estáticas en los artículos. No puede comparar jugadores o equipos ni filtrar por competición o temporada.
+* **No genera ingresos propios:** las estadísticas son un contenido de apoyo sin ninguna vía de monetización, mientras los competidores ya ofrecen herramientas de pago.
+
+Por ello la Dirección General considera que seguir con el proceso actual no es sostenible y autoriza este proyecto para convertir las estadísticas en un producto digital propio.
 
 == Justificación y Análisis de Viabilidad Previo
 === Alineamiento Estratégico y Valor de Negocio
-* **Ejes estratégicos afectados:** [Ej. Mejora de eficiencia operacional, reducción de costes, incremento de ingresos, cumplimiento normativo.]
-* **Evaluación Coste-Beneficio / ROI preliminar:** [Justificar mediante comparación económica inversión vs. costes recurrentes o periodo de retorno de la inversión (Payback).]
+* **Ejes estratégicos afectados:**
+** Mejora de la eficiencia operacional del equipo editorial (automatización de la recopilación de datos).
+** Incremento de ingresos (plan de suscripción premium y publicidad en contenidos de estadísticas).
+** Diferenciación frente a otros medios deportivos digitales.
+* **Evaluación Coste-Beneficio / ROI preliminar:** estimación a validar en la Propuesta, calculada con la oferta de referencia de 121.000 €.
+
+[cols="3,1", options="header"]
+|===
+| Concepto | Importe anual (€)
+| Ahorro de horas de analistas (2 analistas, 60 % de dedicación, 70 % automatizable) | 32.000
+| Ingresos por suscripción premium (1.200 suscriptores a 4,99 €/mes) | 72.000
+| Ingresos publicitarios adicionales en contenidos de estadísticas | 20.000
+| **Beneficio anual estimado** | **124.000**
+| Mantenimiento anual (15 % del coste de construcción) | -18.150
+| **Beneficio neto anual** | **105.850**
+|===
+
+* **Periodo de retorno (payback):** 121.000 € / 105.850 € al año = 1,14 años, es decir, unos 14 meses desde la puesta en producción.
 
 === Alternativas Evaluadas (Screening / Scoring)
-[Explicar brevemente qué alternativas se descartaron (ej. solución manual vs. desarrollo a medida vs. adquisición de paquete) y los criterios de negocio y gestión que motivaron la aprobación.]
+Se compararon tres alternativas con una puntuación de 1 (peor) a 5 (mejor) en cada criterio, ponderada por su peso.
 
-== Objetivos del Cliente (Negocio)
-[Problemas de negocio que se desean resolver con el proyecto:]
+[cols="3,1,2,2,2", options="header"]
+|===
+| Criterio | Peso | A. Mantener proceso manual | B. Paquete SaaS genérico | C. Desarrollo a medida
+| Ajuste a la liga española y a la audiencia | 30 % | 1 | 3 | 5
+| Coste total a 5 años | 25 % | 4 | 3 | 3
+| Diferenciación y control del producto | 20 % | 1 | 2 | 5
+| Plazo hasta disponer de la solución | 15 % | 5 | 4 | 3
+| Riesgo de ejecución | 10 % | 4 | 4 | 2
+| **Puntuación ponderada** | 100 % | **2,65** | **3,05** | **3,90**
+|===
 
-* **OBJ-NEG-01:** [Ej. Reducir en un 60% el tiempo dedicado a la gestión manual de incidencias.]
-* **OBJ-NEG-02:** [Ej. Centralizar la toma de decisiones de riesgo antes del Q3.]
+* **Alternativa A (descartada):** no resuelve ninguno de los problemas de negocio y deja el coste de analistas y la falta de ingresos como están.
+* **Alternativa B (descartada):** los paquetes genéricos no cubren bien las métricas de la liga española, limitan la personalización y no permiten diferenciar el producto.
+* **Alternativa C (aprobada):** es la que mejor responde al ajuste funcional y a la diferenciación. Su principal desventaja, el mayor riesgo y plazo, se gestionará con hitos de control y una contingencia del 10 %.
 
-== Objetivos del Proyecto (Contenidos y Resultados)
-[Entregables tangibles y resultados del trabajo esperados:]
-
-* **OBJ-PRJ-01:** [Ej. Implantar e integrar una plataforma web/software de gestión automatizada.]
-* **OBJ-PRJ-02:** [Ej. Migrar los datos históricos y formar al personal operativo.]
-
-== Alcance Preliminar, Limitaciones y Asunciones
-* **Incluido en el alcance (QUÉ):** [Grandes bloques funcionales o subproyectos.]
-* **Excluido del alcance:** [Lo que explícitamente NO se hará en este proyecto.]
-* **Restricciones y asunciones:** [Normativas, disponibilidad de personal del cliente, compatibilidad con sistemas heredados, etc.]
-
-== Presupuesto Aproximado y Plazo Estimado
-* **Presupuesto máximo autorizado:** [X.XXX € (desglosado preliminarmente en licencias/HW, desarrollo/integración y contingencias).]
-* **Duración estimada:** [X meses / Fecha objetivo de puesta en marcha.]
-* **Jefe de Proyecto designado:** [Nombre del Gerente de Proyecto asignado por la Alta Dirección.]
