@@ -1,59 +1,118 @@
-= Definición del Proyecto y Petición de Oferta (RFP / Call for Proposals)
-:author: [Cliente / Equipo Funcional]
+= Definición del Proyecto y Petición de Oferta (RFP / Call for Proposals): MathUp Lab
+:author: Rubén Sandoval, Director de Producto Digital (Director Funcional), Cancha Datos Media, S.A.
 :revnumber: 1.0
 :revdate: {docdate}
 :toc:
 :sectnums:
 :icons: font
 
-== Misión, Objetivos y Resultados del Trabajo
-[Contextualizar el encargo para el proveedor (interno o externo) asegurando la total coincidencia (match) con los objetivos del cliente recogidos en el Mandato.]
+[cols="1,3"]
+|===
+| **Código de Proyecto** | PRJ-2026-17
+| **Nombre del Proyecto** | MathUp Lab
+| **Organización contratante** | Cancha Datos Media, S.A. (medio deportivo digital)
+| **Patrocinadora** | Marta Olivares, Directora General
+| **Director Funcional** | Rubén Sandoval, Director de Producto Digital
+| **Jefa de Proyecto del cliente** | Laura Benítez, Responsable de Proyectos
+| **Fecha de publicación de la RFP** | 25/01/2027
+| **Fecha límite de entrega de propuestas** | 12/02/2027
+|===
 
-* **Misión del encargo:** [Propósito del contrato/proyecto.]
-* **Resultados esperados:** [Productos, aplicaciones, servicios y documentación a entregar.]
+== Misión, Objetivos y Resultados del Trabajo
+Cancha Datos Media, S.A. solicita ofertas a proveedores externos para diseñar, desarrollar, desplegar y entregar MathUp Lab. MathUp Lab es una aplicación web interactiva de estadísticas avanzadas de fútbol centrada en la liga española. Este encargo desarrolla los objetivos de negocio aprobados en el Mandato del Proyecto (PRJ-2026-17), y cada requisito de esta RFP se vincula con al menos uno de ellos (véase la matriz de trazabilidad del apartado 2.2).
+
+* **Misión del encargo:** construir una plataforma web propia que centralice las métricas avanzadas de fútbol (comparación de jugadores y equipos, análisis de partidos, pases y posesiones). Hoy esas métricas están fragmentadas en varias fuentes y se presentan de forma poco interactiva. La plataforma debe permitir a la redacción, a los analistas y a los aficionados explorarlas con filtros por competición, equipo, jugador y temporada, y debe poder rentabilizarse con un plan de suscripción premium y con publicidad.
+* **Resultados esperados:**
+** Aplicación web responsive en producción, accesible desde ordenador y móvil.
+** Proceso automatizado de carga de datos desde el proveedor de datos deportivos contratado por el cliente.
+** Panel de administración para el personal de Cancha Datos Media.
+** Plan de suscripción premium y espacios publicitarios operativos.
+** Documentación de diseño, de operación y manuales de usuario y de administración.
+** Formación a usuarios clave y a administradores.
 
 == Alcance Funcional y Tareas del Contratista
 === Requerimientos Funcionales (A alto nivel)
 [cols="1,2,4,1", options="header"]
 |===
 | ID | Módulo / Proceso | Descripción del Requerimiento | Prioridad
-| RF-01 | [Nombre] | [Descripción detallada de lo que debe hacer el sistema] | Alta
-| RF-02 | [Nombre] | [Descripción detallada] | Media
+| RF-01 | Comparador de jugadores | Permitir seleccionar entre 2 y 4 jugadores y comparar sus métricas (goles, asistencias, xG, xA, pases, duelos, minutos) en tabla y en gráfico de radar, normalizadas por 90 minutos. | Alta
+| RF-02 | Comparador de equipos | Comparar dos equipos en métricas colectivas (goles a favor y en contra, xG y xGA, posesión media, tiros, pases completados) de una temporada o un rango de jornadas. | Alta
+| RF-03 | Vista de partido | Mostrar, para cada partido, el resultado, la alineación, la línea temporal de eventos, el xG acumulado por minuto y un mapa de tiros con el xG de cada disparo. | Alta
+| RF-04 | Pases y posesiones | Mostrar redes de pases, mapas de calor de posesión por zonas del campo y porcentajes de acierto de pase por jugador y por equipo. | Alta
+| RF-05 | Filtros de consulta | Permitir filtrar todas las vistas por competición, temporada, jornada, equipo, jugador y posición, y guardar la selección en la URL para poder compartirla. | Alta
+| RF-06 | Búsqueda | Ofrecer un buscador global con autocompletado de jugadores, equipos y partidos. | Media
+| RF-07 | Cuentas de usuario | Permitir el registro, el inicio de sesión y la recuperación de contraseña, y la gestión del perfil (equipos y jugadores favoritos). | Media
+| RF-08 | Roles y permisos | Distinguir al menos cuatro roles: visitante (consulta pública básica), usuario registrado (favoritos y comparativas guardadas), usuario premium (acceso a las métricas y vistas avanzadas) y administrador. | Media
+| RF-09 | Administración | Ofrecer un panel para gestionar usuarios, revisar el estado de las cargas de datos, corregir datos maestros (nombres, equipos, temporadas) y publicar u ocultar contenidos. | Alta
+| RF-10 | Carga de datos | Importar de forma automática y periódica (al menos una vez al día y tras cada jornada) los datos del proveedor de datos deportivos, con registro de errores y reintentos. | Alta
+| RF-11 | Exportación | Permitir descargar las comparativas en imagen (PNG) y los datos tabulares en CSV para su uso editorial. | Baja
+| RF-12 | Suscripción premium | Permitir contratar, renovar y cancelar un plan premium mensual mediante una pasarela de pago externa, y limitar a los usuarios premium el acceso a los contenidos marcados como avanzados. | Alta
+| RF-13 | Espacios publicitarios | Reservar espacios publicitarios configurables en las vistas de estadísticas, que se muestran a visitantes y usuarios registrados y se ocultan a los usuarios premium. | Media
+|===
+
+=== Trazabilidad con el Mandato
+[cols="1,3", options="header"]
+|===
+| Objetivo del Mandato | Requisitos que lo cubren
+| OBJ-NEG-01 (centralizar las métricas avanzadas en una plataforma propia) | RF-01, RF-02, RF-03, RF-04, RF-10
+| OBJ-NEG-02 (mejorar la interactividad y la experiencia del usuario) | RF-05, RF-06, RF-07, RF-11
+| OBJ-NEG-03 (reducir el trabajo manual de la redacción en la preparación de datos) | RF-09, RF-10, RF-11
+| OBJ-NEG-04 (rentabilizar la plataforma mediante un plan premium y publicidad) | RF-07, RF-08, RF-12, RF-13
 |===
 
 === Documentación de Datos y Procesos del Sistema
-* **Entidades de datos principales y volúmenes estimados:** [Ej. Clientes (400.000 registros), Transacciones (50.000/mes).]
-* **Procesos de negocio impactados:** [Describir cómo cambian los flujos de trabajo actuales.]
+* **Entidades de datos principales y volúmenes estimados:**
+** Competiciones y temporadas: 1 competición (LaLiga) y 5 temporadas históricas más la actual.
+** Equipos: 20 por temporada (unos 30 distintos en el histórico).
+** Jugadores: unos 600 por temporada (unos 1.500 en el histórico).
+** Partidos: 380 por temporada (unos 2.300 en el histórico).
+** Eventos de partido (pases, tiros, duelos): unos 1.700 por partido, es decir, unos 650.000 por temporada y unos 4 millones en el histórico.
+** Usuarios registrados: se estiman 20.000 el primer año, de los que 1.200 serían suscriptores premium.
+* **Procesos de negocio impactados:** la redacción deja de recopilar estadísticas a mano desde varias webs y hojas de cálculo y pasa a consultarlas y exportarlas desde MathUp Lab. La carga de datos pasa a estar automatizada y supervisada desde el panel de administración.
 
 === Tareas Exigidas al Contratista y Estándares de Calidad
-* **Tareas obligatorias:** [Análisis detallado, desarrollo/parametrización, pruebas unitarias e integración, soporte a pruebas de aceptación (UAT), formación y documentación.]
-* **Estándares de calidad requeridos:** [Normativas técnicas, tiempos de respuesta, disponibilidad, seguridad y criterios de aceptación.]
+* **Tareas obligatorias:** análisis detallado de requisitos, diseño funcional y técnico, desarrollo, integración con la API del proveedor de datos, pruebas unitarias y de integración, soporte a las pruebas de aceptación (UAT), despliegue en producción, formación y documentación.
+* **Estándares de calidad requeridos:**
+** Tiempo de respuesta inferior a 2 segundos en el 95 % de las consultas con hasta 500 usuarios concurrentes.
+** Disponibilidad mínima del 99,5 % mensual en producción.
+** Cumplimiento del RGPD en la gestión de cuentas de usuario y de pagos. Los datos de tarjeta no se almacenan en la plataforma: los gestiona la pasarela de pago (PCI DSS).
+** Accesibilidad WCAG 2.1 nivel AA.
+** Compatibilidad con las dos últimas versiones de Chrome, Firefox, Safari y Edge, en escritorio y en móvil.
+** Criterio de aceptación: superación del 100 % de los casos de prueba de prioridad Alta y del 90 % de los de prioridad Media en la UAT.
 
 == Aspectos de Infraestructura y Entornos
-* **Equipamiento y Hardware:** [Servidores, cloud, puestos cliente.]
-* **Software base y Licencias:** [Sistemas operativos, SGBD, middleware, licencias existentes o a adquirir.]
-* **Instalaciones y Conectividad:** [Ubicación física o acceso remoto/VPN requerido.]
-* **Documentación exigida:** [Diseño del sistema, Operación y Manuales de usuario.]
+* **Equipamiento y Hardware:** despliegue en la nube (IaaS/PaaS) con los datos alojados en la Unión Europea. Se requieren al menos tres entornos separados: desarrollo, pruebas (preproducción) y producción.
+* **Software base y Licencias:** las licencias de datos deportivos y los servicios cloud están incluidos en el presupuesto máximo de licitación y deben detallarse en la oferta, con su coste anual y el proveedor propuesto. Se dará preferencia a software base de código abierto. Cualquier otra licencia debe indicarse y valorarse igualmente en la propuesta.
+* **Instalaciones y Conectividad:** trabajo en remoto. Las licencias y las cuentas de la nube se darán de alta a nombre de Cancha Datos Media, S.A., que facilitará al contratista los accesos necesarios. Las reuniones de hito se celebrarán de forma presencial o por videoconferencia.
+* **Documentación exigida:** documento de diseño funcional y técnico, manual de operación y despliegue, manual de usuario y manual de administración.
 
 == Calendario e Hitos Principales del Proyecto
-[Descomposición preliminar del proyecto (Project Breakdown) en subproyectos e hitos de control (QUÉ, sin entrar en el CÓMO de las tareas internas):]
+Inicio del proyecto (T0): firma del contrato el 01/03/2027.
 
 [cols="1,3,2,3", options="header"]
 |===
 | Hito | Nombre del Hito | Fecha Objetivo | Entregable / Criterio de Verificación
-| H1 | Aprobación de especificaciones y diseño | [DD/MM/AAAA] | Documento de diseño funcional y técnico firmado
-| H2 | Entrega de prototipo / MVP | [DD/MM/AAAA] | Prototipo operativo validado en entorno de pruebas
-| H3 | Aceptación en entorno de pruebas | [DD/MM/AAAA] | Acta de pruebas de integración y rendimiento superadas
-| H4 | Puesta en producción y cierre | [DD/MM/AAAA] | Sistema en producción, usuarios formados y documentación entregada
+| H1 | Aprobación de especificaciones y diseño | 02/04/2027 | Documento de diseño funcional y técnico firmado por el Director Funcional
+| H2 | Entrega de prototipo / MVP | 21/05/2027 | Prototipo operativo con RF-01, RF-03, RF-05 y RF-10 validado en el entorno de pruebas
+| H3 | Aceptación en entorno de pruebas | 09/07/2027 | Acta de pruebas de integración, rendimiento y UAT superadas
+| H4 | Puesta en producción y cierre | 27/08/2027 | Sistema en producción, usuarios formados y documentación entregada
 |===
 
 == Requerimientos de Equipo, Organización y Gestión
-* **Perfiles mínimos exigidos:** [Ej. 1 Jefe de Proyecto senior, 1 Arquitecto de Sistemas, X Analistas-Programadores.]
-* **Procesos de gestión y seguimiento:** [Periodicidad de reuniones de seguimiento, formato de informes de avance, gestión de incidencias y cambios.]
+* **Perfiles mínimos exigidos:** 1 Jefe de Proyecto con experiencia en proyectos web, 1 Arquitecto de Sistemas con experiencia en la nube, 1 Consultor Funcional con conocimiento del dominio deportivo o de los medios digitales, y al menos 2 Analistas-Programadores.
+* **Procesos de gestión y seguimiento:**
+** Reunión de seguimiento quincenal con la Jefa de Proyecto del cliente (Laura Benítez) y el Director Funcional (Rubén Sandoval), con un informe de avance escrito.
+** Comité de dirección con la Patrocinadora en cada hito (H1 a H4).
+** Gestión de incidencias y de solicitudes de cambio (RFC) en la herramienta de gestión del proyecto (OpenProject), coordinada por la Jefa de Proyecto del cliente. Toda solicitud de cambio debe valorarse en coste y plazo antes de aprobarse.
 
 == Aspectos Administrativos, Legales y Criterios de Adjudicación
-* **Propiedad intelectual:** [Titularidad del código fuente y entregables.]
-* **Condiciones económicas y penalizaciones:** [Forma de facturación por hitos, garantías y penalizaciones por retraso.]
+* **Propiedad intelectual:** el código fuente, la documentación y todos los entregables pasan a ser propiedad de Cancha Datos Media, S.A.
+* **Presupuesto máximo de licitación:** 140.000 € (sin IVA). Se excluirán las ofertas que lo superen.
+* **Condiciones económicas y penalizaciones:**
+** Facturación por hitos: 20 % en H1, 30 % en H2, 30 % en H3 y 20 % en H4.
+** Garantía de 6 meses desde H4 para la corrección de defectos.
+** Penalización del 1 % del importe del hito por cada semana de retraso imputable al contratista, hasta un máximo del 10 %.
+* **Mantenimiento posterior:** la propuesta debe incluir una oferta de mantenimiento anual, que se valorará aparte.
 * **Criterios de valoración de ofertas (Scoring):**
 [cols="3,1", options="header"]
 |===
