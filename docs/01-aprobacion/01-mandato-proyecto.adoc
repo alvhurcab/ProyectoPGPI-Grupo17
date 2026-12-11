@@ -124,4 +124,4 @@ Se compararon tres alternativas con una puntuación de 1 (peor) a 5 (mejor) en c
 | H3 | Aceptación en entorno de pruebas | 09/07/2027
 | H4 | Puesta en producción y cierre | 27/08/2027
 |===
-* **Jefe de Proyecto designado:** Rubén Sandoval, Director de Producto Digital, será el responsable del proyecto por parte del cliente. El Jefe de Proyecto del proveedor se propondrá en la oferta.
+* **Jefe de Proyecto designado:** Laura Benítez, Responsable de Proyectos de Cancha Datos Media, S.A., coordinará el proyecto por parte del cliente. Rubén Sandoval conserva el rol de director funcional (validación de requisitos y aceptación de entregables). El Jefe de Proyecto del proveedor se propondrá en la oferta.
