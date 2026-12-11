@@ -67,3 +67,19 @@ Se compararon tres alternativas con una puntuación de 1 (peor) a 5 (mejor) en c
 * **Alternativa B (descartada):** los paquetes genéricos no cubren bien las métricas de la liga española, limitan la personalización y no permiten diferenciar el producto.
 * **Alternativa C (aprobada):** es la que mejor responde al ajuste funcional y a la diferenciación. Su principal desventaja, el mayor riesgo y plazo, se gestionará con hitos de control y una contingencia del 10 %.
 
+== Objetivos del Cliente (Negocio)
+* **OBJ-NEG-01:** Centralizar las métricas avanzadas de fútbol en una plataforma propia.
+** Indicador: xG, mapas de tiros, pases y posesiones accesibles desde un único punto para todos los partidos de la liga.
+* **OBJ-NEG-02:** Mejorar la interactividad y la experiencia del usuario en la consulta de estadísticas.
+** Indicador: satisfacción media de al menos 4 sobre 5 en la encuesta de la prueba de aceptación.
+* **OBJ-NEG-03:** Reducir el trabajo manual de la redacción en la preparación de datos.
+** Indicador: reducción de al menos un 70 % del tiempo dedicado a recopilar y preparar estadísticas, medida a los tres meses de la puesta en producción.
+* **OBJ-NEG-04:** Rentabilizar la plataforma mediante un plan premium y publicidad.
+** Indicador: 1.200 suscriptores de pago a los doce meses del lanzamiento y 20.000 € anuales de publicidad adicional; inversión recuperada en un máximo de 18 meses desde la puesta en producción.
+
+== Objetivos del Proyecto (Contenidos y Resultados)
+* **OBJ-PRJ-01:** Desarrollar y poner en producción la aplicación web MathUp Lab antes del 27/08/2027, sin superar el presupuesto máximo autorizado.
+* **OBJ-PRJ-02:** Integrar fuentes de datos deportivos licenciadas en un modelo de datos de la liga española (jugadores, equipos, partidos y temporadas) con actualización tras cada jornada.
+* **OBJ-PRJ-03:** Entregar las funcionalidades analíticas principales: comparación de jugadores y equipos, análisis de partidos (xG y mapas de tiros), estadísticas de pases y posesiones, y filtros por competición, equipo, jugador y temporada.
+* **OBJ-PRJ-04:** Formar al equipo editorial y entregar la documentación de usuario y de operación.
+
