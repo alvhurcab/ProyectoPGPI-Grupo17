@@ -34,7 +34,7 @@ Por ello la Dirección General considera que seguir con el proceso actual no es 
 ** Mejora de la eficiencia operacional del equipo editorial (automatización de la recopilación de datos).
 ** Incremento de ingresos (plan de suscripción premium y publicidad en contenidos de estadísticas).
 ** Diferenciación frente a otros medios deportivos digitales.
-* **Evaluación Coste-Beneficio / ROI preliminar:** estimación a validar en la Propuesta, calculada con la oferta de referencia de 121.000 €.
+* **Evaluación Coste-Beneficio / ROI preliminar:** estimación a validar en la Propuesta, calculada con el presupuesto máximo autorizado de 140.000 € (escenario más desfavorable de inversión).
 
 [cols="3,1", options="header"]
 |===
@@ -43,11 +43,11 @@ Por ello la Dirección General considera que seguir con el proceso actual no es 
 | Ingresos por suscripción premium (1.200 suscriptores a 4,99 €/mes) | 72.000
 | Ingresos publicitarios adicionales en contenidos de estadísticas | 20.000
 | **Beneficio anual estimado** | **124.000**
-| Mantenimiento anual (15 % del coste de construcción) | -18.150
-| **Beneficio neto anual** | **105.850**
+| Mantenimiento anual (15 % de la inversión de 140.000 €) | -21.000
+| **Beneficio neto anual** | **103.000**
 |===
 
-* **Periodo de retorno (payback):** 121.000 € / 105.850 € al año = 1,14 años, es decir, unos 14 meses desde la puesta en producción.
+* **Periodo de retorno (payback):** 140.000 € / 103.000 € al año = 1,36 años, es decir, unos 16 meses desde la puesta en producción, dentro del objetivo de 18 meses (OBJ-NEG-04).
 
 === Alternativas Evaluadas (Screening / Scoring)
 Se compararon tres alternativas con una puntuación de 1 (peor) a 5 (mejor) en cada criterio, ponderada por su peso.
