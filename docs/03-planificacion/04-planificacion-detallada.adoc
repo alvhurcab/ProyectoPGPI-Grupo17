@@ -235,5 +235,15 @@ La reserva de contingencia de 11.000 € se reparte así:
 Los riesgos se revisan en cada reunión de seguimiento quincenal. El Responsable de Riesgos actualiza el nivel de cada riesgo y propone nuevos riesgos o el cierre de los materializados.
 
 == Plan de Aseguramiento de la Calidad
-* **Calidad objetiva:** [Revisiones técnicas, cobertura de pruebas, cumplimiento de estándares.]
-* **Calidad subjetiva:** [Criterios de validación con usuarios clave en cada hito para garantizar la satisfacción del cliente.]
+* **Calidad objetiva:**
+** *Revisiones técnicas:* toda modificación del código pasa por revisión de otra persona del equipo antes de integrarse, y los entregables de diseño se revisan en el comité de cada hito.
+** *Pruebas automáticas:* unitarias e integración en cada entrega con integración continua, con una cobertura mínima del 80 % en la lógica de negocio.
+** *Rendimiento y fiabilidad:* pruebas de carga con 500 usuarios concurrentes (menos de 2 segundos en el 95 % de las consultas) y comprobación de la disponibilidad del 99,5 % mensual en producción.
+** *Estándares:* cumplimiento del RGPD, accesibilidad WCAG 2.1 AA, compatibilidad con las dos últimas versiones de Chrome, Firefox, Safari y Edge, y revisión de las vulnerabilidades más comunes (OWASP Top 10).
+** *Criterio de aceptación:* superar el 100 % de los casos de prueba de prioridad Alta y el 90 % de los de prioridad Media en la UAT.
+** *Gestión de defectos:* cada defecto se registra con su prioridad, y los de prioridad Alta se corrigen antes del hito siguiente.
+* **Calidad subjetiva:**
+** *Validación con usuarios clave en cada hito:* el Director Funcional firma el diseño en H1, valida el MVP en H2 y participa en la UAT en H3, junto con los analistas y redactores del equipo editorial.
+** *Satisfacción:* encuesta a los usuarios en la UAT, con el objetivo de al menos 4 sobre 5 en OBJ-NEG-02.
+** *Percepción del cliente:* valoración de la Jefa de Proyecto del cliente en el informe quincenal, con acciones correctoras si baja de lo esperado.
+* **Responsable:** el Responsable de Calidad coordina las revisiones, mantiene los casos de prueba y presenta los indicadores de calidad en cada informe de seguimiento.
