@@ -1,5 +1,5 @@
-= Planificación Detallada del Proyecto (Plan Definitivo)
-:author: [Jefe de Proyecto]
+= Planificación Detallada del Proyecto (Plan Definitivo): MathUp Lab
+:author: Álvaro Hurtado Caballero (Jefe de Proyecto) y Pablo Camino Pavón (Analista y Responsable de Riesgos), Grupo 17
 :revnumber: 1.0
 :revdate: {docdate}
 :toc:
@@ -7,37 +7,125 @@
 :icons: font
 :imagesdir: ../../recursos/diagramas
 
+[cols="1,3"]
+|===
+| **Código de Proyecto** | PRJ-2026-17
+| **Cliente** | Cancha Datos Media, S.A. (patrocinadora: Marta Olivares; director funcional: Rubén Sandoval; jefa de proyecto del cliente: Laura Benítez)
+| **Proveedor** | Grupo 17
+| **Periodo planificado** | Del 01/03/2027 (T0, firma del contrato) al 27/08/2027 (H4)
+| **Documentos de referencia** | Mandato del Proyecto, Definición del Proyecto y RFP, y Propuesta en respuesta a la RFP
+|===
+
 == Revisión de Objetivos y Alcance
-* **Objetivos específicos y medibles (Objectives Breakdown):** [Descomposición de los objetivos generales en objetivos operativos verificables.]
-* **Límites de alcance y mecanismos de control de cambios:** [Procedimiento formal mediante Solicitud de Cambio (RFC) para evitar la deriva del alcance.]
+* **Objetivos específicos y medibles (Objectives Breakdown):** cada objetivo del proyecto definido en el Mandato se descompone en objetivos operativos que se verifican en un hito concreto.
+** *OBJ-PRJ-01 (poner en producción MathUp Lab antes del 27/08/2027 sin superar el presupuesto):* cumplir las fechas de H1 (02/04/2027), H2 (21/05/2027), H3 (09/07/2027) y H4 (27/08/2027), y mantener el coste real dentro de la línea base de coste en cada informe de seguimiento quincenal.
+** *OBJ-PRJ-02 (integrar los datos deportivos licenciados con actualización tras cada jornada):* carga automática del histórico de 5 temporadas y de la temporada en curso validada en H2 (tarea 2.1, RF-10), con una actualización diaria y otra tras cada jornada sin errores durante las pruebas de H3.
+** *OBJ-PRJ-03 (entregar las funcionalidades analíticas principales):* RF-01, RF-03, RF-05 y RF-06 operativos en el MVP de H2, y RF-02, RF-04, RF-07 a RF-09 y RF-11 a RF-13 superados en la UAT de H3, con el 100 % de los casos de prueba de prioridad Alta y el 90 % de los de prioridad Media.
+** *OBJ-PRJ-04 (formar al equipo editorial y entregar la documentación):* formación impartida al 100 % de los usuarios clave y administradores (tarea 4.2) y los cuatro manuales exigidos en la RFP entregados y aceptados en H4 (tarea 4.3).
+* **Límites de alcance y mecanismos de control de cambios:** el alcance es el fijado en la RFP (RF-01 a RF-13) y en la Propuesta. Quedan fuera las aplicaciones móviles nativas, otras competiciones distintas de la liga española, la producción de contenido editorial y las predicciones o apuestas, tal como establece el Mandato. Cualquier modificación sigue este procedimiento formal:
+. Quien detecta la necesidad registra una Solicitud de Cambio (RFC-xx) en el registro de cambios e incidencias del proyecto, con la descripción, el motivo y el requisito afectado.
+. El Jefe de Proyecto del proveedor valora en un máximo de 3 días laborables su impacto en alcance, esfuerzo, coste, plazo y riesgos.
+. Decide el comité de cambios, formado por la Jefa de Proyecto del cliente (Laura Benítez), el Director Funcional (Rubén Sandoval) y el Jefe de Proyecto del proveedor. Si el cambio supera el 5 % del coste de la línea base o retrasa un hito más de 5 días laborables, decide la patrocinadora (Marta Olivares).
+. Si se aprueba, se actualizan la WBS, el calendario y la línea base de coste, y se comunica en el siguiente informe de seguimiento. Ningún cambio se implementa sin una RFC aprobada.
 
 == Plan de Hitos y Entregables
 [cols="1,3,2,3,2", options="header"]
 |===
 | ID | Hito (Estado a alcanzar) | Fecha Planificada | Condiciones de Verificación / Entregable | Dependencias
-| H1 | [Ej. Entorno de desarrollo disponible] | [DD/MM/AAAA] | Servidores operativos y accesos validados | Ninguna
-| H2 | [Ej. Especificaciones aprobadas] | [DD/MM/AAAA] | Documento de análisis firmado por cliente | H1
+| T0 | Contrato firmado y proyecto iniciado | 01/03/2027 | Contrato firmado y reunión de arranque celebrada | Adjudicación de la Propuesta
+| H1 | Especificaciones y diseño aprobados | 02/04/2027 | Documento de diseño funcional y técnico firmado por el Director Funcional y entornos cloud en la UE operativos | T0
+| H2 | Prototipo / MVP entregado | 21/05/2027 | MVP con RF-01, RF-03, RF-05, RF-06 y RF-10 validado por el cliente en el entorno de pruebas | H1
+| H3 | Sistema aceptado en el entorno de pruebas | 09/07/2027 | Acta de pruebas de integración, rendimiento y UAT superadas (100 % de los casos de prioridad Alta y 90 % de los de prioridad Media) | H2
+| H4 | Sistema en producción y proyecto cerrado | 27/08/2027 | Sistema en producción, usuarios formados, documentación entregada y acta de aceptación final firmada | H3
 |===
 
 == Estructura de Desglose del Trabajo (WBS) y Matriz de Responsabilidades
-[Nota: Aplicar la regla de productividad máxima del 85% (15% margen para imponderables). Códigos de rol: **X**=Ejecuta, **D**=Decide en solitario, **d**=Decide conjuntamente, **P**=Gestiona/Controla progreso, **S**=Soporte, **C**=Consultado, **I**=Informado, **A**=Disponible para consejo.]
+*Regla de productividad:* se aplica un factor de productividad máximo del 85 %. Sobre una jornada de 8 horas, cada persona dedica como máximo 6,8 horas productivas al día al proyecto, y el 15 % restante queda como margen para imponderables. Las duraciones de la WBS se han calculado para que ningún perfil supere esa carga diaria en ningún día del proyecto. Para ello se cuenta con 1 Jefe de Proyecto, 1 Consultor Funcional, 1 Arquitecto de Sistemas y 3 Analistas-Programadores, que juntos aportan las 1.950 horas de esfuerzo del proyecto. El calendario es de lunes a viernes y excluye el festivo nacional del 26/03/2027 (Viernes Santo).
 
-[cols="1,3,1,1,1,1,1,1", options="header"]
+*Códigos de rol:* **X**=Ejecuta, **D**=Decide en solitario, **d**=Decide conjuntamente, **P**=Gestiona/Controla progreso, **S**=Soporte, **C**=Consultado, **I**=Informado, **A**=Disponible para consejo. *Perfiles:* **JP**=Jefe de Proyecto, **CF**=Consultor Funcional, **AS**=Arquitecto de Sistemas, **AP**=Analistas-Programadores.
+
+[cols="1,4,1,1,1,1,1,1", options="header"]
 |===
-| WBS | Hito / Actividad / Tarea | Esfuerzo (días/h) | Duración (días) | JP | CF | AS | AP
-| **1** | **Hito 1: Análisis y Diseño** | **15** | **10** | **P** | **D** | **C** | **I**
-| 1.1 | Toma de requerimientos detallados | 8 | 5 | P | X | C | I
-| 1.2 | Diseño funcional y arquitectura | 7 | 5 | P | C | X | S
-| **2** | **Hito 2: Construcción** | **30** | **20** | **P** | **C** | **S** | **X**
+| WBS | Hito / Actividad / Tarea | Esfuerzo (h) | Duración (días) | JP | CF | AS | AP
+| **0** | **Gestión del proyecto (transversal): seguimiento quincenal, informes de avance, comités de hito y gestión de RFC** | **178** | **129** | **X** | **C** | **C** | **I**
+| **1** | **Hito 1: Análisis y diseño** | **284** | **24** | **D** | **d** | **C** | **I**
+| 1.1 | Reunión de arranque y plan de gestión | 18 | 2 | D | C | C | I
+| 1.2 | Toma de requisitos detallados con el cliente | 66 | 9 | P | X | C | I
+| 1.3 | Diseño funcional y prototipo de pantallas | 62 | 8 | P | X | C | S
+| 1.4 | Arquitectura técnica y modelo de datos | 84 | 9 | P | C | X | S
+| 1.5 | Preparación de entornos cloud en la UE | 36 | 4 | P | I | X | S
+| 1.6 | Revisión y aprobación de especificaciones (H1) | 18 | 4 | d | d | C | I
+| **2** | **Hito 2: Construcción del MVP** | **636** | **35** | **P** | **C** | **S** | **X**
+| 2.1 | Integración con la API del proveedor de datos (RF-10) | 162 | 14 | P | I | S | X
+| 2.2 | Backend y API de consulta | 176 | 14 | P | I | S | X
+| 2.3 | Comparador de jugadores y vista de partido (RF-01, RF-03) | 190 | 17 | P | C | S | X
+| 2.4 | Filtros y búsqueda (RF-05, RF-06) | 80 | 8 | P | C | S | X
+| 2.5 | Demostración y validación del MVP (H2) | 28 | 4 | d | d | S | S
+| **3** | **Hito 3: Construcción completa y pruebas** | **584** | **35** | **P** | **C** | **S** | **X**
+| 3.1 | Comparador de equipos, pases y posesiones (RF-02, RF-04) | 158 | 17 | P | C | S | X
+| 3.2 | Cuentas, roles, suscripción premium y publicidad (RF-07, RF-08, RF-12, RF-13) | 172 | 17 | P | C | S | X
+| 3.3 | Panel de administración y exportación (RF-09, RF-11) | 78 | 17 | P | C | S | X
+| 3.4 | Pruebas de integración y rendimiento | 64 | 6 | P | I | X | X
+| 3.5 | Pruebas de aceptación (UAT) y corrección de defectos | 102 | 9 | P | X | S | X
+| 3.6 | Aceptación en el entorno de pruebas (H3) | 10 | 3 | d | d | C | I
+| **4** | **Hito 4: Puesta en producción y cierre** | **268** | **35** | **P** | **C** | **X** | **S**
+| 4.1 | Despliegue en producción | 58 | 5 | P | I | X | S
+| 4.2 | Formación a usuarios y administradores | 16 | 6 | P | X | S | I
+| 4.3 | Documentación de diseño, operación, usuario y administración | 76 | 10 | P | X | X | X
+| 4.4 | Estabilización y soporte tras la puesta en producción | 106 | 25 | P | I | X | X
+| 4.5 | Aceptación final y cierre del proyecto (H4) | 12 | 5 | D | d | I | I
+| | **TOTAL** | **1950** | **129** | | | |
+|===
+
+=== Esfuerzo por perfil y hito
+[cols="3,1,1,1,1,1", options="header"]
+|===
+| Hito / Paquete | JP (h) | CF (h) | AS (h) | AP (h) | Total (h)
+| Hito 1: Análisis y diseño | 36 | 108 | 98 | 42 | 284
+| Hito 2: Construcción del MVP | 22 | 26 | 60 | 528 | 636
+| Hito 3: Construcción completa y pruebas | 34 | 52 | 52 | 446 | 584
+| Hito 4: Puesta en producción y cierre | 30 | 14 | 40 | 184 | 268
+| Gestión del proyecto (transversal) | 178 | 0 | 0 | 0 | 178
+| **Total por perfil** | **300** | **200** | **250** | **1200** | **1950**
 |===
 
 == Secuencia, Calendario y Camino Crítico
 * **Diagrama de Gantt y Red PERT/CPM:**
 +
-// Descomentar la siguiente línea cuando se añada la imagen en recursos/diagramas/
-// image::gantt-planificacion.png[Diagrama de Gantt del Proyecto, width=800]
-* **Análisis del Camino Crítico:** [Listar la secuencia de tareas críticas cuya demora retrasa el proyecto, cuellos de botella y dependencias externas críticas.]
-* **Planificación a corto vs. largo plazo:** [Detalle exhaustivo de la primera etapa y hitos macro para las siguientes.]
+image::gantt-planificacion.png[Diagrama de Gantt del Proyecto, width=800]
++
+NOTE: OpenProject no estaba disponible durante la elaboración de este plan, como se recoge en el acta del 11/12/2026. Por eso la línea base y el Gantt se han elaborado a partir de la WBS con otra herramienta. El diagrama está en `recursos/diagramas/gantt-planificacion.png` y la línea base completa (fechas, predecesoras, horas por perfil y holguras) en `recursos/hojas-calculo/linea-base-planificacion.csv`.
++
+[cols="1,2,2,3,1,1", options="header"]
+|===
+| WBS | Inicio | Fin | Predecesoras | Holgura (días) | Crítica
+| 1.1 | 01/03/2027 | 02/03/2027 | Inicio (T0) | 0 | Sí
+| 1.2 | 03/03/2027 | 15/03/2027 | 1.1 | 0 | Sí
+| 1.3 | 16/03/2027 | 25/03/2027 | 1.2 | 1 | No
+| 1.4 | 16/03/2027 | 29/03/2027 | 1.2 | 0 | Sí
+| 1.5 | 30/03/2027 | 02/04/2027 | 1.4 | 0 | Sí
+| 1.6 | 30/03/2027 | 02/04/2027 | 1.3, 1.4 | 0 | Sí
+| 2.1 | 05/04/2027 | 22/04/2027 | 1.6, 1.5 | 0 | Sí
+| 2.2 | 05/04/2027 | 22/04/2027 | 1.6, 1.5 | 0 | Sí
+| 2.3 | 23/04/2027 | 17/05/2027 | 2.1, 2.2 | 0 | Sí
+| 2.4 | 23/04/2027 | 04/05/2027 | 2.2 | 9 | No
+| 2.5 | 18/05/2027 | 21/05/2027 | 2.3, 2.4 | 0 | Sí
+| 3.1 | 24/05/2027 | 15/06/2027 | 2.5 | 0 | Sí
+| 3.2 | 24/05/2027 | 15/06/2027 | 2.5 | 0 | Sí
+| 3.3 | 24/05/2027 | 15/06/2027 | 2.5 | 0 | Sí
+| 3.4 | 16/06/2027 | 23/06/2027 | 3.1, 3.2, 3.3 | 0 | Sí
+| 3.5 | 24/06/2027 | 06/07/2027 | 3.4 | 0 | Sí
+| 3.6 | 07/07/2027 | 09/07/2027 | 3.5 | 0 | Sí
+| 4.1 | 12/07/2027 | 16/07/2027 | 3.6 | 0 | Sí
+| 4.2 | 19/07/2027 | 26/07/2027 | 4.1 | 19 | No
+| 4.3 | 12/07/2027 | 23/07/2027 | 3.6 | 20 | No
+| 4.4 | 19/07/2027 | 20/08/2027 | 4.1 | 0 | Sí
+| 4.5 | 23/08/2027 | 27/08/2027 | 4.2, 4.3, 4.4 | 0 | Sí
+|===
+* **Análisis del Camino Crítico:** el camino crítico recorre todo el proyecto: 1.1 → 1.2 → 1.4 → 1.5 y 1.6 → 2.1 y 2.2 → 2.3 → 2.5 → 3.1, 3.2 y 3.3 → 3.4 → 3.5 → 3.6 → 4.1 → 4.4 → 4.5. Cada hito coincide con su fecha comprometida en la RFP, así que no hay margen entre hitos y el colchón del proyecto es el 15 % de capacidad reservado por la regla de productividad. Solo tienen holgura 1.3 (1 día), 2.4 (9 días), 4.2 (19 días) y 4.3 (20 días).
+** *Cuellos de botella:* el Arquitecto de Sistemas en la fase de diseño (1.4 y 1.5 cargan su jornada productiva casi al completo) y los tres Analistas-Programadores en las tareas 3.1, 3.2 y 3.3, que se ejecutan en paralelo con su capacidad máxima.
+** *Dependencias externas críticas:* la disponibilidad de la API y de las licencias del proveedor de datos deportivos antes del 05/04/2027 (inicio de 2.1), la firma del diseño por el Director Funcional en H1, y la participación de los usuarios clave del cliente en la UAT (3.5), con la dedicación mínima de 4 horas semanales del Director Funcional que fija el Mandato.
+* **Planificación a corto vs. largo plazo:** se aplica planificación progresiva (rolling wave). La primera etapa, hasta H1, se planifica con detalle diario: arranque el 01/03 y 02/03, requisitos del 03/03 al 15/03 en sesiones con el Director Funcional y el equipo editorial, diseño funcional y arquitectura en paralelo del 16/03 al 29/03, y entornos y revisión del diseño del 30/03 al 02/04. Las etapas H2 a H4 se fijan aquí a nivel de actividad y de hito, y el desglose en tareas de detalle de cada etapa se hace en el comité del hito anterior, sin mover las fechas de los hitos salvo mediante una RFC aprobada.
 
 == Presupuesto Detallado (Estimación Ascendente)
 [Calculado mediante: Coste = Dedicación_Rec × Tiempo × Coste_Unitario + Costes_Sistemas + Otros_Costes]
@@ -57,13 +145,27 @@
 [cols="2,1,1,1,2,3", options="header"]
 |===
 | Implicado / Colectivo | Tipo (Prim/Sec) | Influencia (A/M/B) | Impacto (A/M/B) | Posición (+/N/-) | Estrategia de Acción
-| [Ej. Dirección de Riesgos] | Primario | Alta | Alta | Entusiasta (+) | Mantener informado y validar hitos
-| [Ej. Gestores de Oficina] | Primario | Media | Alta | Opositor (-) | Formación temprana y participación en pruebas
+| Marta Olivares, Directora General (patrocinadora) | Primario | Alta | Alta | Entusiasta (+) | Comité de dirección en cada hito y aprobación de las RFC que superen el 5 % del coste o retrasen un hito más de 5 días
+| Rubén Sandoval, Director de Producto Digital (director funcional) | Primario | Alta | Alta | Entusiasta (+) | Validar requisitos y diseño en H1, el MVP en H2 y la UAT en H3, y participar en el seguimiento quincenal
+| Laura Benítez, Responsable de Proyectos (jefa de proyecto del cliente) | Primario | Alta | Media | Neutral (N) | Seguimiento quincenal conjunto, coordinación del comité de cambios y acceso temprano al plan y a los informes
+| Analistas del equipo editorial (2 personas) | Primario | Media | Alta | Opositor (-) | Participar en la toma de requisitos y en la UAT, ver el prototipo pronto y recibir formación antes de la puesta en producción, explicando que la herramienta les libera de recopilar datos a mano para dedicarse al análisis
+| Redactores del medio | Primario | Media | Media | Neutral (N) | Demostraciones del MVP en H2 y formación sobre la exportación de comparativas para los artículos
+| Proveedor de datos deportivos licenciados | Secundario | Alta | Alta | Neutral (N) | Contrato y acceso a la API cerrados antes del 05/04/2027, con un interlocutor técnico designado y seguimiento en el riesgo correspondiente
+| Lectores y aficionados (usuarios finales) | Secundario | Baja | Alta | Entusiasta (+) | Encuesta de satisfacción en la UAT (objetivo de 4 sobre 5 de OBJ-NEG-02) y comunicación del lanzamiento
+| Anunciantes del medio | Secundario | Media | Media | Neutral (N) | Informar de los nuevos espacios publicitarios (RF-13) antes del lanzamiento
+| Equipo del proveedor (Grupo 17) | Primario | Media | Alta | Entusiasta (+) | Plan de trabajo con carga máxima del 85 %, reuniones internas semanales e informe de avance quincenal
 |===
 
 === Plan de Gestión del Cambio (Componentes Hard y Soft)
-* **Componentes Hard:** [Modificaciones en procesos de negocio, roles, puestos de trabajo y sistemas de RRHH.]
-* **Componentes Soft:** [Identificación de patrocinador interno y "apóstoles", plan de comunicación oportuno, demostraciones tempranas con prototipos y plan de formación de usuarios.]
+* **Componentes Hard:**
+** *Procesos:* la recopilación manual de estadísticas desde webs y hojas de cálculo se sustituye por la consulta y exportación desde MathUp Lab, y la carga de datos pasa a ser automática y supervisada desde el panel de administración.
+** *Roles y puestos:* los dos analistas pasan de recopilar datos a analizarlos y a supervisar la calidad de las cargas. Se crea el rol de administrador de la plataforma, asignado a uno de ellos.
+** *Sistemas:* nueva plataforma en la nube alojada en la UE, pasarela de pago para el plan premium y gestión de espacios publicitarios. Se retiran las hojas de cálculo de estadísticas una vez superada la estabilización (tarea 4.4).
+* **Componentes Soft:**
+** *Patrocinio y apóstoles:* la patrocinadora presenta el proyecto en la reunión de arranque, y el Director Funcional y uno de los analistas actúan como apóstoles del cambio dentro del equipo editorial.
+** *Comunicación:* informe quincenal de avance para el cliente, comunicación interna al equipo editorial en cada hito y anuncio del lanzamiento a los lectores en H4.
+** *Demostraciones tempranas:* prototipo de pantallas al final del diseño (1.3) y demostración del MVP en H2 (2.5), para recoger observaciones antes de la construcción completa.
+** *Formación:* sesiones para usuarios clave y administradores en la tarea 4.2, antes de la estabilización, y manuales de usuario y de administración entregados en la tarea 4.3.
 
 == Plan de Gestión de Riesgos y Contingencias
 [cols="1,3,1,1,1,3,2", options="header"]
