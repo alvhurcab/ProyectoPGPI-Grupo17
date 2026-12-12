@@ -180,3 +180,69 @@ Horas por paquete de trabajo y perfil:
 ** **Usuarios clave de la redacción:** participación en las demostraciones y en la aceptación (UAT) en H3.
 ** **Soporte técnico:** acceso a la API del proveedor de datos, la cuenta de la nube y las licencias, dadas de alta a nombre del cliente.
 
+== Presupuesto del Proyecto
+=== Resumen de Esfuerzos
+[cols="2,1,1,1", options="header"]
+|===
+| Perfil Profesional | Dedicación (horas) | Tarifa Unitaria (€/h) | Coste Total (€)
+| Jefe de Proyecto | 300 | 60 | 18.000
+| Arquitecto de Sistemas | 250 | 55 | 13.750
+| Consultor Funcional | 200 | 50 | 10.000
+| Analista-Programador | 1.200 | 40 | 48.000
+| **Subtotal Personal** | **1.950** | - | **89.750**
+|===
+
+=== Otros Costes (Licencias, Infraestructura, Dietas) y Total
+Detalle de licencias y servicios, que dan de alta a nombre del cliente y se incluyen en el precio, como establece la RFP:
+
+[cols="3,2,1,1", options="header"]
+|===
+| Concepto | Proveedor propuesto | Coste anual (€) | Importe en la oferta (€)
+| Licencia de datos deportivos (eventos de partido de LaLiga, con derechos para medios) | Proveedor de datos de eventos con licencia comercial, a confirmar en H1 mediante solicitud de ofertas | 12.000 | 12.000
+| Servicios cloud de los tres entornos durante el proyecto (6 meses) | Proveedor cloud con región en la UE, a confirmar con el cliente | 12.000 | 6.000
+| **Subtotal licencias y cloud** | - | - | **18.000**
+|===
+
+[cols="3,1", options="header"]
+|===
+| Concepto | Importe (€)
+| Subtotal Recursos Humanos | 89.750
+| Licencias de datos deportivos y servicios cloud | 18.000
+| Otros costes (formación 1.250 € y documentación 1.000 €) | 2.250
+| Subtotal | 110.000
+| Contingencia (10 %) | 11.000
+| **PRESUPUESTO TOTAL (sin IVA)** | **121.000**
+|===
+
+* **Mantenimiento anual (oferta aparte, no incluida en el total):** 18.150 € al año sin IVA, el 15 % del coste de construcción, con efecto desde el fin de la garantía.
+* **Estimación de costes recurrentes:** la licencia de datos (12.000 € al año) y los servicios cloud en producción son costes del cliente tras el proyecto y no forman parte del mantenimiento.
+* **Condiciones:** importes sin IVA; facturación por hitos (20 %, 30 %, 30 % y 20 %); la contingencia solo se consume previa aprobación de la Jefa de Proyecto del cliente.
+
+== Anexos de la Propuesta
+=== Anexo I: Metodología de pruebas y calidad
+[cols="1,3", options="header"]
+|===
+| Nivel | Cómo lo hacemos
+| Unitarias e integración | Pruebas automáticas en cada entrega, con integración continua que bloquea las que fallan.
+| Datos | Validación de cada carga (recuentos, duplicados y rangos) y comparación de métricas clave con el proveedor.
+| Rendimiento | Pruebas de carga con 500 usuarios concurrentes; criterio: menos de 2 segundos en el 95 % de las consultas.
+| Seguridad | Revisión del control de acceso por roles, de la gestión de sesiones y de las vulnerabilidades más comunes (OWASP Top 10).
+| Accesibilidad y compatibilidad | Revisión WCAG 2.1 AA automática y manual, y pruebas en los cuatro navegadores y en móvil.
+| Aceptación (UAT) | Casos de prueba por prioridad, con el criterio de la RFP: 100 % de los de prioridad Alta y 90 % de los de prioridad Media.
+|===
+
+=== Anexo II: Perfiles del equipo clave
+[cols="1,3", options="header"]
+|===
+| Perfil | Responsabilidad y requisitos mínimos
+| Jefe de Proyecto | Gestiona plan, presupuesto, riesgos y cambios; experiencia en proyectos web, como exige la RFP.
+| Arquitecto de Sistemas | Define la arquitectura y los requisitos no funcionales; experiencia en la nube.
+| Consultor Funcional | Recoge y valida requisitos con la redacción; conocimiento del dominio deportivo o de los medios digitales.
+| Analista-Programador (2) | Desarrolla y prueba los módulos; experiencia en aplicaciones web y bases de datos.
+|===
+
+=== Anexo III: Referencias y condiciones contractuales
+* **Referencias:** en lugar de referencias comerciales, ofrecemos entregas incrementales con demostración en cada hito (H1 a H4), de modo que el cliente comprueba el trabajo antes de cada pago.
+* **Garantía:** seis meses desde H4 (hasta el 27/02/2028) para la corrección de defectos, sin coste adicional.
+* **Mantenimiento y nivel de servicio:** 18.150 € al año. Atención de incidencias críticas en un máximo de 4 horas laborables y resolución en 2 días laborables; incidencias no críticas, respuesta en 2 días y resolución en 10 días laborables.
+* **Propiedad intelectual:** el código fuente, la documentación y los entregables pasan a ser propiedad de Cancha Datos Media, S.A., como establece la RFP.
