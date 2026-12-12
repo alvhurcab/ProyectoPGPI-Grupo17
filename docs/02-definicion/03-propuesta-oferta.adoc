@@ -120,3 +120,63 @@ Cómo cumplimos los requisitos no funcionales de la RFP:
 ** **Integración con la pasarela de pago:** se delega en un servicio certificado y se prueba en el entorno de pruebas antes de H3.
 * **Variaciones o mejoras propuestas:** no proponemos variaciones de alcance respecto a la RFP. Añadimos, sin coste adicional, una demostración al final de cada sprint y un entorno de pruebas con datos históricos reales para la aceptación.
 
+== Plan de Trabajo Preliminar
+=== Hitos y Entregables en el Tiempo
+Mantenemos los hitos de la RFP, con fechas relativas a la firma del contrato (T0, 01/03/2027).
+
+[cols="1,3,2,2,3", options="header"]
+|===
+| Hito | Nombre | Fecha | Desde T0 | Entregable
+| T0 | Firma del contrato e inicio | 01/03/2027 | - | Contrato firmado y plan de proyecto
+| H1 | Aprobación de especificaciones y diseño | 02/04/2027 | Semana 5 | Documento de diseño funcional y técnico firmado por el Director Funcional
+| H2 | Entrega de prototipo / MVP | 21/05/2027 | Semana 12 | MVP con RF-01, RF-03, RF-05 y RF-10 validado en el entorno de pruebas
+| H3 | Aceptación en entorno de pruebas | 09/07/2027 | Semana 19 | Acta de pruebas de integración, rendimiento y UAT superadas
+| H4 | Puesta en producción y cierre | 27/08/2027 | Semana 26 | Sistema en producción, usuarios formados y documentación entregada
+|===
+
+La facturación sigue la RFP: 20 % en H1 (24.200 €), 30 % en H2 (36.300 €), 30 % en H3 (36.300 €) y 20 % en H4 (24.200 €). Aceptamos la penalización del 1 % del importe del hito por semana de retraso imputable al contratista, hasta un máximo del 10 %.
+
+=== Especificación de Actividades y Calendario a Alto Nivel
+[cols="1,3,2,2", options="header"]
+|===
+| Paquete | Actividades principales | Inicio | Fin
+| PT0 | Gestión y seguimiento del proyecto | 01/03/2027 | 27/08/2027
+| PT1 | Análisis de requisitos, diseño funcional y técnico | 01/03/2027 | 02/04/2027
+| PT2 | Modelo de datos y carga automática desde el proveedor (RF-10) | 05/04/2027 | 21/05/2027
+| PT3 | Módulos analíticos: comparadores, partido, pases y posesiones, filtros, búsqueda y exportación | 05/04/2027 | 25/06/2027
+| PT4 | Cuentas, roles, suscripción premium y publicidad | 10/05/2027 | 02/07/2027
+| PT5 | Panel de administración | 17/05/2027 | 02/07/2027
+| PT6 | Pruebas de integración y rendimiento, y apoyo a la aceptación (UAT) | 14/06/2027 | 09/07/2027
+| PT7 | Despliegue en producción, formación y documentación | 12/07/2027 | 27/08/2027
+|===
+
+=== Distribución de Tareas en el Equipo a Alto Nivel
+Horas por paquete de trabajo y perfil:
+
+[cols="2,1,1,1,1,1", options="header"]
+|===
+| Paquete | Jefe de Proyecto | Arquitecto | Consultor Funcional | Analista-Programador | Total
+| PT0 Gestión | 150 | 10 | 0 | 0 | 160
+| PT1 Análisis y diseño | 40 | 90 | 100 | 120 | 350
+| PT2 Datos y carga | 15 | 60 | 10 | 200 | 285
+| PT3 Módulos analíticos | 20 | 40 | 40 | 420 | 520
+| PT4 Cuentas, suscripción y publicidad | 15 | 25 | 15 | 220 | 275
+| PT5 Administración | 5 | 10 | 5 | 110 | 130
+| PT6 Pruebas y aceptación | 25 | 10 | 20 | 90 | 145
+| PT7 Despliegue, formación y documentación | 30 | 5 | 10 | 40 | 85
+| **Total** | **300** | **250** | **200** | **1.200** | **1.950**
+|===
+
+== Organización del Proyecto
+* **Estructura del equipo del contratista:**
+** **Jefe de Proyecto:** Pablo Camino Pavón, responsable del plan, el presupuesto, los riesgos y la relación con el cliente.
+** **Arquitecto de Sistemas:** diseña y vela por la solución técnica, el rendimiento y la seguridad.
+** **Consultor Funcional:** traduce las necesidades de la redacción y del dominio deportivo en requisitos y casos de prueba.
+** **Analistas-Programadores:** dos perfiles a lo largo del proyecto, que se encargan del desarrollo y de las pruebas.
+* **Interlocución y recursos requeridos del cliente:**
+** **Director Funcional (Rubén Sandoval):** unas 4 horas semanales para validaciones y decisiones, y la firma del diseño en H1.
+** **Jefa de Proyecto del cliente (Laura Benítez):** reunión de seguimiento quincenal y coordinación de la gestión de cambios.
+** **Patrocinadora (Marta Olivares):** comité de dirección en cada hito (H1 a H4).
+** **Usuarios clave de la redacción:** participación en las demostraciones y en la aceptación (UAT) en H3.
+** **Soporte técnico:** acceso a la API del proveedor de datos, la cuenta de la nube y las licencias, dadas de alta a nombre del cliente.
+
