@@ -75,7 +75,7 @@ Aclaraciones que damos por válidas, salvo indicación contraria del cliente:
 * **Alcance detallado y limitaciones:**
 ** Incluido: análisis, diseño, desarrollo, integración con la API del proveedor de datos, pruebas, apoyo a la aceptación (UAT), despliegue en tres entornos, formación y documentación.
 ** Fuera de la oferta: captación de suscriptores y marketing, aplicaciones móviles nativas, otras competiciones, contenido editorial y predicciones o apuestas.
-** Depende del cliente: contratar y dar de alta, a su nombre, las licencias de datos y las cuentas de la nube, y facilitar los accesos al contratista.
+** Depende del cliente: dar de alta a su nombre las licencias de datos y las cuentas de la nube (su coste está incluido en esta oferta) y facilitar los accesos al contratista.
 * **Productos entregables:**
 ** Aplicación web responsive en producción, con los entornos de desarrollo, pruebas y producción.
 ** Proceso automatizado de carga de datos y panel de administración.
@@ -114,7 +114,7 @@ Cómo cumplimos los requisitos no funcionales de la RFP:
 
 === Temas Críticos y Variaciones respecto a la RFP
 * **Factores críticos identificados:**
-** **Datos del proveedor deportivo** (calidad, cobertura y licencia): contratar la licencia en las primeras semanas, trabajar con una capa de abstracción que permita cambiar de proveedor y usar datos de muestra desde H1.
+** **Datos del proveedor deportivo** (calidad, cobertura y licencia): gestionar el alta de la licencia con el cliente en las primeras semanas, trabajar con una capa de abstracción que permita cambiar de proveedor y usar datos de muestra desde H1.
 ** **Rendimiento con millones de eventos:** modelo analítico con agregados desde el diseño, y pruebas de carga tempranas en H2.
 ** **Retrasos en validaciones del cliente:** plazos de respuesta acordados por hito, y demostraciones quincenales para anticipar decisiones.
 ** **Integración con la pasarela de pago:** se delega en un servicio certificado y se prueba en el entorno de pruebas antes de H3.
