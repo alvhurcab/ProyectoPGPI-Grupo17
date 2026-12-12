@@ -224,15 +224,15 @@ Los riesgos se valoran por su probabilidad (A/M/B) y su impacto (A/M/B). El nive
 [cols="1,3,1,1,1,3,2", options="header"]
 |===
 | ID | Descripción del Riesgo | Prob. (A/M/B) | Impacto (A/M/B) | Nivel | Medidas Preventivas y Plan de Contingencia | Responsable
-| R-01 | La licencia y la API del proveedor de datos deportivos no están disponibles antes del 05/04/2027, inicio de la integración (tarea 2.1) | Media | Alta | Rojo | Preventiva: solicitar ofertas y contratar la licencia en las primeras semanas desde T0, y trabajar con datos de muestra y simuladores (mocks) para avanzar en paralelo. Contingencia: proveedor alternativo gracias a una capa de abstracción de datos, financiado con la reserva. | Arquitecto de Sistemas
+| R-01 | La licencia y la API del proveedor de datos deportivos no están disponibles antes del 05/04/2027, inicio de la integración (tarea 2.1) | Media | Alta | Rojo | Preventiva: gestionar con el cliente el alta de la licencia en las primeras semanas desde T0, y trabajar con datos de muestra y simuladores (mocks) para avanzar en paralelo. Contingencia: proveedor alternativo gracias a una capa de abstracción de datos, financiado con la reserva. | Arquitecto de Sistemas
 | R-02 | Resistencia de los analistas del equipo editorial al nuevo flujo de trabajo | Alta | Media | Rojo | Preventiva: implicarlos en la toma de requisitos, enseñar el prototipo pronto (tarea 1.3), demostración del MVP en H2 y formación antes de la puesta en producción. Contingencia: sesiones de acompañamiento adicionales. | Consultor Funcional
 | R-03 | El rendimiento no alcanza los 2 segundos en el 95 % de las consultas con 500 usuarios concurrentes sobre unos 4 millones de eventos | Media | Alta | Rojo | Preventiva: modelo con agregados precalculados, índices y caché desde el diseño (1.4), y pruebas de carga ya en el MVP. Contingencia: optimización específica de las consultas más lentas con la reserva. | Arquitecto de Sistemas
 | R-04 | Retrasos del cliente en las validaciones del diseño (H1), el MVP (H2) y la UAT (H3) | Media | Media | Ámbar | Preventiva: plazos de respuesta acordados por hito, demostraciones quincenales y dedicación mínima de 4 horas semanales del Director Funcional. Contingencia: escalado a la patrocinadora en el comité de hito. | Jefe de Proyecto
 | R-05 | Sobrecarga o ausencia de personal en los cuellos de botella (Arquitecto en 1.4 y 1.5, y Analistas-Programadores en 3.1 a 3.3) | Baja | Alta | Ámbar | Preventiva: carga máxima del 85 %, documentación continua y conocimiento compartido entre analistas. Contingencia: refuerzo temporal de un perfil con la reserva. | Jefe de Proyecto
 | R-06 | Cambios de alcance sin control que desvían coste o plazo | Media | Media | Ámbar | Preventiva: procedimiento de solicitudes de cambio (RFC) con valoración en 3 días y comité de cambios. Contingencia: aplazar los cambios no críticos a una fase posterior. | Jefe de Proyecto
 | R-07 | Fallo o retraso en la integración de la pasarela de pago del plan premium (RF-12) | Baja | Media | Verde | Preventiva: usar una pasarela certificada PCI DSS y probarla en el entorno de pruebas antes de H3. Contingencia: alternativa de pasarela documentada. | Arquitecto de Sistemas
-| R-08 | Incumplimiento del RGPD o de la accesibilidad WCAG 2.1 AA detectado tarde | Baja | Alta | Ámbar | Preventiva: requisitos de privacidad y accesibilidad desde el prototipo (1.3) y revisiones automáticas en cada entrega y en las pruebas (3.4). Contingencia: corrección prioritaria antes de la UAT. | Responsable de Calidad
-| R-09 | Inconsistencias o huecos en los datos del proveedor (por ejemplo, valores de xG) | Media | Media | Ámbar | Preventiva: validación de cada carga (recuentos, duplicados y rangos) y comparación de métricas clave. Contingencia: reclamación al proveedor y corrección en el panel de administración. | Analista
+| R-08 | Incumplimiento del RGPD o de la accesibilidad WCAG 2.1 AA detectado tarde | Baja | Alta | Ámbar | Preventiva: requisitos de privacidad y accesibilidad desde el prototipo (1.3) y revisiones automáticas en cada entrega y en las pruebas (3.4). Contingencia: corrección prioritaria antes de la UAT. | Consultor Funcional
+| R-09 | Inconsistencias o huecos en los datos del proveedor (por ejemplo, valores de xG) | Media | Media | Ámbar | Preventiva: validación de cada carga (recuentos, duplicados y rangos) y comparación de métricas clave. Contingencia: reclamación al proveedor y corrección en el panel de administración. | Analista-Programador
 |===
 
 La reserva de contingencia de 11.000 € se reparte así:
@@ -248,7 +248,7 @@ La reserva de contingencia de 11.000 € se reparte así:
 | **Total** | **11.000**
 |===
 
-Los riesgos se revisan en cada reunión de seguimiento quincenal. El Responsable de Riesgos actualiza el nivel de cada riesgo y propone nuevos riesgos o el cierre de los materializados.
+Los riesgos se revisan en cada reunión de seguimiento quincenal. La función de Responsable de Riesgos la ejerce el Jefe de Proyecto, que actualiza el nivel de cada riesgo y propone nuevos riesgos o el cierre de los materializados.
 
 == Plan de Aseguramiento de la Calidad
 * **Calidad objetiva:**
@@ -262,4 +262,4 @@ Los riesgos se revisan en cada reunión de seguimiento quincenal. El Responsable
 ** *Validación con usuarios clave en cada hito:* el Director Funcional firma el diseño en H1, valida el MVP en H2 y participa en la UAT en H3, junto con los analistas y redactores del equipo editorial.
 ** *Satisfacción:* encuesta a los usuarios en la UAT, con el objetivo de al menos 4 sobre 5 en OBJ-NEG-02.
 ** *Percepción del cliente:* valoración de la Jefa de Proyecto del cliente en el informe quincenal, con acciones correctoras si baja de lo esperado.
-* **Responsable:** el Responsable de Calidad coordina las revisiones, mantiene los casos de prueba y presenta los indicadores de calidad en cada informe de seguimiento.
+* **Responsable:** la función de Responsable de Calidad la ejerce el Consultor Funcional, que coordina las revisiones, mantiene los casos de prueba y presenta los indicadores de calidad en cada informe de seguimiento.
