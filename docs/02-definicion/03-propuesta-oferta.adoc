@@ -50,7 +50,7 @@ Confirmamos los 13 requisitos de la RFP, que desarrollan los cuatro objetivos de
 | RF-03 | Vista de partido (xG y mapa de tiros) | PT3 | H2 (MVP)
 | RF-04 | Pases y posesiones | PT3 | H3
 | RF-05 | Filtros de consulta | PT3 | H2 (MVP)
-| RF-06 | Búsqueda global | PT3 | H3
+| RF-06 | Búsqueda global | PT3 | H2 (MVP)
 | RF-07 | Cuentas de usuario | PT4 | H3
 | RF-08 | Roles y permisos | PT4 | H3
 | RF-09 | Administración | PT5 | H3
@@ -129,7 +129,7 @@ Mantenemos los hitos de la RFP, con fechas relativas a la firma del contrato (T0
 | Hito | Nombre | Fecha | Desde T0 | Entregable
 | T0 | Firma del contrato e inicio | 01/03/2027 | - | Contrato firmado y plan de proyecto
 | H1 | Aprobación de especificaciones y diseño | 02/04/2027 | Semana 5 | Documento de diseño funcional y técnico firmado por el Director Funcional
-| H2 | Entrega de prototipo / MVP | 21/05/2027 | Semana 12 | MVP con RF-01, RF-03, RF-05 y RF-10 validado en el entorno de pruebas
+| H2 | Entrega de prototipo / MVP | 21/05/2027 | Semana 12 | MVP con RF-01, RF-03, RF-05 y RF-10 (los exigidos por la RFP) y, además, RF-06, validado en el entorno de pruebas
 | H3 | Aceptación en entorno de pruebas | 09/07/2027 | Semana 19 | Acta de pruebas de integración, rendimiento y UAT superadas
 | H4 | Puesta en producción y cierre | 27/08/2027 | Semana 26 | Sistema en producción, usuarios formados y documentación entregada
 |===
@@ -172,7 +172,7 @@ Horas por paquete de trabajo y perfil:
 ** **Jefe de Proyecto:** Pablo Camino Pavón, responsable del plan, el presupuesto, los riesgos y la relación con el cliente.
 ** **Arquitecto de Sistemas:** diseña y vela por la solución técnica, el rendimiento y la seguridad.
 ** **Consultor Funcional:** traduce las necesidades de la redacción y del dominio deportivo en requisitos y casos de prueba.
-** **Analistas-Programadores:** dos perfiles a lo largo del proyecto, que se encargan del desarrollo y de las pruebas.
+** **Analistas-Programadores:** tres perfiles, que se encargan del desarrollo y de las pruebas y que aseguran el paralelismo de la fase de construcción con una carga máxima del 85 %.
 * **Interlocución y recursos requeridos del cliente:**
 ** **Director Funcional (Rubén Sandoval):** unas 4 horas semanales para validaciones y decisiones, y la firma del diseño en H1.
 ** **Jefa de Proyecto del cliente (Laura Benítez):** reunión de seguimiento quincenal y coordinación de la gestión de cambios.
@@ -238,7 +238,7 @@ Detalle de licencias y servicios, que dan de alta a nombre del cliente y se incl
 | Jefe de Proyecto | Gestiona plan, presupuesto, riesgos y cambios; experiencia en proyectos web, como exige la RFP.
 | Arquitecto de Sistemas | Define la arquitectura y los requisitos no funcionales; experiencia en la nube.
 | Consultor Funcional | Recoge y valida requisitos con la redacción; conocimiento del dominio deportivo o de los medios digitales.
-| Analista-Programador (2) | Desarrolla y prueba los módulos; experiencia en aplicaciones web y bases de datos.
+| Analista-Programador (3) | Desarrolla y prueba los módulos; experiencia en aplicaciones web y bases de datos.
 |===
 
 === Anexo III: Referencias y condiciones contractuales
