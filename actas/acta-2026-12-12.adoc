@@ -1,0 +1,34 @@
+= Acta de Reunión: Reglas de la presentación y plan hasta la entrega de MathUp Lab
+:revdate: 2026-12-12
+:icons: font
+
+* **Fecha y Hora:** 12/12/2026 - 16:30
+* **Tipo de Reunión:** Interna de equipo (coordinación por mensajería)
+* **Asistentes:** Pablo Camino Pavón (@pabcampav), Álvaro Hurtado Caballero (@alvhurcab)
+
+== Orden del Día
+. Estado de las PR del Mandato y del acta.
+. Reglas de la presentación del proyecto indicadas por el profesor.
+. Plan de acción hasta la entrega.
+
+== Acuerdos y Decisiones Tomadas
+* **Estado de las PR:** Álvaro mergea el 12/12/2026 la PR #7 (correcciones del Mandato) y la PR #6 (acta del 11/12). El Mandato en `main` incluye ya el ROI calculado con 140.000 € y los roles separados.
+* **Fecha de entrega:** el grupo mantiene la entrega del miércoles 16/12/2026. Las fechas que figuran en la plataforma docente para cada documento no se corresponden con ese calendario y no se tienen en cuenta.
+* **Reglas de la presentación (indicadas por el profesor):**
+** Exposición del equipo de 15 a 20 minutos ante la Dirección de la empresa, seguida de 5 a 10 minutos de preguntas dirigidas al azar a cualquier integrante sobre cualquier parte del proyecto.
+** Deben intervenir todos los miembros del grupo, cada uno con un rol distinto durante la defensa: Patrocinador/Cliente, Jefe de Proyecto, Responsable Técnico/Arquitecto y Responsable de Calidad/Riesgos.
+** Secciones: (1) Caso de Negocio, Mandato y Contratación; (2) Planificación Detallada y Organización; (3) Simulación Dual de Seguimiento; (4) Cierre Ordinario frente a Protocolo de Cierre Abrupto.
+** Soporte: presentación ejecutiva de 10 a 15 diapositivas, alojada en el repositorio bajo `docs/presentacion/`, y copia en PDF enviada por la plataforma docente. El PDF no se sube al repositorio porque `.gitignore` excluye los archivos PDF.
+* **Roles en la defensa:** al ser un grupo de dos personas, cada miembro cubrirá dos de los cuatro roles. El reparto concreto de roles y secciones se fijará antes de la defensa.
+
+== Plan de Acción (Tareas Asignadas)
+[cols="3,2,2", options="header"]
+|===
+| Acción | Responsable | Fecha Límite
+| Abrir la PR de la presentación en `docs/presentacion/` | Pablo Camino Pavón | 15/12/2026
+| Aprobar la PR de la presentación | Álvaro Hurtado Caballero | 15/12/2026
+| Mergear la PR de la presentación | Álvaro Hurtado Caballero | 16/12/2026
+| Fijar el reparto de roles y secciones de la defensa | Ambos | 15/12/2026
+| Confirmar con el profesor que, siendo dos integrantes, cada uno cubre dos roles, y la fecha de la defensa | Pablo Camino Pavón | Cuando el profesor responda
+| Enviar la copia en PDF de la presentación por la plataforma docente | Ambos | Antes de la defensa
+|===
