@@ -1,0 +1,24 @@
+﻿WBS;Tarea;Inicio;Fin;Duración (días laborables);Predecesoras;Horas JP;Horas CF;Horas AS;Horas AP;Horas totales;Holgura (días);Camino crítico
+0;Gestión del proyecto (transversal);01/03/2027;27/08/2027;129;;178;0;0;0;178;-;No
+1.1;Reunión de arranque y plan de gestión;01/03/2027;02/03/2027;2;;10;4;4;0;18;0;Sí
+1.2;Toma de requisitos detallados con el cliente;03/03/2027;15/03/2027;9;1.1;8;50;8;0;66;0;Sí
+1.3;Diseño funcional y prototipo de pantallas;16/03/2027;25/03/2027;8;1.2;4;40;2;16;62;1;No
+1.4;Arquitectura técnica y modelo de datos;16/03/2027;29/03/2027;9;1.2;4;6;58;16;84;0;Sí
+1.5;Preparación de entornos cloud en la UE;30/03/2027;02/04/2027;4;1.4;2;0;24;10;36;0;Sí
+1.6;Revisión y aprobación de especificaciones (H1);30/03/2027;02/04/2027;4;1.3 1.4;8;8;2;0;18;0;Sí
+2.1;Integración con la API del proveedor de datos (RF-10);05/04/2027;22/04/2027;14;1.6 1.5;4;0;28;130;162;0;Sí
+2.2;Backend y API de consulta;05/04/2027;22/04/2027;14;1.6 1.5;4;0;22;150;176;0;Sí
+2.3;Comparador de jugadores y vista de partido (RF-01, RF-03);23/04/2027;17/05/2027;17;2.1 2.2;4;12;4;170;190;0;Sí
+2.4;Filtros y búsqueda (RF-05, RF-06);23/04/2027;04/05/2027;8;2.2;2;6;2;70;80;9;No
+2.5;Demostración y validación del MVP (H2);18/05/2027;21/05/2027;4;2.3 2.4;8;8;4;8;28;0;Sí
+3.1;Comparador de equipos, pases y posesiones (RF-02, RF-04);24/05/2027;15/06/2027;17;2.5;4;10;4;140;158;0;Sí
+3.2;Cuentas, roles, suscripción premium y publicidad (RF-07, RF-08, RF-12, RF-13);24/05/2027;15/06/2027;17;2.5;6;10;16;140;172;0;Sí
+3.3;Panel de administración y exportación (RF-09, RF-11);24/05/2027;15/06/2027;17;2.5;2;6;4;66;78;0;Sí
+3.4;Pruebas de integración y rendimiento;16/06/2027;23/06/2027;6;3.1 3.2 3.3;4;0;20;40;64;0;Sí
+3.5;Pruebas de aceptación (UAT) y corrección de defectos;24/06/2027;06/07/2027;9;3.4;12;24;6;60;102;0;Sí
+3.6;Aceptación en el entorno de pruebas (H3);07/07/2027;09/07/2027;3;3.5;6;2;2;0;10;0;Sí
+4.1;Despliegue en producción;12/07/2027;16/07/2027;5;3.6;4;0;20;34;58;0;Sí
+4.2;Formación a usuarios y administradores;19/07/2027;26/07/2027;6;4.1;4;10;2;0;16;19;No
+4.3;Documentación de diseño, operación, usuario y administración;12/07/2027;23/07/2027;10;3.6;4;4;8;60;76;20;No
+4.4;Estabilización y soporte tras la puesta en producción;19/07/2027;20/08/2027;25;4.1;8;0;8;90;106;0;Sí
+4.5;Aceptación final y cierre del proyecto (H4);23/08/2027;27/08/2027;5;4.2 4.3 4.4;10;0;2;0;12;0;Sí
