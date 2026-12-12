@@ -1,0 +1,45 @@
+= Acta de Reunión: Coordinación del Mandato y la RFP de MathUp Lab
+:revdate: 2026-12-11
+:icons: font
+
+* **Fecha y Hora:** 11/12/2026 - 09:25
+* **Tipo de Reunión:** Interna de equipo (coordinación por mensajería)
+* **Asistentes:** Pablo Camino Pavón (@pabcampav), Álvaro Hurtado Caballero (@alvhurcab)
+
+== Orden del Día
+. Estado de OpenProject.
+. Revisión de la PR del Mandato y de la RFP.
+. Alineación de objetivos de negocio, presupuesto y roles entre el Mandato y la RFP.
+
+== Acuerdos y Decisiones Tomadas
+* **OpenProject:** Álvaro ha accedido con su UVUS (la contraseña inicial debe escribirse a mano, no pegarse). El proyecto `pgpi-2627-grupo17` no existe todavía y Álvaro no dispone de la opción para crear proyectos. Además, OpenProject no está disponible por el momento. El grupo lo ha hablado con el profesor, que avisará cuando vuelva a estar operativo. Si no vuelve a tiempo para la entrega, el grupo elaborará la línea base y el Gantt con otra herramienta, guardará los resultados en `recursos/` e indicará en cada documento afectado que OpenProject no estaba disponible, con referencia a esta acta. Si el servicio vuelve antes de la entrega, se sustituirán por capturas reales de OpenProject.
+* **Revisión del Mandato:** Álvaro aprueba y mergea la PR #4 el 11/12/2026 y deja dos correcciones pendientes, que Pablo aplica en una PR nueva sobre la rama `fase1/mandato-proyecto`:
+** El ROI se calcula con el presupuesto máximo autorizado de 140.000 €, porque la oferta de 121.000 € aún no existe en la fecha del Mandato. Con esa base, el retorno de la inversión es de unos 16 meses, dentro del objetivo de 18 meses.
+** Se separan los roles del cliente: Rubén Sandoval conserva el de Director Funcional y se designa a Laura Benítez, Responsable de Proyectos (personaje ficticio), como Jefa de Proyecto del cliente.
+* **Objetivos de negocio:** el Mandato y la RFP usan los mismos identificadores. OBJ-NEG-01 a 03 coinciden en ambos documentos y OBJ-NEG-04 (rentabilización mediante plan premium y publicidad) está cubierto en la RFP por RF-07, RF-08, RF-12 y RF-13.
+* **Presupuesto:** el presupuesto máximo autorizado en el Mandato y de licitación en la RFP es de 140.000 € sin IVA. La oferta de referencia del grupo (121.000 €) se calculará en la Propuesta.
+* **Revisión de la RFP:** Álvaro abre la PR #5 con la RFP (RF-01 a RF-13) y aplica los dos ajustes que pide Pablo (licencias incluidas en el presupuesto de licitación y Jefa de Proyecto del cliente). Pablo mergea la PR #5 en `main` el 11/12/2026.
+* **Orden de entrega:** el Mandato ya está en `main`, de modo que la RFP puede mergearse con la trazabilidad Mandato → RFP intacta. En las PR siguientes, la aprobación y el merge se hacen en días distintos.
+* **Reparto de documentos:** Pablo es autor de la Propuesta (03) y del Seguimiento exitoso (05), y Álvaro los revisa. Álvaro es autor de la Planificación detallada (04, con la parte de presupuesto, riesgos y calidad de Pablo) y del Seguimiento fallido (06) con el registro de cambios e incidencias, y Pablo los revisa. Pablo abre el Cierre (07) con su parte de cierre abrupto, Álvaro añade el cierre ordinario y Álvaro lo revisa.
+* **Regla de revisión:** cada PR se aprueba un día y la mergea el revisor al día siguiente.
+* **Calendario de PR:** las PR de la Propuesta y la Planificación se abren el 12/12/2026, las de los Seguimientos y el registro de cambios el 13/12/2026 y la del Cierre el 14/12/2026. Los merges se hacen entre el 12/12/2026 y el 16/12/2026.
+* **Fecha de entrega:** miércoles 16/12/2026, con el tag `v1.0-entrega-final` y el enlace subido a la plataforma docente.
+
+== Plan de Acción (Tareas Asignadas)
+[cols="3,2,2", options="header"]
+|===
+| Acción | Responsable | Fecha Límite
+| Esperar el aviso del profesor sobre OpenProject y crear entonces el proyecto del grupo | Ambos | Cuando el profesor avise
+| Abrir la PR con las dos correcciones del Mandato | Pablo Camino Pavón | 11/12/2026 (completado)
+| Revisar la PR de la RFP (#5) y dejar sus comentarios | Pablo Camino Pavón | 11/12/2026 (completado)
+| Aprobar la PR de las correcciones del Mandato y mergearla otro día | Álvaro Hurtado Caballero | 12/12/2026
+| Ajustar la RFP según la revisión (licencias y Jefa de Proyecto del cliente) | Álvaro Hurtado Caballero | 11/12/2026 (completado)
+| Mergear la PR de la RFP (#5) una vez ajustada | Pablo Camino Pavón | 11/12/2026 (completado)
+| Revisar y mergear la PR de esta acta | Álvaro Hurtado Caballero | 12/12/2026
+| Abrir la PR de la Propuesta | Pablo Camino Pavón | 12/12/2026
+| Abrir la PR de la Planificación detallada | Álvaro Hurtado Caballero | 12/12/2026
+| Abrir la PR del Seguimiento exitoso | Pablo Camino Pavón | 13/12/2026
+| Abrir las PR del Seguimiento fallido y del registro de cambios | Álvaro Hurtado Caballero | 13/12/2026
+| Abrir la PR del Cierre | Pablo Camino Pavón | 14/12/2026
+| Mergear el Cierre, hacer la comprobación final y crear el tag de entrega | Ambos | 16/12/2026
+|===
