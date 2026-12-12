@@ -1,73 +1,85 @@
-= Propuesta Técnica y Económica: [Nombre del Proyecto]
-:author: [Empresa Proveedora / Equipo de Proyecto]
+= Propuesta Técnica y Económica: MathUp Lab
+:author: Pablo Camino Pavón (Jefe de Proyecto), Grupo 17 (equipo proveedor)
 :revnumber: 1.0
-:revdate: {docdate}
+:revdate: 12/02/2027
 :toc:
 :sectnums:
 :icons: font
 
+[cols="1,3"]
+|===
+| **Código de Proyecto** | PRJ-2026-17
+| **Nombre del Proyecto** | MathUp Lab: plataforma web interactiva de estadísticas deportivas de la liga española
+| **Cliente** | Cancha Datos Media, S.A. (Patrocinadora: Marta Olivares; Director Funcional: Rubén Sandoval; Jefa de Proyecto del cliente: Laura Benítez)
+| **Proveedor** | Grupo 17 (equipo proveedor)
+| **Referencia** | Respuesta a la RFP de MathUp Lab, publicada el 25/01/2027
+| **Fecha de entrega de la propuesta** | 12/02/2027
+| **Validez de la oferta** | 60 días desde su entrega (hasta el 13/04/2027)
+|===
+
+NOTE: Cancha Datos Media, S.A. y las personas citadas son ficticias y se utilizan únicamente para el caso de estudio de la asignatura PGPI.
+
 == Resumen para la Dirección (Ejecutivo)
-[Síntesis orientada a los órganos de decisión del cliente: comprensión del problema de negocio, valor diferencial de nuestra propuesta, plazo total e inversión requerida.]
+Cancha Datos Media necesita convertir sus estadísticas de fútbol, hoy recopiladas a mano y publicadas en tablas estáticas, en un producto digital propio que reduzca el trabajo de la redacción y genere ingresos. Nuestra propuesta es construir MathUp Lab como aplicación web responsive con los 13 requisitos funcionales de la RFP (RF-01 a RF-13), con carga automática de datos y un plan premium con publicidad.
+
+* **Valor diferencial:** entregas incrementales con demostración en cada hito (H1 a H4), de modo que el cliente ve y valida el trabajo antes de cada pago. Un MVP operativo en H2 permite comprobar pronto las funciones clave: comparador de jugadores, vista de partido, filtros y carga de datos.
+* **Plazo total:** unos seis meses, desde la firma del contrato (01/03/2027) hasta la puesta en producción (27/08/2027), con los mismos hitos que fija la RFP.
+* **Inversión:** **121.000 € sin IVA**, que incluye una contingencia del 10 %. Es un 13,6 % inferior al presupuesto máximo de licitación (140.000 €). Las licencias de datos y los servicios cloud están incluidos y detallados en el apartado de presupuesto.
+* **Después del proyecto:** garantía de seis meses desde H4 y una oferta de mantenimiento anual, aparte, de 18.150 € al año (15 % del coste de construcción).
 
 == Introducción
 === Comprensión de la Situación de Partida
-[Demostrar que se entiende el negocio del cliente, sus puntos de dolor y el impacto organizativo del proyecto.]
+Cancha Datos Media es un medio deportivo digital centrado en el fútbol español. Su audiencia, formada por aficionados y analistas, pide métricas avanzadas (xG, mapas de tiros, redes de pases, posesiones), pero la empresa no dispone de una herramienta propia para ofrecerlas.
+
+Entendemos tres puntos de dolor:
+
+* **Coste operativo:** la redacción recopila los datos a mano desde varias webs y hojas de cálculo, y dedica gran parte de su jornada a preparar cifras en lugar de analizarlas.
+* **Experiencia del lector:** las estadísticas se muestran como tablas e imágenes estáticas, sin comparar ni filtrar.
+* **Ausencia de ingresos propios:** las estadísticas no son hoy un producto monetizable, mientras otros medios ya cobran por herramientas similares.
+
+El impacto organizativo es claro: la redacción pasará de recopilar datos a consultarlos y exportarlos desde la plataforma, y necesitará un administrador que supervise las cargas de datos y los usuarios.
 
 === Comprensión de los Requerimientos
-[Confirmación de los requisitos de la RFP y aclaraciones técnicas o funcionales relevantes.]
+Confirmamos los 13 requisitos de la RFP, que desarrollan los cuatro objetivos de negocio del Mandato (OBJ-NEG-01 a 04). La tabla siguiente muestra cómo los cubrimos.
+
+[cols="1,3,1,1", options="header"]
+|===
+| ID | Requisito | Paquete | Hito
+| RF-01 | Comparador de jugadores | PT3 | H2 (MVP)
+| RF-02 | Comparador de equipos | PT3 | H3
+| RF-03 | Vista de partido (xG y mapa de tiros) | PT3 | H2 (MVP)
+| RF-04 | Pases y posesiones | PT3 | H3
+| RF-05 | Filtros de consulta | PT3 | H2 (MVP)
+| RF-06 | Búsqueda global | PT3 | H3
+| RF-07 | Cuentas de usuario | PT4 | H3
+| RF-08 | Roles y permisos | PT4 | H3
+| RF-09 | Administración | PT5 | H3
+| RF-10 | Carga de datos | PT2 | H2 (MVP)
+| RF-11 | Exportación (PNG y CSV) | PT3 | H3
+| RF-12 | Suscripción premium | PT4 | H3
+| RF-13 | Espacios publicitarios | PT4 | H3
+|===
+
+Aclaraciones que damos por válidas, salvo indicación contraria del cliente:
+
+* Los valores de xG y xA los proporciona el proveedor de datos deportivos. No desarrollamos un modelo propio de cálculo.
+* La plataforma cubre una sola competición (LaLiga) con cinco temporadas históricas y la actual, como indica la RFP.
+* Los pagos los gestiona una pasarela externa certificada PCI DSS. La plataforma no almacena datos de tarjeta.
 
 == Objetivos y Alcance de la Propuesta
-* **Objetivos comprometidos:** [Alineados con la RFP.]
-* **Alcance detallado y limitaciones:** [Qué incluye exactamente nuestra oferta y qué queda fuera o depende del cliente.]
-* **Productos entregables:** [Lista cerrada de entregables de software, infraestructura y documentación.]
+* **Objetivos comprometidos:** los cuatro objetivos de negocio del Mandato, traducidos en estos compromisos del proyecto:
+** **OBJ-NEG-01 (centralizar las métricas):** RF-01 a RF-04 y RF-10, con una única fuente de datos propia.
+** **OBJ-NEG-02 (interactividad y experiencia):** RF-05, RF-06, RF-07 y RF-11, con respuesta inferior a 2 segundos en el 95 % de las consultas y accesibilidad WCAG 2.1 AA.
+** **OBJ-NEG-03 (reducir el trabajo manual):** RF-09, RF-10 y RF-11, con carga automática de datos y exportación para la redacción.
+** **OBJ-NEG-04 (rentabilizar la plataforma):** RF-07, RF-08, RF-12 y RF-13, con plan premium y espacios publicitarios.
+* **Alcance detallado y limitaciones:**
+** Incluido: análisis, diseño, desarrollo, integración con la API del proveedor de datos, pruebas, apoyo a la aceptación (UAT), despliegue en tres entornos, formación y documentación.
+** Fuera de la oferta: captación de suscriptores y marketing, aplicaciones móviles nativas, otras competiciones, contenido editorial y predicciones o apuestas.
+** Depende del cliente: contratar y dar de alta, a su nombre, las licencias de datos y las cuentas de la nube, y facilitar los accesos al contratista.
+* **Productos entregables:**
+** Aplicación web responsive en producción, con los entornos de desarrollo, pruebas y producción.
+** Proceso automatizado de carga de datos y panel de administración.
+** Plan de suscripción premium y espacios publicitarios operativos.
+** Documento de diseño funcional y técnico, manual de operación y despliegue, manual de usuario y manual de administración.
+** Formación a usuarios clave y a administradores.
 
-== Enfoque del Trabajo y Solución Técnica
-=== Método de Trabajo
-[Metodología de desarrollo y gestión propuesta (ej. ciclo iterativo/incremental por releases para minimizar riesgos de integración).]
-
-=== Productos, Arquitectura y Tecnología
-[Descripción de la arquitectura propuesta, tecnologías seleccionadas (justificando su madurez y estabilidad) y cumplimiento de requisitos no funcionales.]
-
-=== Temas Críticos y Variaciones respecto a la RFP
-* **Factores críticos identificados:** [Riesgos iniciales detectados y cómo nuestro enfoque los mitiga.]
-* **Variaciones o mejoras propuestas:** [Desviaciones justificadas respecto a la RFP o mejoras de valor añadido.]
-
-== Plan de Trabajo Preliminar
-=== Hitos y Entregables en el Tiempo
-[Tabla de hitos comprometidos y fechas relativas desde la firma del contrato (T0).]
-
-=== Especificación de Actividades y Calendario a Alto Nivel
-[Agrupación de trabajos por fases/paquetes de trabajo y cronograma macro.]
-
-=== Distribución de Tareas en el Equipo a Alto Nivel
-[Asignación preliminar de perfiles a cada paquete de trabajo.]
-
-== Organización del Proyecto
-* **Estructura del equipo del contratista:** [Organigrama, Jefe de Proyecto asignado y perfiles técnicos.]
-* **Interlocución y recursos requeridos del cliente:** [Dedicación esperada de usuarios clave, responsables funcionales y soporte técnico del cliente.]
-
-== Presupuesto del Proyecto
-=== Resumen de Esfuerzos
-[cols="2,1,1,1", options="header"]
-|===
-| Perfil Profesional | Dedicación (horas/días) | Tarifa Unitaria (€) | Coste Total (€)
-| Jefe de Proyecto | [XX] | [XX €] | [X.XXX €]
-| Arquitecto de Sistemas | [XX] | [XX €] | [X.XXX €]
-| Analista / Programador | [XX] | [XX €] | [X.XXX €]
-| **Subtotal Personal** | **[XX]** | - | **[XX.XXX €]**
-|===
-
-=== Otros Costes (Licencias, Infraestructura, Dietas) y Total
-[cols="3,1", options="header"]
-|===
-| Concepto | Importe (€)
-| Subtotal Recursos Humanos | [XX.XXX €]
-| Licencias de Software / Equipamiento | [X.XXX €]
-| Otros costes (formación, desplazamientos, etc.) | [X.XXX €]
-| **PRESUPUESTO TOTAL (sin IVA)** | **[XX.XXX €]**
-|===
-
-== Anexos de la Propuesta
-* **Anexo I:** Metodología detallada de pruebas y calidad.
-* **Anexo II:** Resúmenes profesionales (CVs) del equipo clave.
-* **Anexo III:** Referencias en proyectos similares y condiciones contractuales (garantías, acuerdos de nivel de servicio/mantenimiento).
