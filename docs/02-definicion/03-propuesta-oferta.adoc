@@ -1,73 +1,248 @@
-= Propuesta Técnica y Económica: [Nombre del Proyecto]
-:author: [Empresa Proveedora / Equipo de Proyecto]
+= Propuesta Técnica y Económica: MathUp Lab
+:author: Pablo Camino Pavón (Jefe de Proyecto), Grupo 17 (equipo proveedor)
 :revnumber: 1.0
-:revdate: {docdate}
+:revdate: 12/02/2027
 :toc:
 :sectnums:
 :icons: font
 
+[cols="1,3"]
+|===
+| **Código de Proyecto** | PRJ-2026-17
+| **Nombre del Proyecto** | MathUp Lab: plataforma web interactiva de estadísticas deportivas de la liga española
+| **Cliente** | Cancha Datos Media, S.A. (Patrocinadora: Marta Olivares; Director Funcional: Rubén Sandoval; Jefa de Proyecto del cliente: Laura Benítez)
+| **Proveedor** | Grupo 17 (equipo proveedor)
+| **Referencia** | Respuesta a la RFP de MathUp Lab, publicada el 25/01/2027
+| **Fecha de entrega de la propuesta** | 12/02/2027
+| **Validez de la oferta** | 60 días desde su entrega (hasta el 13/04/2027)
+|===
+
+NOTE: Cancha Datos Media, S.A. y las personas citadas son ficticias y se utilizan únicamente para el caso de estudio de la asignatura PGPI.
+
 == Resumen para la Dirección (Ejecutivo)
-[Síntesis orientada a los órganos de decisión del cliente: comprensión del problema de negocio, valor diferencial de nuestra propuesta, plazo total e inversión requerida.]
+Cancha Datos Media necesita convertir sus estadísticas de fútbol, hoy recopiladas a mano y publicadas en tablas estáticas, en un producto digital propio que reduzca el trabajo de la redacción y genere ingresos. Nuestra propuesta es construir MathUp Lab como aplicación web responsive con los 13 requisitos funcionales de la RFP (RF-01 a RF-13), con carga automática de datos y un plan premium con publicidad.
+
+* **Valor diferencial:** entregas incrementales con demostración en cada hito (H1 a H4), de modo que el cliente ve y valida el trabajo antes de cada pago. Un MVP operativo en H2 permite comprobar pronto las funciones clave: comparador de jugadores, vista de partido, filtros y carga de datos.
+* **Plazo total:** unos seis meses, desde la firma del contrato (01/03/2027) hasta la puesta en producción (27/08/2027), con los mismos hitos que fija la RFP.
+* **Inversión:** **121.000 € sin IVA**, que incluye una contingencia del 10 %. Es un 13,6 % inferior al presupuesto máximo de licitación (140.000 €). Las licencias de datos y los servicios cloud están incluidos y detallados en el apartado de presupuesto.
+* **Después del proyecto:** garantía de seis meses desde H4 y una oferta de mantenimiento anual, aparte, de 18.150 € al año (15 % del coste de construcción).
 
 == Introducción
 === Comprensión de la Situación de Partida
-[Demostrar que se entiende el negocio del cliente, sus puntos de dolor y el impacto organizativo del proyecto.]
+Cancha Datos Media es un medio deportivo digital centrado en el fútbol español. Su audiencia, formada por aficionados y analistas, pide métricas avanzadas (xG, mapas de tiros, redes de pases, posesiones), pero la empresa no dispone de una herramienta propia para ofrecerlas.
+
+Entendemos tres puntos de dolor:
+
+* **Coste operativo:** la redacción recopila los datos a mano desde varias webs y hojas de cálculo, y dedica gran parte de su jornada a preparar cifras en lugar de analizarlas.
+* **Experiencia del lector:** las estadísticas se muestran como tablas e imágenes estáticas, sin comparar ni filtrar.
+* **Ausencia de ingresos propios:** las estadísticas no son hoy un producto monetizable, mientras otros medios ya cobran por herramientas similares.
+
+El impacto organizativo es claro: la redacción pasará de recopilar datos a consultarlos y exportarlos desde la plataforma, y necesitará un administrador que supervise las cargas de datos y los usuarios.
 
 === Comprensión de los Requerimientos
-[Confirmación de los requisitos de la RFP y aclaraciones técnicas o funcionales relevantes.]
+Confirmamos los 13 requisitos de la RFP, que desarrollan los cuatro objetivos de negocio del Mandato (OBJ-NEG-01 a 04). La tabla siguiente muestra cómo los cubrimos.
+
+[cols="1,3,1,1", options="header"]
+|===
+| ID | Requisito | Paquete | Hito
+| RF-01 | Comparador de jugadores | PT3 | H2 (MVP)
+| RF-02 | Comparador de equipos | PT3 | H3
+| RF-03 | Vista de partido (xG y mapa de tiros) | PT3 | H2 (MVP)
+| RF-04 | Pases y posesiones | PT3 | H3
+| RF-05 | Filtros de consulta | PT3 | H2 (MVP)
+| RF-06 | Búsqueda global | PT3 | H2 (MVP)
+| RF-07 | Cuentas de usuario | PT4 | H3
+| RF-08 | Roles y permisos | PT4 | H3
+| RF-09 | Administración | PT5 | H3
+| RF-10 | Carga de datos | PT2 | H2 (MVP)
+| RF-11 | Exportación (PNG y CSV) | PT3 | H3
+| RF-12 | Suscripción premium | PT4 | H3
+| RF-13 | Espacios publicitarios | PT4 | H3
+|===
+
+Aclaraciones que damos por válidas, salvo indicación contraria del cliente:
+
+* Los valores de xG y xA los proporciona el proveedor de datos deportivos. No desarrollamos un modelo propio de cálculo.
+* La plataforma cubre una sola competición (LaLiga) con cinco temporadas históricas y la actual, como indica la RFP.
+* Los pagos los gestiona una pasarela externa certificada PCI DSS. La plataforma no almacena datos de tarjeta.
 
 == Objetivos y Alcance de la Propuesta
-* **Objetivos comprometidos:** [Alineados con la RFP.]
-* **Alcance detallado y limitaciones:** [Qué incluye exactamente nuestra oferta y qué queda fuera o depende del cliente.]
-* **Productos entregables:** [Lista cerrada de entregables de software, infraestructura y documentación.]
+* **Objetivos comprometidos:** los cuatro objetivos de negocio del Mandato, traducidos en estos compromisos del proyecto:
+** **OBJ-NEG-01 (centralizar las métricas):** RF-01 a RF-04 y RF-10, con una única fuente de datos propia.
+** **OBJ-NEG-02 (interactividad y experiencia):** RF-05, RF-06, RF-07 y RF-11, con respuesta inferior a 2 segundos en el 95 % de las consultas y accesibilidad WCAG 2.1 AA.
+** **OBJ-NEG-03 (reducir el trabajo manual):** RF-09, RF-10 y RF-11, con carga automática de datos y exportación para la redacción.
+** **OBJ-NEG-04 (rentabilizar la plataforma):** RF-07, RF-08, RF-12 y RF-13, con plan premium y espacios publicitarios.
+* **Alcance detallado y limitaciones:**
+** Incluido: análisis, diseño, desarrollo, integración con la API del proveedor de datos, pruebas, apoyo a la aceptación (UAT), despliegue en tres entornos, formación y documentación.
+** Fuera de la oferta: captación de suscriptores y marketing, aplicaciones móviles nativas, otras competiciones, contenido editorial y predicciones o apuestas.
+** Depende del cliente: contratar y dar de alta, a su nombre, las licencias de datos y las cuentas de la nube, y facilitar los accesos al contratista.
+* **Productos entregables:**
+** Aplicación web responsive en producción, con los entornos de desarrollo, pruebas y producción.
+** Proceso automatizado de carga de datos y panel de administración.
+** Plan de suscripción premium y espacios publicitarios operativos.
+** Documento de diseño funcional y técnico, manual de operación y despliegue, manual de usuario y manual de administración.
+** Formación a usuarios clave y a administradores.
 
 == Enfoque del Trabajo y Solución Técnica
 === Método de Trabajo
-[Metodología de desarrollo y gestión propuesta (ej. ciclo iterativo/incremental por releases para minimizar riesgos de integración).]
+Proponemos un desarrollo **iterativo e incremental** en sprints de dos semanas, alineados con la reunión de seguimiento quincenal que exige la RFP. Cada sprint termina con una demostración al Director Funcional y un informe de avance escrito.
+
+* **Releases:** MVP en H2 (21/05/2027) y versión completa para pruebas en H3 (09/07/2027). Cada release se valida en el entorno de pruebas antes de pasar a producción.
+* **Gestión:** el Jefe de Proyecto planifica, controla el alcance y los riesgos, y gestiona las incidencias y solicitudes de cambio (RFC) en OpenProject, coordinado con la Jefa de Proyecto del cliente. Todo cambio se valora en coste y plazo antes de aprobarse.
+* **Calidad:** pruebas automatizadas en cada entrega e integración continua, como detalla el Anexo I.
 
 === Productos, Arquitectura y Tecnología
-[Descripción de la arquitectura propuesta, tecnologías seleccionadas (justificando su madurez y estabilidad) y cumplimiento de requisitos no funcionales.]
+Proponemos una arquitectura web de tres capas sobre software de código abierto, que la RFP prefiere, y desplegada en la nube dentro de la Unión Europea.
+
+[cols="1,3", options="header"]
+|===
+| Capa | Solución propuesta
+| Cliente web | Aplicación de una sola página (SPA) con React y TypeScript, responsive, con librería de gráficos para radares, mapas de tiros y de calor y redes de pases.
+| API y lógica | API REST con Python (FastAPI), con autenticación mediante tokens y control de acceso por roles (visitante, registrado, premium y administrador).
+| Datos | PostgreSQL con tablas de eventos de partido (unos 4 millones en el histórico) y tablas de agregados precalculadas; caché con Redis para las consultas más frecuentes.
+| Carga de datos | Proceso programado (ETL) que importa los datos del proveedor al menos una vez al día y tras cada jornada, con registro de errores y reintentos, supervisado desde el panel de administración.
+| Pagos | Pasarela externa certificada PCI DSS para contratar, renovar y cancelar el plan premium.
+| Infraestructura | Nube IaaS/PaaS en la UE a nombre del cliente, con tres entornos separados (desarrollo, pruebas y producción), copias de seguridad y monitorización.
+|===
+
+Cómo cumplimos los requisitos no funcionales de la RFP:
+
+* **Rendimiento (2 segundos en el 95 % de las consultas con 500 usuarios concurrentes):** agregados precalculados, índices específicos, caché y pruebas de carga antes de H3.
+* **Disponibilidad del 99,5 % mensual:** despliegue redundante en producción, comprobaciones de estado y copias de seguridad automáticas.
+* **RGPD:** datos alojados en la UE, minimización de datos personales y registro de consentimientos; los pagos los gestiona la pasarela.
+* **Accesibilidad WCAG 2.1 AA y compatibilidad:** componentes accesibles, pruebas automáticas y manuales, y verificación en las dos últimas versiones de Chrome, Firefox, Safari y Edge, en escritorio y móvil.
 
 === Temas Críticos y Variaciones respecto a la RFP
-* **Factores críticos identificados:** [Riesgos iniciales detectados y cómo nuestro enfoque los mitiga.]
-* **Variaciones o mejoras propuestas:** [Desviaciones justificadas respecto a la RFP o mejoras de valor añadido.]
+* **Factores críticos identificados:**
+** **Datos del proveedor deportivo** (calidad, cobertura y licencia): contratar la licencia en las primeras semanas, trabajar con una capa de abstracción que permita cambiar de proveedor y usar datos de muestra desde H1.
+** **Rendimiento con millones de eventos:** modelo analítico con agregados desde el diseño, y pruebas de carga tempranas en H2.
+** **Retrasos en validaciones del cliente:** plazos de respuesta acordados por hito, y demostraciones quincenales para anticipar decisiones.
+** **Integración con la pasarela de pago:** se delega en un servicio certificado y se prueba en el entorno de pruebas antes de H3.
+* **Variaciones o mejoras propuestas:** no proponemos variaciones de alcance respecto a la RFP. Añadimos, sin coste adicional, una demostración al final de cada sprint y un entorno de pruebas con datos históricos reales para la aceptación.
 
 == Plan de Trabajo Preliminar
 === Hitos y Entregables en el Tiempo
-[Tabla de hitos comprometidos y fechas relativas desde la firma del contrato (T0).]
+Mantenemos los hitos de la RFP, con fechas relativas a la firma del contrato (T0, 01/03/2027).
+
+[cols="1,3,2,2,3", options="header"]
+|===
+| Hito | Nombre | Fecha | Desde T0 | Entregable
+| T0 | Firma del contrato e inicio | 01/03/2027 | - | Contrato firmado y plan de proyecto
+| H1 | Aprobación de especificaciones y diseño | 02/04/2027 | Semana 5 | Documento de diseño funcional y técnico firmado por el Director Funcional
+| H2 | Entrega de prototipo / MVP | 21/05/2027 | Semana 12 | MVP con RF-01, RF-03, RF-05 y RF-10 (los exigidos por la RFP) y, además, RF-06, validado en el entorno de pruebas
+| H3 | Aceptación en entorno de pruebas | 09/07/2027 | Semana 19 | Acta de pruebas de integración, rendimiento y UAT superadas
+| H4 | Puesta en producción y cierre | 27/08/2027 | Semana 26 | Sistema en producción, usuarios formados y documentación entregada
+|===
+
+La facturación sigue la RFP: 20 % en H1 (24.200 €), 30 % en H2 (36.300 €), 30 % en H3 (36.300 €) y 20 % en H4 (24.200 €). Aceptamos la penalización del 1 % del importe del hito por semana de retraso imputable al contratista, hasta un máximo del 10 %.
 
 === Especificación de Actividades y Calendario a Alto Nivel
-[Agrupación de trabajos por fases/paquetes de trabajo y cronograma macro.]
+[cols="1,3,2,2", options="header"]
+|===
+| Paquete | Actividades principales | Inicio | Fin
+| PT0 | Gestión y seguimiento del proyecto | 01/03/2027 | 27/08/2027
+| PT1 | Análisis de requisitos, diseño funcional y técnico | 01/03/2027 | 02/04/2027
+| PT2 | Modelo de datos y carga automática desde el proveedor (RF-10) | 05/04/2027 | 21/05/2027
+| PT3 | Módulos analíticos: comparadores, partido, pases y posesiones, filtros, búsqueda y exportación | 05/04/2027 | 25/06/2027
+| PT4 | Cuentas, roles, suscripción premium y publicidad | 10/05/2027 | 02/07/2027
+| PT5 | Panel de administración | 17/05/2027 | 02/07/2027
+| PT6 | Pruebas de integración y rendimiento, y apoyo a la aceptación (UAT) | 14/06/2027 | 09/07/2027
+| PT7 | Despliegue en producción, formación y documentación | 12/07/2027 | 27/08/2027
+|===
 
 === Distribución de Tareas en el Equipo a Alto Nivel
-[Asignación preliminar de perfiles a cada paquete de trabajo.]
+Horas por paquete de trabajo y perfil:
+
+[cols="2,1,1,1,1,1", options="header"]
+|===
+| Paquete | Jefe de Proyecto | Arquitecto | Consultor Funcional | Analista-Programador | Total
+| PT0 Gestión | 150 | 10 | 0 | 0 | 160
+| PT1 Análisis y diseño | 40 | 90 | 100 | 120 | 350
+| PT2 Datos y carga | 15 | 60 | 10 | 200 | 285
+| PT3 Módulos analíticos | 20 | 40 | 40 | 420 | 520
+| PT4 Cuentas, suscripción y publicidad | 15 | 25 | 15 | 220 | 275
+| PT5 Administración | 5 | 10 | 5 | 110 | 130
+| PT6 Pruebas y aceptación | 25 | 10 | 20 | 90 | 145
+| PT7 Despliegue, formación y documentación | 30 | 5 | 10 | 40 | 85
+| **Total** | **300** | **250** | **200** | **1.200** | **1.950**
+|===
 
 == Organización del Proyecto
-* **Estructura del equipo del contratista:** [Organigrama, Jefe de Proyecto asignado y perfiles técnicos.]
-* **Interlocución y recursos requeridos del cliente:** [Dedicación esperada de usuarios clave, responsables funcionales y soporte técnico del cliente.]
+* **Estructura del equipo del contratista:**
+** **Jefe de Proyecto:** Pablo Camino Pavón, responsable del plan, el presupuesto, los riesgos y la relación con el cliente.
+** **Arquitecto de Sistemas:** diseña y vela por la solución técnica, el rendimiento y la seguridad.
+** **Consultor Funcional:** traduce las necesidades de la redacción y del dominio deportivo en requisitos y casos de prueba.
+** **Analistas-Programadores:** tres perfiles, que se encargan del desarrollo y de las pruebas y que aseguran el paralelismo de la fase de construcción con una carga máxima del 85 %.
+* **Interlocución y recursos requeridos del cliente:**
+** **Director Funcional (Rubén Sandoval):** unas 4 horas semanales para validaciones y decisiones, y la firma del diseño en H1.
+** **Jefa de Proyecto del cliente (Laura Benítez):** reunión de seguimiento quincenal y coordinación de la gestión de cambios.
+** **Patrocinadora (Marta Olivares):** comité de dirección en cada hito (H1 a H4).
+** **Usuarios clave de la redacción:** participación en las demostraciones y en la aceptación (UAT) en H3.
+** **Soporte técnico:** acceso a la API del proveedor de datos, la cuenta de la nube y las licencias, dadas de alta a nombre del cliente.
 
 == Presupuesto del Proyecto
 === Resumen de Esfuerzos
 [cols="2,1,1,1", options="header"]
 |===
-| Perfil Profesional | Dedicación (horas/días) | Tarifa Unitaria (€) | Coste Total (€)
-| Jefe de Proyecto | [XX] | [XX €] | [X.XXX €]
-| Arquitecto de Sistemas | [XX] | [XX €] | [X.XXX €]
-| Analista / Programador | [XX] | [XX €] | [X.XXX €]
-| **Subtotal Personal** | **[XX]** | - | **[XX.XXX €]**
+| Perfil Profesional | Dedicación (horas) | Tarifa Unitaria (€/h) | Coste Total (€)
+| Jefe de Proyecto | 300 | 60 | 18.000
+| Arquitecto de Sistemas | 250 | 55 | 13.750
+| Consultor Funcional | 200 | 50 | 10.000
+| Analista-Programador | 1.200 | 40 | 48.000
+| **Subtotal Personal** | **1.950** | - | **89.750**
 |===
 
 === Otros Costes (Licencias, Infraestructura, Dietas) y Total
+Detalle de licencias y servicios, que dan de alta a nombre del cliente y se incluyen en el precio, como establece la RFP:
+
+[cols="3,2,1,1", options="header"]
+|===
+| Concepto | Proveedor propuesto | Coste anual (€) | Importe en la oferta (€)
+| Licencia de datos deportivos (eventos de partido de LaLiga, con derechos para medios) | Proveedor de datos de eventos con licencia comercial, a confirmar en H1 mediante solicitud de ofertas | 12.000 | 12.000
+| Servicios cloud de los tres entornos durante el proyecto (6 meses) | Proveedor cloud con región en la UE, a confirmar con el cliente | 12.000 | 6.000
+| **Subtotal licencias y cloud** | - | - | **18.000**
+|===
+
 [cols="3,1", options="header"]
 |===
 | Concepto | Importe (€)
-| Subtotal Recursos Humanos | [XX.XXX €]
-| Licencias de Software / Equipamiento | [X.XXX €]
-| Otros costes (formación, desplazamientos, etc.) | [X.XXX €]
-| **PRESUPUESTO TOTAL (sin IVA)** | **[XX.XXX €]**
+| Subtotal Recursos Humanos | 89.750
+| Licencias de datos deportivos y servicios cloud | 18.000
+| Otros costes (formación 1.250 € y documentación 1.000 €) | 2.250
+| Subtotal | 110.000
+| Contingencia (10 %) | 11.000
+| **PRESUPUESTO TOTAL (sin IVA)** | **121.000**
 |===
 
+* **Mantenimiento anual (oferta aparte, no incluida en el total):** 18.150 € al año sin IVA, el 15 % del coste de construcción, con efecto desde el fin de la garantía.
+* **Estimación de costes recurrentes:** la licencia de datos (12.000 € al año) y los servicios cloud en producción son costes del cliente tras el proyecto y no forman parte del mantenimiento.
+* **Condiciones:** importes sin IVA; facturación por hitos (20 %, 30 %, 30 % y 20 %); la contingencia solo se consume previa aprobación de la Jefa de Proyecto del cliente.
+
 == Anexos de la Propuesta
-* **Anexo I:** Metodología detallada de pruebas y calidad.
-* **Anexo II:** Resúmenes profesionales (CVs) del equipo clave.
-* **Anexo III:** Referencias en proyectos similares y condiciones contractuales (garantías, acuerdos de nivel de servicio/mantenimiento).
+=== Anexo I: Metodología de pruebas y calidad
+[cols="1,3", options="header"]
+|===
+| Nivel | Cómo lo hacemos
+| Unitarias e integración | Pruebas automáticas en cada entrega, con integración continua que bloquea las que fallan.
+| Datos | Validación de cada carga (recuentos, duplicados y rangos) y comparación de métricas clave con el proveedor.
+| Rendimiento | Pruebas de carga con 500 usuarios concurrentes; criterio: menos de 2 segundos en el 95 % de las consultas.
+| Seguridad | Revisión del control de acceso por roles, de la gestión de sesiones y de las vulnerabilidades más comunes (OWASP Top 10).
+| Accesibilidad y compatibilidad | Revisión WCAG 2.1 AA automática y manual, y pruebas en los cuatro navegadores y en móvil.
+| Aceptación (UAT) | Casos de prueba por prioridad, con el criterio de la RFP: 100 % de los de prioridad Alta y 90 % de los de prioridad Media.
+|===
+
+=== Anexo II: Perfiles del equipo clave
+[cols="1,3", options="header"]
+|===
+| Perfil | Responsabilidad y requisitos mínimos
+| Jefe de Proyecto | Gestiona plan, presupuesto, riesgos y cambios; experiencia en proyectos web, como exige la RFP.
+| Arquitecto de Sistemas | Define la arquitectura y los requisitos no funcionales; experiencia en la nube.
+| Consultor Funcional | Recoge y valida requisitos con la redacción; conocimiento del dominio deportivo o de los medios digitales.
+| Analista-Programador (3) | Desarrolla y prueba los módulos; experiencia en aplicaciones web y bases de datos.
+|===
+
+=== Anexo III: Referencias y condiciones contractuales
+* **Referencias:** en lugar de referencias comerciales, ofrecemos entregas incrementales con demostración en cada hito (H1 a H4), de modo que el cliente comprueba el trabajo antes de cada pago.
+* **Garantía:** seis meses desde H4 (hasta el 27/02/2028) para la corrección de defectos, sin coste adicional.
+* **Mantenimiento y nivel de servicio:** 18.150 € al año. Atención de incidencias críticas en un máximo de 4 horas laborables y resolución en 2 días laborables; incidencias no críticas, respuesta en 2 días y resolución en 10 días laborables.
+* **Propiedad intelectual:** el código fuente, la documentación y los entregables pasan a ser propiedad de Cancha Datos Media, S.A., como establece la RFP.
