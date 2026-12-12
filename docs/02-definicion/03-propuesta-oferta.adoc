@@ -83,3 +83,40 @@ Aclaraciones que damos por válidas, salvo indicación contraria del cliente:
 ** Documento de diseño funcional y técnico, manual de operación y despliegue, manual de usuario y manual de administración.
 ** Formación a usuarios clave y a administradores.
 
+== Enfoque del Trabajo y Solución Técnica
+=== Método de Trabajo
+Proponemos un desarrollo **iterativo e incremental** en sprints de dos semanas, alineados con la reunión de seguimiento quincenal que exige la RFP. Cada sprint termina con una demostración al Director Funcional y un informe de avance escrito.
+
+* **Releases:** MVP en H2 (21/05/2027) y versión completa para pruebas en H3 (09/07/2027). Cada release se valida en el entorno de pruebas antes de pasar a producción.
+* **Gestión:** el Jefe de Proyecto planifica, controla el alcance y los riesgos, y gestiona las incidencias y solicitudes de cambio (RFC) en OpenProject, coordinado con la Jefa de Proyecto del cliente. Todo cambio se valora en coste y plazo antes de aprobarse.
+* **Calidad:** pruebas automatizadas en cada entrega e integración continua, como detalla el Anexo I.
+
+=== Productos, Arquitectura y Tecnología
+Proponemos una arquitectura web de tres capas sobre software de código abierto, que la RFP prefiere, y desplegada en la nube dentro de la Unión Europea.
+
+[cols="1,3", options="header"]
+|===
+| Capa | Solución propuesta
+| Cliente web | Aplicación de una sola página (SPA) con React y TypeScript, responsive, con librería de gráficos para radares, mapas de tiros y de calor y redes de pases.
+| API y lógica | API REST con Python (FastAPI), con autenticación mediante tokens y control de acceso por roles (visitante, registrado, premium y administrador).
+| Datos | PostgreSQL con tablas de eventos de partido (unos 4 millones en el histórico) y tablas de agregados precalculadas; caché con Redis para las consultas más frecuentes.
+| Carga de datos | Proceso programado (ETL) que importa los datos del proveedor al menos una vez al día y tras cada jornada, con registro de errores y reintentos, supervisado desde el panel de administración.
+| Pagos | Pasarela externa certificada PCI DSS para contratar, renovar y cancelar el plan premium.
+| Infraestructura | Nube IaaS/PaaS en la UE a nombre del cliente, con tres entornos separados (desarrollo, pruebas y producción), copias de seguridad y monitorización.
+|===
+
+Cómo cumplimos los requisitos no funcionales de la RFP:
+
+* **Rendimiento (2 segundos en el 95 % de las consultas con 500 usuarios concurrentes):** agregados precalculados, índices específicos, caché y pruebas de carga antes de H3.
+* **Disponibilidad del 99,5 % mensual:** despliegue redundante en producción, comprobaciones de estado y copias de seguridad automáticas.
+* **RGPD:** datos alojados en la UE, minimización de datos personales y registro de consentimientos; los pagos los gestiona la pasarela.
+* **Accesibilidad WCAG 2.1 AA y compatibilidad:** componentes accesibles, pruebas automáticas y manuales, y verificación en las dos últimas versiones de Chrome, Firefox, Safari y Edge, en escritorio y móvil.
+
+=== Temas Críticos y Variaciones respecto a la RFP
+* **Factores críticos identificados:**
+** **Datos del proveedor deportivo** (calidad, cobertura y licencia): contratar la licencia en las primeras semanas, trabajar con una capa de abstracción que permita cambiar de proveedor y usar datos de muestra desde H1.
+** **Rendimiento con millones de eventos:** modelo analítico con agregados desde el diseño, y pruebas de carga tempranas en H2.
+** **Retrasos en validaciones del cliente:** plazos de respuesta acordados por hito, y demostraciones quincenales para anticipar decisiones.
+** **Integración con la pasarela de pago:** se delega en un servicio certificado y se prueba en el entorno de pruebas antes de H3.
+* **Variaciones o mejoras propuestas:** no proponemos variaciones de alcance respecto a la RFP. Añadimos, sin coste adicional, una demostración al final de cada sprint y un entorno de pruebas con datos históricos reales para la aceptación.
+
