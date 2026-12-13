@@ -79,3 +79,33 @@ No hay desviaciones críticas. Se ha aprobado una solicitud de cambio menor (RFC
 |===
 
 La estimación de personal (90.984 €), más la licencia de datos (12.000 €), el cloud (6.000 €) y la formación y documentación (2.250 €), da los 111.234 € de estimación a la conclusión del proyecto.
+
+=== 4. Cambios en el Alcance (Gestión de RFCs)
+* **Estado actual:** se ha recibido una solicitud de cambio, valorada en el plazo de 3 días laborables y decidida por el comité de cambios. No afecta al camino crítico ni a los hitos. No se ha implementado ningún cambio sin una RFC aprobada.
+
+[cols="1,3,1,2,2", options="header"]
+|===
+| ID RFC | Título / Descripción | Prioridad | Impacto (Tiempo/Coste) | Estado
+| RFC-01 | Logotipo del medio y fecha en las imágenes exportadas: incluir el logotipo de Cancha Datos Media y la fecha de generación en los PNG de las comparativas (RF-11). Solicitada por Rubén Sandoval el 03/05/2027 y aprobada por el comité de cambios el 05/05/2027 | Baja | Sin impacto en hitos / +6 h / +240 €, absorbidos en el margen del 15 % | Aprobada e implementada
+|===
+
+=== 5. Seguimiento de Riesgos
+* **Estado actual:** se ha materializado un riesgo del plan y está controlado. Los demás siguen en vigilancia.
+** *R-01 (licencia y API del proveedor de datos):* las credenciales de la API llegaron con 2 días de retraso respecto al inicio de la tarea 2.1 (ISS-01). Se trabajó con datos de muestra y el retraso no afectó a H2. Riesgo cerrado.
+** *R-02 (resistencia de los analistas):* los dos analistas participaron en la toma de requisitos y en la demostración del MVP, y valoraron positivamente la exportación de comparativas. Pasa de Rojo a Ámbar.
+** *R-03 (rendimiento):* la prueba preliminar es favorable (1,3 s en el percentil 95), pero sigue en vigilancia hasta la tarea 3.4.
+** *R-04 (retrasos del cliente en las validaciones):* el diseño se firmó y el MVP se validó en las fechas previstas. Pasa a Verde.
+** *R-05 (sobrecarga o ausencia de personal) y R-06 (cambios sin control):* sin incidencias. Se ha seguido el procedimiento de RFC con RFC-01.
+** *R-07, R-08 y R-09:* sin materializar. La carga de datos supera las validaciones de recuentos, duplicados y rangos, sin huecos de xG.
+* **Previsión y acciones:** se añade un riesgo nuevo, la *disponibilidad de los usuarios clave en julio* para la UAT, por las vacaciones. Probabilidad Media e impacto Alto (nivel Rojo). Contingencia: calendario de asistencia firmado por la patrocinadora antes del 11/06/2027. Se han consumido 640 € de los 11.000 € de la reserva (5,8 %).
+
+=== 6. Actuación del Equipo y Gestión de Issues
+* **Desempeño del equipo:** se cumplen los roles de la matriz de responsabilidades y la comunicación con el cliente es fluida. El informe quincenal se ha entregado en todos los periodos. El Director Funcional ha dedicado una media de 4,3 horas semanales frente a las 4 comprometidas en el Mandato, y los analistas de la redacción han valorado bien el prototipo y el MVP. La carga máxima del equipo ha sido del 84 %.
+* **Lista de Issues (Acontecimientos imprevistos operativos):**
+
+[cols="1,3,2,2,2", options="header"]
+|===
+| ID | Descripción del Issue | Propietario | Acción de Resolución | Estado
+| ISS-01 | Las credenciales de la API del proveedor de datos llegan con 2 días de retraso respecto al inicio de la tarea 2.1 (identificado el 05/04/2027) | Laura Benítez (jefa de proyecto del cliente) | Alta urgente con el proveedor y avance con datos de muestra hasta el 07/04/2027 | Cerrado
+| ISS-02 | Fallo de la carga nocturna por un cambio de formato de fechas en la API del proveedor (identificado el 12/05/2027) | Analista-Programador | Adaptación del proceso de carga, reintento automático y aviso al proveedor, resuelto el 13/05/2027 | Cerrado
+|===
