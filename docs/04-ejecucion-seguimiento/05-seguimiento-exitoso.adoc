@@ -52,3 +52,30 @@ No hay desviaciones críticas. Se ha aprobado una solicitud de cambio menor (RFC
 ** *Estándares:* la revisión automática de accesibilidad (WCAG 2.1 AA) y la de las vulnerabilidades más comunes (OWASP Top 10) no han señalado incumplimientos graves.
 * **Previsión futura:** la carga se mantiene equilibrada. Ningún perfil ha superado el 85 % de dedicación diaria, y el Arquitecto de Sistemas, que era el cuello de botella en las tareas 1.4 y 1.5, ha quedado libre para el soporte de la fase 3.
 * **Acciones tomadas:** se mantiene la matriz de responsabilidades. Se adelanta a la tarea 3.1 la corrección de los defectos pendientes, para llegar a la UAT con el sistema limpio.
+
+=== 3. Revisión de Recursos, Esfuerzos y Presupuesto
+* **Estado actual:** el esfuerzo real es de 1.016 horas, frente a 1.001 previstas a esta fecha (+15 horas, +1,5 %). Las 15 horas de más son 6 de RFC-01, 4 de ISS-01 (trabajo con datos de muestra hasta recibir las credenciales), 3 de ISS-02 (adaptación de la carga nocturna) y 2 del Jefe de Proyecto para gestionar el alta urgente con el proveedor. La licencia de datos y los meses de cloud se han consumido según lo previsto.
+* **Previsión futura:** la estimación a la conclusión es de 111.234 €, dentro del precio de 121.000 € acordado en la Propuesta, con una holgura de unos 9.766 €. La reserva de contingencia de 11.000 € mantiene 10.360 € disponibles.
+
+[cols="2,2,2,2", options="header"]
+|===
+| Concepto | Presupuestado a Fecha (€) | Real Consumido (€) | Desviación (€ / %)
+| Esfuerzo del equipo (JP 139 h, CF 134 h, AS 158 h, AP 570 h previstas; JP 141 h, CF 134 h, AS 158 h, AP 583 h reales) | 46.530 | 47.170 | +640 € (+1,4 %)
+| Licencias e infraestructura (licencia de datos anual y cloud de marzo a mayo) | 15.000 | 15.000 | 0 € (0 %)
+| **TOTAL ACUMULADO** | **61.530** | **62.170** | **+640 € (+1,0 %)**
+|===
+
+*Análisis del valor ganado (solo personal):*
+
+[cols="3,1,3", options="header"]
+|===
+| Indicador | Valor | Interpretación
+| Valor planificado (PV) a 21/05/2027 | 46.530 € | Coste de personal previsto hasta la fecha en la línea base
+| Valor ganado (EV) | 46.530 € | Coste previsto del trabajo realmente terminado (fases 1 y 2 completas y la gestión del periodo)
+| Coste real (AC) | 47.170 € | Coste de personal realmente incurrido
+| Índice de rendimiento del coste (CPI = EV / AC) | 0,99 | Por cada euro gastado se obtienen 0,99 € de trabajo planificado
+| Índice de rendimiento del plazo (SPI = EV / PV) | 1,00 | Se ha completado el 100 % del trabajo que debía estar terminado
+| Estimación a la conclusión de personal (EAC = AC + (BAC - EV) / CPI) | 90.984 € | Frente a un presupuesto de personal (BAC) de 89.750 €
+|===
+
+La estimación de personal (90.984 €), más la licencia de datos (12.000 €), el cloud (6.000 €) y la formación y documentación (2.250 €), da los 111.234 € de estimación a la conclusión del proyecto.
