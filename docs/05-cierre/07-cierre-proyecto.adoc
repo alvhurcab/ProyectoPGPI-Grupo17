@@ -63,3 +63,23 @@ Este apartado documenta cómo se ejecutaría la detención controlada del proyec
 * **Pérdida de alineamiento estratégico:** el sistema no estaría en producción al inicio de la temporada 2027/28, a mediados de agosto, y el periodo de retorno superaría los 18 meses de OBJ-NEG-04. Las dos condiciones que justificaban el proyecto en el Mandato ya no se cumplen.
 * **Problemas técnicos y de calidad sin solución acotada:** el percentil 95 de respuesta es de 6,4 segundos frente a los 2 exigidos (ISS-06) y ha fallado el 41 % de los casos de prueba de prioridad Alta en la UAT (ISS-08). Con un CPI de 0,67, el esfuerzo de corregirlos es incierto y puede seguir creciendo.
 * **Criterio de decisión:** se decide sobre lo que queda por gastar y por obtener, no sobre lo ya invertido. El rescate (Opción A) costaría unos 39.000 € más y terminaría el 01/10/2027. El cierre (Opción B) cuesta unos 3.000 € y deja el coste final en unos 119.450 €.
+
+=== 2. Ejecución del Plan de Salida
+* **Designación del Champion de salida:** Marta Olivares, patrocinadora, tiene la autoridad para decidir y comunicar la cancelación. Laura Benítez coordina el cierre por parte del cliente y el Jefe de Proyecto del proveedor ejecuta el plan. Las resistencias previsibles se gestionan con comunicación directa y sin culpabilizar: el Director Funcional, que impulsó el proyecto, recibe antes que nadie el inventario de lo que se conserva, y el equipo, tras cinco semanas de horas extra, conoce el plan y su reasignación antes del 15/07/2027.
+* **Calendario del plan de salida:**
+
+[cols="4,2,2", options="header"]
+|===
+| Acción | Responsable | Fecha
+| Acta de decisión del comité y comunicación al equipo, al proveedor de datos y al proveedor de cloud | Marta Olivares y Jefe de Proyecto | 13/07/2027 y 14/07/2027
+| Congelar el desarrollo y cerrar las RFC abiertas (RFC-05 queda rechazada) | Jefe de Proyecto | 14/07/2027
+| Notificar la terminación de los contratos de licencia de datos y de cloud, y negociar el periodo no consumido | Laura Benítez y Jefe de Proyecto | 14/07/2027 al 16/07/2027
+| Inventario y traspaso al cliente del código, el modelo de datos, la documentación y el MVP validado en H2 | Arquitecto de Sistemas | 15/07/2027 al 21/07/2027
+| Reasignación del equipo a otros proyectos del proveedor | Jefe de Proyecto | 19/07/2027 al 21/07/2027
+| Firma del acta de cierre abrupto y liquidación del contrato | Marta Olivares y Jefe de Proyecto | 22/07/2027
+| Copia final y retirada de los entornos cloud | Arquitecto de Sistemas | 23/07/2027
+|===
+
+* **Desmovilización ordenada de recursos:** el Arquitecto de Sistemas, el Consultor Funcional y los tres Analistas-Programadores se reasignan a otros proyectos del proveedor una vez entregado el traspaso, y el Jefe de Proyecto permanece hasta la firma del acta de cierre. Las horas extra de las últimas cinco semanas se compensan con descanso. Se cierran los contratos de licencia de datos y de cloud, sin renovación automática. El cierre cuesta unos 3.000 €: unas 58 horas, de ellas 20 del Jefe de Proyecto, 16 del Arquitecto y 22 de los Analistas-Programadores.
+* **Inventario de activos recuperables:** se entregan al cliente, en un repositorio con licencia de uso a su favor, el código del MVP validado en H2 y los avances de la fase 3 (comparador de equipos y panel de administración, cerca del 80-90 %), el modelo de datos y la carga automática desde el proveedor (RF-10), la capa de abstracción de datos, el diseño funcional y el prototipo, la documentación de requisitos y arquitectura, y los casos de prueba. El cliente puede relanzar el proyecto más adelante partiendo de estos activos y de la licencia de datos, que está a su nombre.
+* **Liquidación y cierre administrativo:** los hitos H1 y H2 ya están facturados (24.200 € y 36.300 €). La liquidación del trabajo de la fase 3 y de los costes de cierre se acuerda entre la patrocinadora y el proveedor, tomando como referencia las horas realmente trabajadas, y se recoge en el acta de cierre.
