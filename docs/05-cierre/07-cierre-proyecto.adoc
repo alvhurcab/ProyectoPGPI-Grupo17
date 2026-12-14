@@ -83,3 +83,16 @@ Este apartado documenta cómo se ejecutaría la detención controlada del proyec
 * **Desmovilización ordenada de recursos:** el Arquitecto de Sistemas, el Consultor Funcional y los tres Analistas-Programadores se reasignan a otros proyectos del proveedor una vez entregado el traspaso, y el Jefe de Proyecto permanece hasta la firma del acta de cierre. Las horas extra de las últimas cinco semanas se compensan con descanso. Se cierran los contratos de licencia de datos y de cloud, sin renovación automática. El cierre cuesta unos 3.000 €: unas 58 horas, de ellas 20 del Jefe de Proyecto, 16 del Arquitecto y 22 de los Analistas-Programadores.
 * **Inventario de activos recuperables:** se entregan al cliente, en un repositorio con licencia de uso a su favor, el código del MVP validado en H2 y los avances de la fase 3 (comparador de equipos y panel de administración, cerca del 80-90 %), el modelo de datos y la carga automática desde el proveedor (RF-10), la capa de abstracción de datos, el diseño funcional y el prototipo, la documentación de requisitos y arquitectura, y los casos de prueba. El cliente puede relanzar el proyecto más adelante partiendo de estos activos y de la licencia de datos, que está a su nombre.
 * **Liquidación y cierre administrativo:** los hitos H1 y H2 ya están facturados (24.200 € y 36.300 €). La liquidación del trabajo de la fase 3 y de los costes de cierre se acuerda entre la patrocinadora y el proveedor, tomando como referencia las horas realmente trabajadas, y se recoge en el acta de cierre.
+* **Lecciones aprendidas del fracaso:** el análisis se centra en los hechos y no busca culpables, para mejorar la estimación y el control en futuros proyectos.
+
+[cols="3,3", options="header"]
+|===
+| Qué ocurrió | Qué hacer en futuros proyectos
+| Cambios sin control: RFC-02 se aprobó con 160 horas y costó 220, y RFC-04 (120 horas) se implementó sin autorización | Valorar cada RFC con el Arquitecto de Sistemas antes de aprobarla y no implementar nada sin una RFC aprobada, aunque lo pida el cliente en una demostración
+| La licencia de datos se dio de alta el 26/04/2027, tres semanas tarde (ISS-03) | Convertir el alta de las licencias en un hito previo al inicio de la tarea que depende de ellas, con seguimiento semanal y escalado a la patrocinadora
+| El Director Funcional dedicó una media de 1,5 horas semanales frente a las 4 comprometidas (ISS-07) | Fijar la dedicación del cliente como obligación del contrato, con escalado a la patrocinadora si baja dos semanas seguidas
+| El rendimiento se detectó tarde, el 24/06/2027 (ISS-06) | Probar la carga con el volumen real de datos ya en el MVP de H2, y no solo en las pruebas de H3
+| Defectos detectados en las pruebas finales y no en cada entrega (ISS-08) | Exigir revisión por pares y casos de prueba en cada entrega, y corregir los defectos de prioridad Alta antes del hito siguiente
+| Retrasos acumulados desde H1 (+5 días) y H2 (+10 días) sin una decisión del comité | Fijar un punto de decisión en H2: si el SPI baja de 0,9 o el coste se desvía más del 5 %, el comité decide entre replanificar y cerrar
+| La baja de un Analista-Programador (ISS-05) frenó al equipo dos semanas | Mantener documentación continua y conocimiento compartido entre analistas, como prevé R-05
+|===
