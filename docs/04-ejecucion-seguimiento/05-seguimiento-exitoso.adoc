@@ -5,6 +5,7 @@
 :toc:
 :sectnums:
 :icons: font
+:imagesdir: ../../recursos/openproject
 
 [cols="1,3"]
 |===
@@ -42,6 +43,10 @@ No hay desviaciones críticas. Se ha aprobado una solicitud de cambio menor (RFC
 | H3 | Sistema aceptado en el entorno de pruebas | 09/07/2027 | 09/07/2027 | Pendiente (en plazo)
 | H4 | Sistema en producción y proyecto cerrado | 27/08/2027 | 27/08/2027 | Pendiente (en plazo)
 |===
+
+Vista de Gantt de la línea base cargada en OpenProject el 14/12/2026, sobre la que se mide este informe:
+
+image::gantt-linea-base-openproject.png[Gantt de la línea base en OpenProject, width=800]
 
 === 2. Seguimiento de Actividades, Tareas y Calidad
 * **Estado actual:**
@@ -97,7 +102,7 @@ La estimación de personal (90.984 €), más la licencia de datos (12.000 €),
 ** *R-04 (retrasos del cliente en las validaciones):* el diseño se firmó y el MVP se validó en las fechas previstas. Pasa a Verde.
 ** *R-05 (sobrecarga o ausencia de personal) y R-06 (cambios sin control):* sin incidencias. Se ha seguido el procedimiento de RFC con RFC-01.
 ** *R-07, R-08 y R-09:* sin materializar. La carga de datos supera las validaciones de recuentos, duplicados y rangos, sin huecos de xG.
-* **Previsión y acciones:** se añade un riesgo nuevo, la *disponibilidad de los usuarios clave en julio* para la UAT, por las vacaciones. Probabilidad Media e impacto Alto (nivel Rojo). Contingencia: calendario de asistencia firmado por la patrocinadora antes del 11/06/2027. Se han consumido 640 € de los 11.000 € de la reserva (5,8 %).
+* **Previsión y acciones:** se añade el riesgo nuevo *R-10 (disponibilidad de los usuarios clave en julio)* para la UAT, por las vacaciones. Probabilidad Media e impacto Alto (nivel Rojo). Contingencia: calendario de asistencia firmado por la patrocinadora antes del 11/06/2027. Se han consumido 640 € de los 11.000 € de la reserva (5,8 %).
 
 === 6. Actuación del Equipo y Gestión de Issues
 * **Desempeño del equipo:** se cumplen los roles de la matriz de responsabilidades y la comunicación con el cliente es fluida. El informe quincenal se ha entregado en todos los periodos. El Director Funcional ha dedicado una media de 4,3 horas semanales frente a las 4 comprometidas en el Mandato, y los analistas de la redacción han valorado bien el prototipo y el MVP. La carga máxima del equipo ha sido del 84 %.
