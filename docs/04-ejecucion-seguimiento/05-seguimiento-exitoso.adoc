@@ -16,7 +16,7 @@
 | **Línea base de referencia** | Planificación Detallada del Proyecto (WBS, calendario y línea base de coste de 121.000 €)
 |===
 
-NOTE: Este informe describe una evolución favorable del proyecto sobre la misma línea base que el informe de seguimiento fallido. Los datos son una simulación construida sobre esa línea base, no mediciones reales. Las RFC y los issues citados están en el Registro Vivo de Solicitudes de Cambio (RFC) e Issues, en la sección del escenario exitoso. La línea base y el Gantt están en `recursos/`, porque OpenProject no estaba disponible (acta del 11/12/2026).
+NOTE: Este informe describe una evolución favorable del proyecto sobre la misma línea base que el informe de seguimiento fallido. Los datos son una simulación construida sobre esa línea base, no mediciones reales. Las RFC y los issues citados están en el Registro Vivo de Solicitudes de Cambio (RFC) e Issues, en la sección del escenario exitoso. La línea base y el Gantt están cargados en OpenProject (proyecto `pgpi-2627-grupo17`, 14/12/2026), y la captura está en `recursos/openproject/`.
 
 == Resumen Ejecutivo del Periodo
 Los hitos H1 (especificaciones y diseño aprobados, 02/04/2027) y H2 (MVP validado por el cliente, 21/05/2027) se han cumplido en la fecha comprometida en la RFP, y los entregables han sido aceptados por el Director Funcional. El MVP incluye RF-01, RF-03, RF-05, RF-06 y RF-10, que son los requisitos exigidos para H2.
