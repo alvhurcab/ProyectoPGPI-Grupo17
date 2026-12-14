@@ -108,9 +108,9 @@ Esta WBS detalla y sustituye el calendario preliminar de la Propuesta. Los total
 == Secuencia, Calendario y Camino Crítico
 * **Diagrama de Gantt y Red PERT/CPM:**
 +
-image::gantt-planificacion.png[Diagrama de Gantt del Proyecto, width=800]
+image::../openproject/gantt-linea-base-openproject.png[Diagrama de Gantt de la línea base en OpenProject, width=800]
 +
-NOTE: OpenProject no estaba disponible durante la elaboración de este plan, como se recoge en el acta del 11/12/2026. Por eso la línea base y el Gantt se han elaborado a partir de la WBS con otra herramienta. El diagrama está en `recursos/diagramas/gantt-planificacion.png` y la línea base completa (fechas, predecesoras, horas por perfil y holguras) en `recursos/hojas-calculo/linea-base-planificacion.csv`.
+NOTE: El diagrama es la vista de Gantt del proyecto `pgpi-2627-grupo17` en OpenProject, con la línea base cargada el 14/12/2026, cuando el proyecto quedó habilitado. Sustituye al Gantt provisional que se elaboró con otra herramienta mientras OpenProject no estaba disponible, como se acordó en el acta del 11/12/2026. La captura está en `recursos/openproject/gantt-linea-base-openproject.png`. Las predecesoras, las holguras y las horas por perfil de cada tarea están en `recursos/hojas-calculo/linea-base-planificacion.csv`.
 +
 [cols="1,2,2,3,1,1", options="header"]
 |===
