@@ -1,5 +1,5 @@
-= Informe de Cierre del Proyecto: [Nombre del Proyecto]
-:author: [Jefe de Proyecto]
+= Informe de Cierre del Proyecto: MathUp Lab (PRJ-2026-17)
+:author: Álvaro Hurtado Caballero (Director Funcional) y Pablo Camino Pavón (Patrocinador), Grupo 17
 :revnumber: 1.0
 :revdate: {docdate}
 :toc:
@@ -55,14 +55,11 @@
 ---
 
 == Parte II: Protocolo de Cierre Abrupto (Análisis del Escenario Fallido)
-[Este apartado documenta cómo se ejecutaría la detención controlada del proyecto en caso de aprobarse la Opción B del Informe de Seguimiento Fallido:]
+Este apartado documenta cómo se ejecutaría la detención controlada del proyecto si el comité de dirección del 13/07/2027 aprueba la Opción B del Informe de Seguimiento Fallido. Las cifras proceden de ese informe y del Registro Vivo de RFC e Issues.
 
 === 1. Causas Justificativas de la Cancelación
-* [Desviación inasumible de coste (+48%) y plazo.]
-* [Pérdida de alineamiento estratégico / cambio de prioridades del patrocinador.]
-
-=== 2. Ejecución del Plan de Salida
-* **Designación del Champion de salida:** [Responsable con autoridad para gestionar la cancelación y mitigar resistencias políticas.]
-* **Desmovilización ordenada de recursos:** [Reasignación del equipo técnico y cierre de contratos con terceros.]
-* **Inventario de activos recuperables:** [Código, análisis o licencias reutilizables en otros proyectos de la organización.]
-* **Lecciones aprendidas del fracaso:** [Análisis sin culpabilizar (poniendo los hechos sobre la mesa) para mejorar la estimación y el control en futuros proyectos.]
+* **Desviación inasumible de coste:** el coste real es de 116.450 € frente a 90.810 € previstos a esa fecha (+28,2 %). La estimación a la conclusión es de 158.930 €, un 31,3 % por encima de la línea base de 121.000 € y 18.930 € por encima del máximo de 140.000 € que autorizó el Mandato. La reserva de contingencia de 11.000 € está agotada.
+* **Desviación inasumible de plazo:** H3 no se ha superado el 09/07/2027 y, con la tendencia actual, se alcanzaría el 13/08/2027 y H4 el 01/10/2027, 25 días laborables tarde.
+* **Pérdida de alineamiento estratégico:** el sistema no estaría en producción al inicio de la temporada 2027/28, a mediados de agosto, y el periodo de retorno superaría los 18 meses de OBJ-NEG-04. Las dos condiciones que justificaban el proyecto en el Mandato ya no se cumplen.
+* **Problemas técnicos y de calidad sin solución acotada:** el percentil 95 de respuesta es de 6,4 segundos frente a los 2 exigidos (ISS-06) y ha fallado el 41 % de los casos de prueba de prioridad Alta en la UAT (ISS-08). Con un CPI de 0,67, el esfuerzo de corregirlos es incierto y puede seguir creciendo.
+* **Criterio de decisión:** se decide sobre lo que queda por gastar y por obtener, no sobre lo ya invertido. El rescate (Opción A) costaría unos 39.000 € más y terminaría el 01/10/2027. El cierre (Opción B) cuesta unos 3.000 € y deja el coste final en unos 119.450 €.
