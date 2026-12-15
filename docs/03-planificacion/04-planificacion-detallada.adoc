@@ -1,7 +1,7 @@
 = Planificación Detallada del Proyecto (Plan Definitivo): MathUp Lab
 :author: Álvaro Hurtado Caballero (Jefe de Proyecto) y Pablo Camino Pavón (Analista y Responsable de Riesgos), Grupo 17
 :revnumber: 1.0
-:revdate: {docdate}
+:revdate: 02/03/2027
 :toc:
 :sectnums:
 :icons: font
@@ -74,7 +74,7 @@
 | 4.3 | Documentación de diseño, operación, usuario y administración | 76 | 10 | P | X | X | X
 | 4.4 | Estabilización y soporte tras la puesta en producción | 106 | 25 | P | I | X | X
 | 4.5 | Aceptación final y cierre del proyecto (H4) | 12 | 5 | D | d | I | I
-| | **TOTAL** | **1950** | **129** | | | |
+| | **TOTAL** | **1.950** | **129** | | | |
 |===
 
 === Correspondencia con los paquetes de trabajo de la Propuesta
@@ -102,7 +102,7 @@ Esta WBS detalla y sustituye el calendario preliminar de la Propuesta. Los total
 | Hito 3: Construcción completa y pruebas | 34 | 52 | 52 | 446 | 584
 | Hito 4: Puesta en producción y cierre | 30 | 14 | 40 | 184 | 268
 | Gestión del proyecto (transversal) | 178 | 0 | 0 | 0 | 178
-| **Total por perfil** | **300** | **200** | **250** | **1200** | **1950**
+| **Total por perfil** | **300** | **200** | **250** | **1.200** | **1.950**
 |===
 
 == Secuencia, Calendario y Camino Crítico
