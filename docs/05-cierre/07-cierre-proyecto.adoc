@@ -51,17 +51,41 @@ La documentación es la que exige la RFP. Se entregó en la tarea 4.3 en el repo
 [cols="2,2,2,2", options="header"]
 |===
 | Dimensión | Planificado (Línea Base) | Resultado Real | Cumplimiento
-| Alcance | [100% requisitos RFP] | [100% entregados] | Cumplido
-| Plazo | [X meses (Fecha fin)] | [Fecha real entrega] | Cumplido
-| Coste | [XX.XXX €] | [XX.XXX €] | Cumplido
-| Calidad | [SLAs y criterios UAT] | [Validado por cliente] | Cumplido
+| Alcance | RF-01 a RF-13 de la RFP | 13 requisitos entregados y aceptados en la UAT, más RFC-01 aprobada por el comité de cambios | Cumplido
+| Plazo | H1 02/04/2027, H2 21/05/2027, H3 09/07/2027 y H4 27/08/2027 | Los cuatro hitos en la fecha planificada, con el sistema en producción desde el 16/07/2027 | Cumplido
+| Esfuerzo | 1.950 horas | 1.977 horas (+27 horas, +1,4 %), absorbidas en el margen del 15 % de capacidad | Cumplido
+| Coste | 121.000 € (110.000 € más 11.000 € de contingencia), con un máximo de 140.000 € en el Mandato | 111.120 € (8,2 % por debajo de la línea base), con 1.120 € consumidos de la contingencia (10,2 %) | Cumplido
+| Calidad | 100 % de casos Alta y 90 % de casos Media en la UAT, 2 segundos en el percentil 95 con 500 usuarios, 99,5 % de disponibilidad y WCAG 2.1 AA | 100 % y 94 % en la UAT, 1,6 segundos, 99,9 % de disponibilidad en la estabilización y sin incumplimientos de accesibilidad | Cumplido
 |===
 
+El coste real se compone de 90.870 € de personal (89.750 € previstos), 18.000 € de licencia de datos y cloud, y 2.250 € de formación y documentación. Los 1.120 € de más corresponden a las 15 horas de RFC-01, ISS-01 e ISS-02 hasta H2, recogidas en el Informe de Seguimiento, y a 12 horas de sesiones adicionales de la UAT para adaptarse al calendario de vacaciones de los usuarios clave (R-10).
+
+Los objetivos del proyecto del Mandato se han cumplido:
+
+* *OBJ-PRJ-01:* sistema en producción el 16/07/2027 y proyecto cerrado el 27/08/2027, sin superar el presupuesto.
+* *OBJ-PRJ-02:* modelo de datos de la liga española con carga automática diaria y tras cada jornada desde H2, sin incidencias abiertas.
+* *OBJ-PRJ-03:* comparación de jugadores y equipos, análisis de partidos con xG y mapas de tiros, pases y posesiones, y filtros por competición, equipo, jugador y temporada, aceptados en la UAT.
+* *OBJ-PRJ-04:* formación impartida al 100 % de los usuarios clave y administradores, y los cuatro manuales entregados y aceptados.
+
+Los objetivos de negocio (OBJ-NEG-01 a OBJ-NEG-04) solo se pueden medir con el sistema en uso, y se evalúan en el plan de seguimiento post-implantación de la Etapa 3.
+
 ==== Evaluación de la Actuación del Equipo y Lecciones Aprendidas
-* **Valoración del equipo:** [Desempeño por roles, colaboración y áreas de mejora.]
+* **Valoración del equipo:**
+** *Jefe de Proyecto:* entregó todos los informes quincenales, aplicó el procedimiento de cambios sin excepciones (ningún cambio se implementó sin una RFC aprobada) y escaló a tiempo las dependencias externas, como el alta de las credenciales de la API (ISS-01).
+** *Consultor Funcional:* coordinó la toma de requisitos y la UAT con el equipo editorial y ejerció la función de Responsable de Calidad con los indicadores al día en cada informe.
+** *Arquitecto de Sistemas:* resolvió el rendimiento desde el diseño, con agregados precalculados y caché, y fue el cuello de botella en las tareas 1.4 y 1.5. Para próximos proyectos conviene repartir antes parte de ese conocimiento con los Analistas-Programadores.
+** *Analistas-Programadores:* mantuvieron la cobertura de pruebas por encima del objetivo y la revisión de todo el código, y corrigieron los defectos de la demostración del MVP antes de llegar a la UAT.
+** *Colaboración con el cliente:* el Director Funcional dedicó una media de más de 4 horas semanales, como fija el Mandato, y los analistas pasaron de una actitud opositora a defender la herramienta tras participar en los requisitos, el MVP y la UAT. La carga máxima del equipo fue del 84 %, sin superar el 85 % de dedicación diaria de la planificación.
 * **Lecciones aprendidas (Base de Datos de Conocimiento):**
-  * *Qué funcionó bien (Asegurar éxitos):* [Ej. Uso de prototipos tempranos redujo la resistencia al cambio.]
-  * *Qué debe evitarse en futuros proyectos:* [Ej. Dependencia crítica de un único interlocutor en el área de sistemas.]
+** *Qué funcionó bien (Asegurar éxitos):*
+*** Enseñar pronto el prototipo y validar un MVP en H2 redujo la resistencia de los analistas (R-02) y adelantó la detección de defectos.
+*** Medir el rendimiento con el volumen real de datos ya en el MVP permitió llegar a la tarea 3.4 sin sorpresas (R-03).
+*** El procedimiento de cambios funcionó: RFC-01 se valoró en 3 días laborables, se decidió en el comité y no afectó a los hitos.
+*** Trabajar con datos de muestra mientras llegaban las credenciales de la API (ISS-01) evitó que el retraso afectara a H2.
+** *Qué debe evitarse en futuros proyectos:*
+*** Detectar tarde la coincidencia de la UAT con las vacaciones de julio: R-10 se añadió en el informe de H2. El calendario de disponibilidad de los usuarios clave debe pedirse en la planificación inicial.
+*** Pedir el alta de licencias y credenciales externas el mismo día en que empieza la tarea que las necesita. Hay que solicitarlas con al menos dos semanas de antelación.
+*** Depender de que el proveedor de datos avise de los cambios de formato (ISS-02). Conviene añadir pruebas automáticas del formato de la API que se ejecuten antes de cada carga.
 
 === 3. Etapa 3: Plan de Seguimiento Post-Implantación (3-6 meses)
 [Indicadores para evaluar el éxito real del proyecto tras su puesta en marcha:]
