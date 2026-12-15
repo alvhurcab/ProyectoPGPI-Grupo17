@@ -1,7 +1,7 @@
 = Definición del Proyecto y Petición de Oferta (RFP / Call for Proposals): MathUp Lab
 :author: Rubén Sandoval, Director de Producto Digital (Director Funcional), Cancha Datos Media, S.A.
 :revnumber: 1.0
-:revdate: {docdate}
+:revdate: 25/01/2027
 :toc:
 :sectnums:
 :icons: font
