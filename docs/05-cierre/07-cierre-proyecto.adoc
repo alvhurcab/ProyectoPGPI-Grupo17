@@ -7,23 +7,44 @@
 :icons: font
 
 == Parte I: Cierre Ordinario (Escenario Exitoso)
+Este apartado documenta el cierre del proyecto en el escenario exitoso, como continuación del Informe de Seguimiento con corte en H2. Las cifras son una simulación construida sobre la misma línea base de la Planificación Detallada (1.950 horas y 121.000 €), con los hitos H3 y H4 alcanzados en la fecha comprometida en la RFP. El sistema se puso en producción el 16/07/2027, al terminar la tarea 4.1, y el proyecto se cerró en H4, el 27/08/2027.
 
 === 1. Etapa 1: Entrega y Aceptación Formal
 ==== Verificación de Finalización y Pruebas
-* **Resumen de pruebas ejecutadas:** [Confirmación de superación de pruebas funcionales, de rendimiento, carga y aceptación con usuarios (UAT).]
-* **Acta de aceptación de entregables:** [Listado de todos los productos entregados y firmados por el cliente.]
+* **Resumen de pruebas ejecutadas:**
+** *Pruebas unitarias y de integración:* 548 pruebas automáticas superadas, con una cobertura del 86 % de la lógica de negocio (objetivo mínimo: 80 %). El 100 % de los cambios de código pasó por revisión de otra persona del equipo.
+** *Rendimiento y carga (tarea 3.4, del 16/06 al 23/06/2027):* con 500 usuarios concurrentes sobre el histórico completo, el percentil 95 de respuesta fue de 1,6 segundos, por debajo de los 2 segundos exigidos en la RFP. R-03 se cerró sin materializarse.
+** *Seguridad, privacidad y accesibilidad:* sin vulnerabilidades de severidad alta en la revisión OWASP Top 10, sin incumplimientos de WCAG 2.1 AA en la revisión automática y manual, y pagos delegados en la pasarela certificada PCI DSS, sin datos de tarjeta en la plataforma. Compatibilidad verificada en las dos últimas versiones de Chrome, Firefox, Safari y Edge, en escritorio y en móvil.
+** *Pruebas de aceptación con usuarios (tarea 3.5, del 24/06 al 06/07/2027):* superados el 100 % de los casos de prioridad Alta (64 de 64) y el 94 % de los de prioridad Media (47 de 50), frente al 90 % exigido. Los 3 casos de prioridad Media pendientes se corrigieron antes del despliegue. Participaron el Director Funcional, los dos analistas y tres redactores, con el calendario de asistencia que firmó la patrocinadora para controlar R-10. La encuesta de satisfacción dio una media de 4,3 sobre 5 (objetivo de OBJ-NEG-02: 4).
+** *Producción:* durante la estabilización (del 19/07 al 20/08/2027) la disponibilidad fue del 99,9 % (mínimo exigido: 99,5 % mensual), y la carga automática de datos se ejecutó a diario y tras cada jornada sin intervención manual en el 98 % de las ejecuciones.
+* **Acta de aceptación de entregables:** cada entregable se aceptó en su hito, y la patrocinadora firmó el acta de aceptación final el 27/08/2027.
+
+[cols="3,1,2,2", options="header"]
+|===
+| Entregable | Hito | Fecha de aceptación | Aceptado por
+| Documento de diseño funcional y técnico, y entornos cloud en la UE operativos | H1 | 02/04/2027 | Rubén Sandoval (director funcional)
+| MVP con RF-01, RF-03, RF-05, RF-06 y RF-10 en el entorno de pruebas | H2 | 21/05/2027 | Rubén Sandoval
+| Sistema completo con RF-01 a RF-13 y RFC-01, con el acta de pruebas de integración, rendimiento y UAT | H3 | 09/07/2027 | Rubén Sandoval y Laura Benítez (jefa de proyecto del cliente)
+| Sistema en producción | H4 | 16/07/2027 | Laura Benítez
+| Manuales de diseño, de operación y despliegue, de usuario y de administración | H4 | 23/07/2027 | Laura Benítez
+| Formación de usuarios clave y administradores | H4 | 26/07/2027 | Rubén Sandoval
+| Código fuente, modelo de datos, casos de prueba y accesos a los entornos y licencias, a nombre del cliente | H4 | 27/08/2027 | Laura Benítez
+| Acta de aceptación final y cierre del proyecto | H4 | 27/08/2027 | Marta Olivares (patrocinadora)
+|===
 
 ==== Índice de Documentación Entregada
-* **Documentación del Diseño del Sistema:** [Especificaciones, lógica de desarrollo, diagramas de arquitectura, juegos de pruebas y procedimientos manuales.]
-* **Documentación de Operaciones del Sistema:** [Requisitos de ejecución, secuencia de procesos, tiempos y distribución de resultados.]
-* **Documentación de Usuarios:** [Guías de entrada/validación de datos, interpretación de resultados y gestión de errores orientadas al periodo de adaptación.]
+La documentación es la que exige la RFP. Se entregó en la tarea 4.3 en el repositorio del cliente, en formato editable y en PDF, y es propiedad de Cancha Datos Media, S.A.
+
+* **Documentación del Diseño del Sistema:** documento de diseño funcional y técnico, actualizado con RFC-01. Incluye los requisitos RF-01 a RF-13 con su trazabilidad a los objetivos de negocio, la arquitectura de la plataforma y de los tres entornos, el modelo de datos de jugadores, equipos, partidos, temporadas y eventos, la integración con la API del proveedor de datos, el catálogo de casos de prueba con sus resultados y los procedimientos manuales de corrección de datos maestros.
+* **Documentación de Operaciones del Sistema:** manual de operación y despliegue. Describe los requisitos de ejecución de cada entorno, la secuencia de la carga diaria y tras cada jornada con sus horarios y reintentos, el despliegue de nuevas versiones, las copias de seguridad y su restauración, la monitorización de disponibilidad y tiempos de respuesta, y el procedimiento ante fallos de la carga o de la pasarela de pago.
+* **Documentación de Usuarios:** manual de usuario y manual de administración. El primero explica la consulta de estadísticas, los comparadores, la vista de partido, los filtros, la búsqueda, la exportación en PNG y CSV y la suscripción premium. El segundo explica la gestión de usuarios y roles, la revisión del estado de las cargas, la corrección de datos maestros y la publicación de contenidos y espacios publicitarios, con un apartado de errores frecuentes y cómo resolverlos para el periodo de adaptación.
 
 ==== Apoyo al Cliente y Plan de Mantenimiento
-* **Soporte post-implantación (Estabilización / Help Desk):** [Equipo asignado, canales de atención y duración del periodo de garantía/estabilización.]
-* **Plan de Mantenimiento:**
-  * *Mantenimiento del Sistema / HW / Comunicaciones:* [Tareas de tuning, actualizaciones y monitorización.]
-  * *Mantenimiento Correctivo:* [Flujo de resolución de defectos en producción y SLAs.]
-  * *Mantenimiento Adaptativo y Evolutivo (Perfectivo):* [Bolsa de horas o procedimiento para futuras mejoras fuera del alcance cerrado.]
+* **Soporte post-implantación (Estabilización / Help Desk):** la estabilización (tarea 4.4) duró del 19/07 al 20/08/2027, con el Arquitecto de Sistemas y un Analista-Programador dedicados a la atención de incidencias y el Jefe de Proyecto como responsable. El cliente comunica las incidencias en el canal de soporte acordado con Laura Benítez, y cada una se registra con su prioridad. En ese periodo se registraron 11 incidencias, ninguna crítica, todas resueltas dentro de los plazos de la Propuesta. Desde H4 rige la garantía de seis meses, hasta el 27/02/2028, que cubre la corrección de defectos sin coste adicional.
+* **Plan de Mantenimiento:** el cliente ha aceptado la oferta de mantenimiento anual de la Propuesta, de 18.150 € al año sin IVA, con efecto desde el fin de la garantía (28/02/2028). La licencia de datos (12.000 € al año) y los servicios cloud en producción son costes del cliente y no forman parte del mantenimiento.
+** *Mantenimiento del Sistema / HW / Comunicaciones:* monitorización continua de la disponibilidad y de los tiempos de respuesta, aplicación mensual de actualizaciones de seguridad y de dependencias, revisión trimestral del consumo y del coste del cloud, y ajuste de índices y agregados precalculados antes del inicio de cada temporada, cuando se cargan los nuevos equipos y jugadores.
+** *Mantenimiento Correctivo:* cada incidencia se registra, se clasifica, se corrige en el entorno de desarrollo, se prueba en preproducción y se despliega en producción. Plazos de la Propuesta: incidencias críticas (plataforma caída, carga de datos o pagos bloqueados) atendidas en 4 horas laborables y resueltas en 2 días laborables, e incidencias no críticas respondidas en 2 días y resueltas en 10 días laborables.
+** *Mantenimiento Adaptativo y Evolutivo (Perfectivo):* la cuota anual cubre las adaptaciones a cambios en la API o en el formato de datos del proveedor y en los navegadores soportados. Las funcionalidades nuevas fuera del alcance cerrado se tramitan como solicitudes de cambio, valoradas y presupuestadas aparte antes de aprobarse.
 
 === 2. Etapa 2: Evaluación del Proyecto y Gestión del Conocimiento
 ==== Balance Final (Objetivos, Alcance, Tiempo y Coste)
