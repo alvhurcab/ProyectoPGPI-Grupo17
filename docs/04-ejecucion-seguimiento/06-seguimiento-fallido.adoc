@@ -1,70 +1,137 @@
 = Informe de Seguimiento del Proyecto (Escenario Fallido / Desviación Crítica)
-:author: [Jefe de Proyecto]
+:author: Álvaro Hurtado Caballero (Jefe de Proyecto), Grupo 17
 :revnumber: 1.0
-:revdate: {docdate}
+:revdate: 09/07/2027
 :toc:
 :sectnums:
 :icons: font
 
 [cols="1,3"]
 |===
-| **Periodo Reportado** | [Fecha inicio] a [Fecha fin] (Corte en Hito H3)
-| **Estado General (Semáforo)** | **ROJO** (Desviación crítica en plazo, coste y alcance)
-| **Jefe de Proyecto** | [Nombre]
+| **Proyecto** | PRJ-2026-17 MathUp Lab
+| **Periodo Reportado** | 28/06/2027 a 09/07/2027 (corte en el hito H3), con datos acumulados desde T0 (01/03/2027)
+| **Estado General (Semáforo)** | **ROJO** (desviación crítica en plazo, coste y alcance)
+| **Jefe de Proyecto** | Álvaro Hurtado Caballero
+| **Destinatarios** | Comité de dirección: Marta Olivares (patrocinadora), Rubén Sandoval (director funcional) y Laura Benítez (jefa de proyecto del cliente)
+| **Línea base de referencia** | Planificación Detallada del Proyecto (WBS, calendario y línea base de coste de 121.000 €)
 |===
 
+NOTE: Este informe describe una evolución alternativa y desfavorable del proyecto sobre la misma línea base que el informe de seguimiento exitoso. Las RFC y los issues citados están en el Registro Vivo de Solicitudes de Cambio (RFC) e Issues, en la sección del escenario fallido.
+
 == Resumen Ejecutivo de la Crisis
-[Exposición honesta y realista (evitando el exceso de optimismo) de los motivos por los que el proyecto ha entrado en desviación crítica: falta de involucración de usuarios clave, cambios continuos sin control, infraestimación del camino crítico o fallos técnicos graves.]
+El hito H3 (aceptación en el entorno de pruebas), previsto para el 09/07/2027, **no se ha superado**. En la UAT ha fallado el 41 % de los casos de prueba de prioridad Alta (el criterio es el 100 %), y las pruebas de rendimiento dan 6,4 segundos en el percentil 95 con 500 usuarios concurrentes, frente a los 2 segundos exigidos. Con la tendencia actual, H3 se alcanzaría el 13/08/2027 y H4 el 01/10/2027, más de un mes después del inicio de la temporada 2027/28 de LaLiga.
+
+El coste real acumulado es de **116.450 €**, frente a 90.810 € previstos a esta fecha (+28,2 %). La reserva de contingencia de 11.000 € está agotada y la estimación a la conclusión es de **158.930 €**, por encima del presupuesto máximo de 140.000 € que autorizó el Mandato.
+
+Las causas principales, sin optimismo injustificado, son cuatro:
+
+* **Cambios sin control:** una ampliación de alcance aprobada con una estimación demasiado baja (RFC-02) y cambios menores pedidos directamente al equipo en las demostraciones, sin pasar por el comité de cambios (RFC-04).
+* **Dependencias externas incumplidas:** la licencia del proveedor de datos se dio de alta el 26/04/2027, tres semanas tarde (ISS-03), y sus datos tienen huecos de xG en dos temporadas históricas (ISS-04).
+* **Falta de implicación de usuarios clave:** el Director Funcional ha dedicado una media de 1,5 horas semanales, frente a las 4 comprometidas, y los analistas de la redacción no han estado disponibles para la UAT (ISS-07).
+* **Fallos técnicos graves detectados tarde:** el rendimiento con el volumen real de datos (ISS-06) y una alta tasa de defectos en la UAT (ISS-08), agravados por la baja de un Analista-Programador (ISS-05).
+
+El comité de dirección debe decidir ahora entre un plan de rescate y el cierre abrupto del proyecto (apartado final).
 
 == Análisis de los 6 Componentes de Seguimiento (Desviaciones)
 
 === 1. Incumplimiento de Hitos y Entregables
-* **Estado actual:** [Retraso acumulado en el camino crítico. Hito H3 no superado por fallos graves en pruebas de integración.]
-* **Previsión futura:** [De mantenerse la tendencia actual, la entrega final se retrasará X semanas.]
-* **Acciones correctivas propuestas:** [Replanificación urgente, paralelización de tareas o recorte de alcance no esencial.]
+* **Estado actual:** el retraso se ha ido acumulando en el camino crítico desde el primer hito. H1 se cerró con 5 días laborables de retraso porque el diseño se firmó el 09/04/2027. El MVP de H2 se validó el 04/06/2027, 10 días laborables tarde, porque la integración con los datos reales (tarea 2.1) empezó tres semanas después de lo previsto. H3 no se ha superado y está bloqueado por ISS-06 e ISS-08.
+* **Previsión futura:** si se mantiene la tendencia, H3 se alcanzaría el 13/08/2027 (+25 días laborables) y H4 el 01/10/2027 (+25 días laborables). Esa fecha queda fuera de la ventana comercial del inicio de temporada, a mediados de agosto.
+* **Acciones correctivas propuestas:** congelar los desarrollos nuevos, dedicar el equipo a estabilizar el rendimiento y los defectos de prioridad Alta, reprogramar la UAT con disponibilidad garantizada de los usuarios clave, y aplazar a una fase posterior el alcance secundario (RF-11 y RF-13). Estas acciones forman la Opción A del apartado final.
 
 [cols="1,3,2,2,2", options="header"]
 |===
 | Hito | Descripción | Fecha Planificada | Fecha Real / Prevista | Desviación
-| H2 | Entrega de prototipo | [DD/MM/AAAA] | [DD/MM/AAAA] (+10d) | Retrasado
-| H3 | Pruebas en preproducción | [DD/MM/AAAA] | [DD/MM/AAAA] (+25d) | Crítico (Bloqueado)
+| H1 | Aprobación de especificaciones y diseño | 02/04/2027 | 09/04/2027 (+5d) | Completado con retraso
+| H2 | Entrega de prototipo / MVP | 21/05/2027 | 04/06/2027 (+10d) | Completado con retraso
+| H3 | Aceptación en el entorno de pruebas | 09/07/2027 | 13/08/2027 (+25d) | Crítico (bloqueado)
+| H4 | Puesta en producción y cierre | 27/08/2027 | 01/10/2027 (+25d) | En riesgo
 |===
 
 === 2. Seguimiento de Actividades y Problemas de Calidad
-* **Estado actual:** [Alta tasa de defectos detectados tardíamente en fase de pruebas (multiplicando el coste de resolución según curva de Boehm), rotación de personal y baja productividad.]
-* **Acciones correctivas:** [Detener nuevos desarrollos, asignar recursos senior a estabilización y reforzar pruebas.]
+* **Estado actual:**
+** Avance de las tareas de la fase 3 frente a lo planificado para el 09/07/2027: comparador de equipos, pases y posesiones (3.1) al 90 %; cuentas, roles, suscripción premium y publicidad (3.2) al 70 %; panel de administración y exportación (3.3) al 80 %; pruebas de integración y rendimiento (3.4) al 50 %; UAT (3.5) al 20 %; aceptación en pruebas (3.6) sin empezar.
+** En la UAT han fallado 26 de los 64 casos de prioridad Alta (41 %) y 19 de los 90 casos de prioridad Media (se supera el 79 %, frente al 90 % exigido). Hay 146 defectos abiertos, 38 de ellos de prioridad Alta.
+** La mayoría de los defectos se ha detectado en las pruebas finales y no en las revisiones de cada entrega. Corregirlos en esta fase cuesta varias veces más que haberlos evitado en el diseño o en el desarrollo (curva de Boehm). Una parte procede de los cambios de RFC-04, que se implementaron sin diseño ni casos de prueba.
+** La productividad del equipo ha bajado por la baja de un Analista-Programador el 04/06/2027 y las dos semanas de aprendizaje de su sustituto (ISS-05). El equipo ha hecho horas extra durante cinco semanas, y el Arquitecto de Sistemas, que ya era un cuello de botella en la planificación, supera su carga máxima desde junio.
+* **Acciones correctivas:** detener los desarrollos nuevos, asignar al Arquitecto y a los dos Analistas-Programadores con más experiencia a la estabilización, exigir revisión por pares y casos de prueba para toda corrección, y repetir la UAT solo cuando los defectos de prioridad Alta estén cerrados.
 
 === 3. Desviación Presupuestaria y Consumo de Recursos
-* **Estado actual:** [Sobrecoste por retrabajo y horas extra no planificadas.]
-* **Previsión futura:** [Agotamiento total del presupuesto antes de alcanzar el Hito H4.]
+* **Estado actual:** el sobrecoste viene del retrabajo, de las horas extra y del alcance añadido. El esfuerzo real es de 2.140 horas frente a 1.634 previstas a esta fecha (+506 horas). De ellas, 220 corresponden a RFC-02, 120 a RFC-04 y 166 al retrabajo de rendimiento y defectos. En infraestructura se han añadido 2.500 € para un entorno de pruebas de carga dimensionado con el volumen real de datos.
 
 [cols="2,2,2,2", options="header"]
 |===
 | Concepto | Presupuestado a Fecha (€) | Real Consumido (€) | Desviación (€ / %)
-| Esfuerzo Equipo Técnico | [XX.XXX €] | [XX.XXX €] | +14.500 € (+42%)
-| Infraestructura / Contingencia | [X.XXX €] | [X.XXX €] | +3.000 € (+100%)
-| **TOTAL ACUMULADO** | **[XX.XXX €]** | **[XX.XXX €]** | **+17.500 € (+48%)**
+| Esfuerzo del equipo (JP 222 h, CF 186 h, AS 210 h, AP 1.016 h previstas; JP 280 h, CF 240 h, AS 290 h, AP 1.330 h reales) | 74.810 | 97.950 | +23.140 € (+30,9 %)
+| Licencias e infraestructura (licencia de datos anual y cloud de marzo a junio, más el entorno de pruebas de carga) | 16.000 | 18.500 | +2.500 € (+15,6 %)
+| **TOTAL ACUMULADO** | **90.810** | **116.450** | **+25.640 € (+28,2 %)**
 |===
 
+La reserva de contingencia de 11.000 € se ha consumido por completo para cubrir parte de esta desviación, y quedan 14.640 € de sobrecoste sin cobertura.
+
+*Análisis del valor ganado (solo personal):*
+
+[cols="3,1,3", options="header"]
+|===
+| Indicador | Valor | Interpretación
+| Valor planificado (PV) a 09/07/2027 | 74.810 € | Coste de personal previsto hasta la fecha en la línea base
+| Valor ganado (EV) | 65.520 € | Coste previsto del trabajo realmente terminado (fases 1 y 2 completas y avance parcial de la fase 3)
+| Coste real (AC) | 97.950 € | Coste de personal realmente incurrido
+| Índice de rendimiento del coste (CPI = EV / AC) | 0,67 | Por cada euro gastado se obtienen 0,67 € de trabajo planificado
+| Índice de rendimiento del plazo (SPI = EV / PV) | 0,88 | Se ha completado el 88 % del trabajo que debía estar terminado
+| Estimación a la conclusión de personal (EAC = AC + (BAC - EV) / CPI) | 134.180 € | Frente a un presupuesto de personal (BAC) de 89.750 €
+|===
+
+* **Previsión futura:** la estimación a la conclusión del proyecto completo es de **158.930 €**: 134.180 € de personal, 12.000 € de licencia de datos, 10.500 € de cloud (6.000 € previstos, más dos meses adicionales hasta octubre y el entorno de pruebas de carga) y 2.250 € de formación y documentación. Supone 37.930 € (+31,3 %) por encima de la línea base de 121.000 € y 18.930 € por encima del máximo de 140.000 € autorizado en el Mandato. Sin una decisión del comité, el presupuesto autorizado se agotaría a mediados de agosto, antes de alcanzar H4.
+
 === 4. Descontrol / Cambios en el Alcance
-* **Estado actual:** [Impacto de solicitudes de cambio (RFC) mal dimensionadas o cambios en los requisitos de negocio del cliente a mitad de ejecución.]
+* **Estado actual:** el alcance ha crecido sin que el procedimiento de RFC lo haya frenado:
+** *RFC-02 (métricas de presión defensiva y comparativa histórica entre temporadas):* aprobada el 10/05/2027 con una estimación de 160 horas y 7.200 €. Su coste real ha sido de 220 horas y 9.900 €, porque no se valoró el impacto en el modelo de datos ni en el rendimiento.
+** *RFC-04 (cambios menores en las vistas):* el Director Funcional los pidió directamente al equipo en las demostraciones quincenales y se implementaron sin pasar por el comité de cambios. Han supuesto 120 horas y 4.800 €, y se regularizaron a posteriori el 21/06/2027.
+** *RFC-03 (notificaciones y aplicación móvil):* rechazada el 28/05/2027 porque el Mandato excluye las aplicaciones móviles nativas.
+** *RFC-05 (segundo proveedor de datos para cubrir los huecos de xG):* pendiente de decisión. Supondría 220 horas, 9.500 € y una licencia adicional de 6.000 € al año.
+* **Acciones correctivas:** ningún cambio se implementa sin una RFC aprobada. Las peticiones de las demostraciones se registran como RFC y se valoran en el comité, y RFC-05 se decide junto con el resto de opciones de este informe.
 
 === 5. Materialización de Riesgos
-* **Riesgos materializados:** [Riesgos que han pasado a ser problemas reales (ej. marcha del patrocinador interno, oposición activa de usuarios clave, inmadurez tecnológica).]
-* **Nuevos riesgos críticos:** [Riesgo de pérdida de ventana de mercado (time-to-market) o inviabilidad económica.]
+* **Riesgos materializados:** siete de los nueve riesgos del plan se han convertido en problemas reales.
+** *R-01 (licencia y API del proveedor de datos):* alta el 26/04/2027, tres semanas tarde (ISS-03).
+** *R-02 (resistencia de los analistas):* han faltado a las sesiones de la UAT y siguen preparando las estadísticas en sus hojas de cálculo (ISS-07).
+** *R-03 (rendimiento):* 6,4 segundos en el percentil 95 frente a los 2 exigidos (ISS-06).
+** *R-04 (retrasos del cliente en las validaciones):* firma del diseño con 5 días de retraso y validación del MVP con 10.
+** *R-05 (sobrecarga o ausencia de personal):* baja de un Analista-Programador y sobrecarga del Arquitecto (ISS-05).
+** *R-06 (cambios de alcance sin control):* RFC-02 infravalorada y RFC-04 sin autorización.
+** *R-09 (huecos en los datos del proveedor):* falta el xG en el 8 % de los partidos de dos temporadas históricas (ISS-04).
+* **Nuevos riesgos críticos:**
+** *Pérdida de la ventana comercial:* si la plataforma no está en producción al inicio de la temporada 2027/28 (mediados de agosto), se pierde el periodo de mayor captación de suscriptores premium, y los ingresos del primer año previstos en el Mandato dejan de ser alcanzables.
+** *Inviabilidad económica:* con una inversión de 158.930 € y unos ingresos del primer año menores, el periodo de retorno supera con claridad los 18 meses del objetivo OBJ-NEG-04.
 
 === 6. Actuación del Equipo e Issues Bloqueantes
-* **Situación del equipo:** [Desmotivación, conflictos internos o falta de disponibilidad de interlocutores del cliente.]
+* **Situación del equipo:** el equipo muestra cansancio tras cinco semanas de horas extra. Ha habido tensión con el cliente por los cambios de RFC-04, que el equipo consideraba fuera de alcance y el cliente incluidos en el precio. Por el lado del cliente, el Director Funcional ha dedicado de media 1,5 horas semanales frente a las 4 comprometidas, y los usuarios clave no están disponibles en julio por las vacaciones y la cobertura del mercado de fichajes.
 * **Issues críticos abiertos:**
 
 [cols="1,3,2,2,2", options="header"]
 |===
 | ID | Descripción del Issue | Propietario | Impacto | Estado
-| ISS-08 | [Ej. Incompatibilidad grave con BD heredada] | Arquitecto | Bloquea pruebas H3 | Abierto (Crítico)
+| ISS-04 | El xG falta en el 8 % de los partidos de las temporadas 2022/23 y 2023/24 del proveedor de datos | Arquitecto de Sistemas | Comparadores y vista de partido incompletos en el histórico | Abierto
+| ISS-06 | El percentil 95 de respuesta es de 6,4 segundos con 500 usuarios concurrentes (objetivo: 2 segundos) | Arquitecto de Sistemas | Bloquea las pruebas de H3 | Abierto (Crítico)
+| ISS-07 | Los usuarios clave de la redacción no están disponibles para la UAT | Rubén Sandoval (director funcional) | Impide completar la UAT de H3 | Abierto
+| ISS-08 | Ha fallado el 41 % de los casos de prueba de prioridad Alta en la UAT | Consultor Funcional (responsable de calidad) | Bloquea la aceptación de H3 | Abierto (Crítico)
 |===
 
 == Propuesta de Decisión al Comité de Dirección (Replanificación vs. Cierre Abrupto)
-[Evaluación objetiva para evitar mantener un proyecto agotado por "fe ciega":]
+La decisión debe tomarse sobre lo que queda por gastar y por obtener, no sobre lo ya invertido. Seguir adelante solo porque ya se han gastado 116.450 € sería mantener el proyecto por fe ciega.
 
-* **Opción A (Plan de Rescate / Replanificación):** [Ampliación de presupuesto en X € y plazo en X semanas, reduciendo alcance secundario.]
-* **Opción B (Activación del Plan de Salida / Cierre Abrupto):** [Recomendada si los beneficios esperados ya no justifican la inversión adicional o el proyecto ha perdido encaje estratégico.]
+[cols="2,3,3", options="header"]
+|===
+| Criterio | Opción A: Plan de rescate (replanificación) | Opción B: Cierre abrupto (plan de salida)
+| Alcance | Estabilización y entrega de RF-01 a RF-10 y RF-12; RF-11 y RF-13 se aplazan a una fase posterior; RFC-05 se rechaza | Se detiene el desarrollo. Se conservan el código, la documentación y el MVP validado en H2 como activos del cliente
+| Plazo | H3 el 13/08/2027 y H4 el 01/10/2027, fuera de la ventana del inicio de temporada | Cierre ordenado antes del 23/07/2027
+| Inversión adicional desde hoy | Unos 39.000 € más (estimación a la conclusión de unos 155.000 € tras el recorte de alcance), lo que obliga a ampliar en unos 15.000 € el máximo del Mandato | Unos 3.000 € de cierre (documentación final, traspaso del código y retirada de los entornos)
+| Beneficio esperado | Lanzamiento en octubre con menos captación premium en el primer año; retorno muy por encima de 18 meses | Ninguno a corto plazo; el cliente puede relanzar el proyecto más adelante partiendo de los activos conservados
+| Riesgo | Alto: con un CPI de 0,67 y defectos de prioridad Alta sin cerrar, la estimación puede seguir creciendo | Bajo: el coste final queda acotado en unos 119.450 €
+|===
+
+* **Opción A (Plan de rescate / replanificación):** ampliar el presupuesto máximo hasta unos 155.000 € y el plazo hasta el 01/10/2027, con un recorte del alcance secundario, una nueva línea base y el compromiso del cliente de garantizar la disponibilidad del Director Funcional y de los usuarios clave.
+* **Opción B (Activación del plan de salida / cierre abrupto):** **es la opción recomendada.** El proyecto ya no cumple las dos condiciones que lo justificaban en el Mandato: estar en producción al inicio de la temporada y recuperar la inversión en menos de 18 meses. Además, los problemas no son solo de retraso: el rendimiento y la calidad exigen todavía un trabajo de alcance incierto. Se recomienda activar el protocolo de cierre abrupto, cerrar los contratos de licencias y cloud, conservar los activos generados y documentar las lecciones aprendidas para un posible relanzamiento.
+
+La decisión corresponde a la patrocinadora en el comité de dirección del 13/07/2027.
