@@ -1,0 +1,38 @@
+= Acta de Reunión: Cierre de pendientes y preparación de la entrega de MathUp Lab
+:revdate: 2026-12-15
+:icons: font
+
+* **Fecha y Hora:** 15/12/2026 - 10:00
+* **Tipo de Reunión:** Interna de equipo (coordinación por mensajería)
+* **Asistentes:** Pablo Camino Pavón (@pabcampav), Álvaro Hurtado Caballero (@alvhurcab)
+
+== Orden del Día
+. Estado de las PR y de las tareas del acta del 12/12/2026.
+. Situación de OpenProject.
+. Reparto de roles y secciones de la defensa.
+. Revisión final y plan de entrega del 16/12/2026.
+
+== Acuerdos y Decisiones Tomadas
+* **Estado de las PR:** el 14/12/2026 se mergearon la Propuesta (#9, Álvaro) y la Planificación (#8, Pablo). El 15/12/2026 se han mergeado el Seguimiento exitoso (#13, Álvaro), el Seguimiento fallido (#11, Pablo) y el registro de cambios e incidencias (#12, Pablo). Pablo abrió el Cierre (#14) el 14/12/2026 con la Parte II (cierre abrupto). Álvaro añadió la Parte I (cierre ordinario) el 15/12/2026, un día después de lo previsto, y aprobó la PR ese mismo día. El retraso no afecta a la entrega, porque el merge sigue previsto para el 16/12/2026. Pablo abrió la PR de la presentación (#15) el 15/12/2026.
+* **OpenProject:** el profesor habilitó el acceso el 14/12/2026 y Álvaro creó el proyecto `pgpi-2627-grupo17` (MathUp Lab), con Pablo como miembro. Se ha cargado la línea base de la Planificación: las cuatro fases, las 22 tareas, los hitos T0 y H1 a H4 y la gestión del proyecto, con un total de 1.950 horas. La captura del Gantt sustituye al Gantt provisional en la Planificación y se ha añadido al Seguimiento exitoso, como se acordó en el acta del 11/12/2026. Queda completada la tarea del acta del 12/12/2026 de trasladar la línea base y el Gantt. La línea base no se modifica, para que el proyecto de OpenProject coincida con la Planificación entregada.
+* **Roles en la defensa:** Pablo cubre los roles de Patrocinador/Cliente y de Responsable de Calidad/Riesgos, y Álvaro los de Jefe de Proyecto y de Responsable Técnico/Arquitecto. El reparto de diapositivas por persona figura en las notas de la presentación. Pablo lo confirmará con el profesor junto con la fecha de la defensa, como prevé el acta del 12/12/2026.
+* **Revisión final:** se revisan todos los documentos, el registro y la presentación, y se acuerdan estos ajustes antes de la entrega:
+** Cierre (#14): el número de casos de prioridad Media de la UAT de la Parte I pasa a 90, el mismo catálogo que usa el Seguimiento fallido, y el informe toma la fecha de H4 (27/08/2027).
+** Presentación (#15): completar la diapositiva 13 con las cifras de la Parte I del Cierre y fijar los roles de la diapositiva 2.
+** Ajustes finales en una PR aparte: fecha de la RFP (25/01/2027) y de la Planificación (02/03/2027) según el calendario del proyecto, formato de los totales de la Planificación, una errata de la Propuesta y enlaces del README a la presentación, a las actas y a los recursos de la línea base.
+* **Entrega:** se mantiene el miércoles 16/12/2026, con el tag `v1.0-entrega-final` y el enlace subido a la plataforma docente.
+
+== Plan de Acción (Tareas Asignadas)
+[cols="3,2,2", options="header"]
+|===
+| Acción | Responsable | Fecha Límite
+| Revisar la Parte I del Cierre (#14) y comentar los cambios que vea necesarios | Pablo Camino Pavón | 15/12/2026
+| Completar las diapositivas 2 y 13 de la presentación (#15) | Pablo Camino Pavón | 15/12/2026
+| Aprobar la PR de la presentación (#15) | Álvaro Hurtado Caballero | 15/12/2026
+| Aprobar la PR de ajustes finales, que incluye esta acta | Pablo Camino Pavón | 15/12/2026
+| Mergear el Cierre (#14) y la presentación (#15) | Álvaro Hurtado Caballero | 16/12/2026
+| Mergear la PR de ajustes finales | Pablo Camino Pavón | 16/12/2026
+| Comprobación final, crear el tag `v1.0-entrega-final` y subir el enlace a la plataforma docente | Ambos | 16/12/2026
+| Confirmar con el profesor el reparto de roles y la fecha de la defensa | Pablo Camino Pavón | Cuando el profesor responda
+| Enviar la copia en PDF de la presentación por la plataforma docente | Ambos | Antes de la defensa
+|===
