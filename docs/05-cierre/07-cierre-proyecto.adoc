@@ -1,7 +1,7 @@
 = Informe de Cierre del Proyecto: MathUp Lab (PRJ-2026-17)
 :author: Álvaro Hurtado Caballero (Director Funcional) y Pablo Camino Pavón (Patrocinador), Grupo 17
 :revnumber: 1.0
-:revdate: {docdate}
+:revdate: 27/08/2027
 :toc:
 :sectnums:
 :icons: font
@@ -15,7 +15,7 @@ Este apartado documenta el cierre del proyecto en el escenario exitoso, como con
 ** *Pruebas unitarias y de integración:* 548 pruebas automáticas superadas, con una cobertura del 86 % de la lógica de negocio (objetivo mínimo: 80 %). El 100 % de los cambios de código pasó por revisión de otra persona del equipo.
 ** *Rendimiento y carga (tarea 3.4, del 16/06 al 23/06/2027):* con 500 usuarios concurrentes sobre el histórico completo, el percentil 95 de respuesta fue de 1,6 segundos, por debajo de los 2 segundos exigidos en la RFP. R-03 se cerró sin materializarse.
 ** *Seguridad, privacidad y accesibilidad:* sin vulnerabilidades de severidad alta en la revisión OWASP Top 10, sin incumplimientos de WCAG 2.1 AA en la revisión automática y manual, y pagos delegados en la pasarela certificada PCI DSS, sin datos de tarjeta en la plataforma. Compatibilidad verificada en las dos últimas versiones de Chrome, Firefox, Safari y Edge, en escritorio y en móvil.
-** *Pruebas de aceptación con usuarios (tarea 3.5, del 24/06 al 06/07/2027):* superados el 100 % de los casos de prioridad Alta (64 de 64) y el 94 % de los de prioridad Media (47 de 50), frente al 90 % exigido. Los 3 casos de prioridad Media pendientes se corrigieron antes del despliegue. Participaron el Director Funcional, los dos analistas y tres redactores, con el calendario de asistencia que firmó la patrocinadora para controlar R-10. La encuesta de satisfacción dio una media de 4,3 sobre 5 (objetivo de OBJ-NEG-02: 4).
+** *Pruebas de aceptación con usuarios (tarea 3.5, del 24/06 al 06/07/2027):* superados el 100 % de los casos de prioridad Alta (64 de 64) y el 94 % de los de prioridad Media (85 de 90), frente al 90 % exigido. Los 5 casos de prioridad Media pendientes se corrigieron antes del despliegue. Participaron el Director Funcional, los dos analistas y tres redactores, con el calendario de asistencia que firmó la patrocinadora para controlar R-10. La encuesta de satisfacción dio una media de 4,3 sobre 5 (objetivo de OBJ-NEG-02: 4).
 ** *Producción:* durante la estabilización (del 19/07 al 20/08/2027) la disponibilidad fue del 99,9 % (mínimo exigido: 99,5 % mensual), y la carga automática de datos se ejecutó a diario y tras cada jornada sin intervención manual en el 98 % de las ejecuciones.
 * **Acta de aceptación de entregables:** cada entregable se aceptó en su hito, y la patrocinadora firmó el acta de aceptación final el 27/08/2027.
 
