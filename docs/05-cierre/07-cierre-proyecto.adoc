@@ -88,14 +88,19 @@ Los objetivos de negocio (OBJ-NEG-01 a OBJ-NEG-04) solo se pueden medir con el s
 *** Depender de que el proveedor de datos avise de los cambios de formato (ISS-02). Conviene añadir pruebas automáticas del formato de la API que se ejecuten antes de cada carga.
 
 === 3. Etapa 3: Plan de Seguimiento Post-Implantación (3-6 meses)
-[Indicadores para evaluar el éxito real del proyecto tras su puesta en marcha:]
+El seguimiento lo coordina Laura Benítez, jefa de proyecto del cliente, que presenta un informe a la patrocinadora a los tres meses (16/10/2027) y a los seis meses (16/01/2028) de la puesta en producción. Durante la garantía, el proveedor aporta los datos técnicos de la monitorización. Los indicadores parten de los objetivos de negocio del Mandato:
 
-* **Resultados de Negocio:** [Medición de ahorros de costes tangibles, incremento de ingresos, ROI/VAN real vs. estimado e intangibles.]
-* **Resultados Operativos:** [Mejoras en eficacia y eficiencia de los procesos departamentales.]
+* **Resultados de Negocio:**
+** *Suscripción premium (OBJ-NEG-04):* objetivo de 1.200 suscriptores de pago a los doce meses del lanzamiento. Como referencia intermedia, 300 a los tres meses y 600 a los seis meses. Si a los seis meses no se llega a 450, se revisan con marketing el precio y los contenidos premium.
+** *Publicidad (OBJ-NEG-04):* objetivo de 20.000 € anuales de ingresos adicionales, es decir, unos 5.000 € por trimestre en los espacios publicitarios de las vistas de estadísticas.
+** *Ahorro y retorno:* el ahorro de horas de los analistas se estimó en 32.000 € al año. Con la inversión real de 111.120 € y el mantenimiento de 18.150 € al año, el beneficio neto anual previsto es de 105.850 € y la inversión se recuperaría en unos 13 meses, dentro de los 18 de OBJ-NEG-04. El retorno se recalcula a los seis meses con los ingresos y ahorros reales.
+* **Resultados Operativos:**
+** *Trabajo manual de la redacción (OBJ-NEG-03):* reducción de al menos un 70 % del tiempo dedicado a recopilar y preparar estadísticas, medida a los tres meses con los registros de dedicación de los dos analistas, comparados con los de antes del proyecto.
+** *Carga de datos:* al menos el 98 % de las cargas completadas sin intervención manual, y los datos de cada jornada publicados antes de 12 horas después del último partido.
 * **Resultados de Aceptación (Gestión del Cambio):**
-  * *Indicadores objetivos:* [% de usuarios activos, % de procesos tramitados por el nuevo sistema.]
-  * *Indicadores subjetivos:* [Encuestas de satisfacción y preferencia respecto al sistema anterior.]
-* **Resultados Técnicos:** [Tiempos de respuesta bajo carga real, estabilidad y escalabilidad.]
+** *Indicadores objetivos:* al menos el 90 % de las comparativas y gráficos de los artículos del medio generados con MathUp Lab a los tres meses, los dos analistas usando la plataforma a diario, y unos 5.000 usuarios registrados a los tres meses y 10.000 a los seis meses, en línea con los 20.000 estimados para el primer año en la RFP.
+** *Indicadores subjetivos:* encuesta a los lectores y al equipo editorial a los tres y a los seis meses, con el objetivo de mantener al menos 4 sobre 5 (OBJ-NEG-02), y una pregunta a la redacción sobre si prefiere la plataforma al método anterior de webs y hojas de cálculo.
+* **Resultados Técnicos:** percentil 95 de respuesta inferior a 2 segundos con la carga real, revisado sobre todo en los picos de las jornadas del fin de semana; disponibilidad de al menos el 99,5 % mensual; incidencias críticas resueltas en los plazos del mantenimiento; y crecimiento de los datos y del coste del cloud dentro de lo previsto al iniciar la temporada 2028/29.
 
 ---
 
