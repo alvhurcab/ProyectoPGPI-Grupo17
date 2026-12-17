@@ -108,9 +108,9 @@ Esta WBS detalla y sustituye el calendario preliminar de la Propuesta. Los total
 == Secuencia, Calendario y Camino Crítico
 * **Diagrama de Gantt y Red PERT/CPM:**
 +
-image::../openproject/gantt-linea-base-openproject.png[Diagrama de Gantt de la línea base en OpenProject, width=800]
+image::gantt-planificacion.png["Diagrama de Gantt de la línea base en OpenProject, con las relaciones de precedencia", width=800]
 +
-NOTE: El diagrama es la vista de Gantt del proyecto `pgpi-2627-grupo17` en OpenProject, con la línea base cargada el 14/12/2026, cuando el proyecto quedó habilitado. Sustituye al Gantt provisional que se elaboró con otra herramienta mientras OpenProject no estaba disponible, como se acordó en el acta del 11/12/2026. La captura está en `recursos/openproject/gantt-linea-base-openproject.png`. Las predecesoras, las holguras y las horas por perfil de cada tarea están en `recursos/hojas-calculo/linea-base-planificacion.csv`.
+NOTE: El diagrama es la vista de Gantt del proyecto `pgpi-2627-grupo17` en OpenProject, con la línea base cargada el 14/12/2026, cuando el proyecto quedó habilitado. Sustituye al Gantt provisional que se elaboró con otra herramienta mientras OpenProject no estaba disponible, como se acordó en el acta del 11/12/2026. El 17/12/2026 se añadieron en OpenProject las relaciones de precedencia entre tareas e hitos de la tabla siguiente, sin que cambie ninguna fecha, y se sustituyó la captura por la actual, `recursos/diagramas/gantt-planificacion.png`, en la que se ven las dependencias. La captura anterior, sin relaciones, sigue en `recursos/openproject/gantt-linea-base-openproject.png`. Las predecesoras, las holguras y las horas por perfil de cada tarea están en `recursos/hojas-calculo/linea-base-planificacion.csv`.
 +
 [cols="1,2,2,3,1,1", options="header"]
 |===
