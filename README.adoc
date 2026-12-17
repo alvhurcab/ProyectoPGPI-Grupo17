@@ -15,6 +15,8 @@
 | Álvaro Hurtado Caballero | @alvhurcab | Director Funcional / Cliente (Definición RFP, Cierre ordinario); Jefe de Proyecto (Planificación: hitos, WBS y Gantt; Seguimiento fallido)
 |===
 
+En la defensa, cada integrante cubre dos roles, según el acta del 15/12/2026: Pablo, Patrocinador/Cliente y Responsable de Calidad/Riesgos; Álvaro, Jefe de Proyecto y Responsable Técnico/Arquitecto. La tabla anterior recoge, en cambio, los roles que ejerció cada uno al redactar cada documento.
+
 == Resumen del Proyecto
 MathUp Lab es una aplicación web de estadísticas deportivas interactiva dirigida a la liga española. Aborda un problema de negocio: el acceso a métricas avanzadas de fútbol está fragmentado y es poco interactivo para analistas y aficionados. El sistema ofrecerá comparación de jugadores y equipos, análisis de partidos (como xG y mapas de tiros) y estadísticas de pases y posesiones, con filtros por competición, equipo, jugador y temporada. El proyecto se documenta con un cliente ficticio y con el grupo en el papel de proveedor, a lo largo de las cinco fases del ciclo de vida.
 
@@ -42,6 +44,9 @@ MathUp Lab es una aplicación web de estadísticas deportivas interactiva dirigi
 * link:docs/04-ejecucion-seguimiento/registro-cambios-issues.adoc[Registro Vivo de Solicitudes de Cambio (RFC) e Issues]
 * link:docs/presentacion/presentacion-mathup-lab.pptx[Presentación ejecutiva para la defensa]
 * link:recursos/openproject/gantt-linea-base-openproject.png[Gantt de la línea base en OpenProject]
+* link:recursos/diagramas/gantt-planificacion.png[Gantt de la planificación en OpenProject, con las relaciones de precedencia]
+* link:recursos/openproject/gantt-seguimiento-exitoso.png[Gantt de OpenProject tras registrar el seguimiento del escenario exitoso]
+* link:recursos/hojas-calculo/informe-costes-exitoso.csv[Informe de costes de OpenProject del escenario exitoso (CSV)]
 * link:recursos/hojas-calculo/linea-base-planificacion.csv[Línea base de la planificación (CSV)]
 * link:actas/acta-YYYY-MM-DD.adoc[Plantilla de Actas de Reunión]
 
