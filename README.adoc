@@ -40,4 +40,14 @@ MathUp Lab es una aplicación web de estadísticas deportivas interactiva dirigi
 
 === Documentación Auxiliar
 * link:docs/04-ejecucion-seguimiento/registro-cambios-issues.adoc[Registro Vivo de Solicitudes de Cambio (RFC) e Issues]
+* link:docs/presentacion/presentacion-mathup-lab.pptx[Presentación ejecutiva para la defensa]
+* link:recursos/openproject/gantt-linea-base-openproject.png[Gantt de la línea base en OpenProject]
+* link:recursos/hojas-calculo/linea-base-planificacion.csv[Línea base de la planificación (CSV)]
 * link:actas/acta-YYYY-MM-DD.adoc[Plantilla de Actas de Reunión]
+
+=== Actas de Reunión
+* link:actas/acta-2026-12-04.adoc[Acta del 04/12/2026: decisiones del día 0]
+* link:actas/acta-2026-12-11.adoc[Acta del 11/12/2026: coordinación del Mandato y la RFP]
+* link:actas/acta-2026-12-12.adoc[Acta del 12/12/2026: reglas de la presentación y plan hasta la entrega]
+* link:actas/acta-2026-12-15.adoc[Acta del 15/12/2026: cierre de pendientes y preparación de la entrega]
+* link:actas/acta-2026-12-17.adoc[Acta del 17/12/2026: plan de OpenProject y entrega final]

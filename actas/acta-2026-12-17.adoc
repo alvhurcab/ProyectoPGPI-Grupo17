@@ -1,0 +1,43 @@
+= Acta de Reunión: Plan de OpenProject y entrega final de MathUp Lab
+:revdate: 2026-12-17
+:icons: font
+
+* **Fecha y Hora:** 17/12/2026 - 14:00
+* **Tipo de Reunión:** Interna de equipo (videollamada)
+* **Asistentes:** Pablo Camino Pavón (@pabcampav), Álvaro Hurtado Caballero (@alvhurcab)
+
+== Orden del Día
+. Estado de las tareas del acta del 15/12/2026.
+. Fecha de la defensa y de la entrega final.
+. Trabajo pendiente en OpenProject según el procedimiento del profesor.
+. Referencias a OpenProject en los commits.
+. Reparto de tareas hasta la entrega.
+
+== Acuerdos y Decisiones Tomadas
+* **Estado del acta del 15/12/2026:** la entrega prevista para el 16/12/2026 no se ha hecho. Las PR del Cierre (#14) y de la presentación (#15) están aprobadas y pendientes de merge, y la PR de ajustes finales (#16) está pendiente de aprobación. No se ha escrito al profesor sobre la fecha de la defensa.
+* **Defensa:** el 11/12/2026, en una conversación en persona con el grupo en la universidad, el profesor indicó que la defensa será en enero. El día exacto está por confirmar.
+* **Entrega final:** antes de entregar se completa el trabajo de OpenProject que pide el documento del profesor sobre su uso (relaciones de precedencia, responsables, requisitos, presupuesto, horas imputadas, escenario de crisis y capturas de la comparativa con la línea base). La entrega se hace hoy, 17/12/2026, al terminar ese trabajo. El tag `v1.0-entrega-final` se crea al final, cuando todo esté mergeado en `main`.
+* **Plan de OpenProject:**
+** Álvaro: relaciones de precedencia entre tareas e hitos según la Planificación, responsable y asignado de cada paquete de trabajo, requisitos RF-01 a RF-13 como paquetes de trabajo enlazados a sus tareas, captura nueva del Gantt y copia del proyecto como `pgpi-2627-grupo17-crisis` para el escenario fallido.
+** Pablo: presupuesto de 121.000 € y tarifas de los perfiles, y escenario exitoso (horas de H1 y H2, RFC-01, ISS-01 e ISS-02).
+** Las horas del escenario exitoso se reparten entre los dos usuarios por perfil: Jefe de Proyecto 141 h, Consultor Funcional 134 h, Arquitecto de Sistemas 158 h y Analistas-Programadores 583 h.
+** La línea base no cambia: las fechas, las horas y el presupuesto de OpenProject deben seguir coincidiendo con la Planificación.
+* **Referencias en los commits:** el procedimiento del profesor pide vincular los mensajes de commit a los paquetes de trabajo mediante su #ID. Para que GitHub no lo confunda con el número de una PR, el grupo lo escribe como `OP#<id>` (por ejemplo, `OP#476`). Se aplica a los commits a partir de hoy.
+
+== Plan de Acción (Tareas Asignadas)
+[cols="3,2,2", options="header"]
+|===
+| Acción | Responsable | Fecha Límite
+| Mergear el Cierre (#14) y la presentación (#15) | Álvaro Hurtado Caballero | 17/12/2026
+| Aprobar la PR de ajustes finales (#16), que incluye esta acta | Pablo Camino Pavón | 17/12/2026
+| Mergear la PR de ajustes finales (#16), después de la #15 | Pablo Camino Pavón | 17/12/2026
+| Relaciones de precedencia, responsables, requisitos RF-01 a RF-13 y captura nueva del Gantt en OpenProject | Álvaro Hurtado Caballero | 17/12/2026
+| Presupuesto, tarifas y escenario exitoso en OpenProject | Pablo Camino Pavón | 17/12/2026
+| Copia `pgpi-2627-grupo17-crisis` con el escenario fallido | Álvaro Hurtado Caballero | 17/12/2026
+| Imputar horas, cada uno con su usuario | Ambos | 17/12/2026
+| Añadir la captura de la comparativa con la línea base al Seguimiento exitoso (05) | Pablo Camino Pavón | 17/12/2026
+| Añadir la captura de la comparativa con la línea base al Seguimiento fallido (06) | Álvaro Hurtado Caballero | 17/12/2026
+| Comprobación final, crear el tag `v1.0-entrega-final` y subir el enlace a la plataforma docente | Ambos | 17/12/2026
+| Confirmar con el profesor el día de la defensa | Ambos | Antes de la defensa
+| Enviar la copia en PDF de la presentación por la plataforma docente | Ambos | Antes de la defensa
+|===

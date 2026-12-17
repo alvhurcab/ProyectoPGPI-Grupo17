@@ -193,7 +193,7 @@ Horas por paquete de trabajo y perfil:
 |===
 
 === Otros Costes (Licencias, Infraestructura, Dietas) y Total
-Detalle de licencias y servicios, que dan de alta a nombre del cliente y se incluyen en el precio, como establece la RFP:
+Detalle de licencias y servicios, que se dan de alta a nombre del cliente y se incluyen en el precio, como establece la RFP:
 
 [cols="3,2,1,1", options="header"]
 |===
