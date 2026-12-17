@@ -70,6 +70,18 @@ image::gantt-linea-base-openproject.png[Gantt de la línea base en OpenProject, 
 | **TOTAL ACUMULADO** | **61.530** | **62.170** | **+640 € (+1,0 %)**
 |===
 
+[NOTE]
+====
+*Medición en OpenProject y decisiones adoptadas (17/12/2026).* Las horas del escenario exitoso están imputadas en el proyecto `pgpi-2627-grupo17` hasta el hito H2 y las cifras de este informe se contrastan con el informe de costes de OpenProject. Para hacerlo posible se tomaron estas decisiones, cada una por una limitación de la instancia del curso:
+
+* *Tarifa media por persona en lugar de tarifa por perfil.* Valorar por perfil exige crear tipos de coste, y eso requiere ser administrador de la instancia, algo que ninguno de los dos somos (Administración devuelve el error 403). OpenProject admite una sola tarifa por persona y cada uno ejerce dos perfiles (Pablo, Jefe de Proyecto y Consultor Funcional; Álvaro, Arquitecto de Sistemas y Analista-Programador). Por eso se usó la tarifa media de cada persona, ponderada por sus horas reales: 55,13 €/h para Pablo (141 h a 60 € y 134 h a 50 €) y 43,20 €/h para Álvaro (158 h a 55 € y 583 h a 40 €). Ajustadas en céntimos a 55,15 € y 43,19 €, valoran el personal en 47.170,04 €, frente a los 47.170 € de la tabla: 0,04 € de diferencia por redondeo. Con la tarifa del perfil principal de cada uno (60 € y 40 €) habrían salido 46.140 €, 1.030 € menos, y el informe de OpenProject no habría coincidido con este documento.
+* *Informe de costes de OpenProject volcado a CSV.* El informe de Tiempo y costos, por paquete de trabajo y usuario, está en `recursos/hojas-calculo/informe-costes-exitoso.csv`: 1.016 h y 47.170,04 € de personal (Pablo, 275 h y 15.166,25 €; Álvaro, 741 h y 32.003,79 €). Se pasó a CSV porque la instancia solo ofrece exportar a XLS y el registro horario en PDF.
+* *El informe de costes de OpenProject recoge solo el personal.* La licencia de datos y el cloud (15.000 €) son costes unitarios, que también necesitan tipos de coste, y por eso figuran únicamente en la tabla anterior. El personal de OpenProject corresponde al coste real (AC) de 47.170 € del análisis de valor ganado.
+* *Sin comparativa Baseline.* La instancia no ofrece esta función, que es una extensión de pago (Enterprise). En su lugar, el informe se mide contra la línea base documentada en la Planificación Detallada: el Gantt cargado en OpenProject el 14/12/2026 y `recursos/hojas-calculo/linea-base-planificacion.csv`.
+* *Tipos de paquete de trabajo.* RFC-01 es de tipo Feature (OP#899) y ISS-01 e ISS-02 son de tipo Bug (OP#900 y OP#901), porque los tipos Change Request, Issue y Risk no existen en la instancia y crearlos también exige ser administrador.
+* *Horas simuladas.* Las horas se imputaron el 17/12/2026 con las fechas del periodo simulado, del 01/03/2027 al 21/05/2027, porque este escenario es una simulación.
+====
+
 *Análisis del valor ganado (solo personal):*
 
 [cols="3,1,3", options="header"]
@@ -91,7 +103,7 @@ La estimación de personal (90.984 €), más la licencia de datos (12.000 €),
 [cols="1,3,1,2,2", options="header"]
 |===
 | ID RFC | Título / Descripción | Prioridad | Impacto (Tiempo/Coste) | Estado
-| RFC-01 | Logotipo del medio y fecha en las imágenes exportadas: incluir el logotipo de Cancha Datos Media y la fecha de generación en los PNG de las comparativas (RF-11). Solicitada por Rubén Sandoval el 03/05/2027 y aprobada por el comité de cambios el 05/05/2027 | Baja | Sin impacto en hitos / +6 h / +240 €, absorbidos en el margen del 15 % | Aprobada e implementada
+| RFC-01 (OP#899) | Logotipo del medio y fecha en las imágenes exportadas: incluir el logotipo de Cancha Datos Media y la fecha de generación en los PNG de las comparativas (RF-11). Solicitada por Rubén Sandoval el 03/05/2027 y aprobada por el comité de cambios el 05/05/2027 | Baja | Sin impacto en hitos / +6 h / +240 €, absorbidos en el margen del 15 % | Aprobada e implementada
 |===
 
 === 5. Seguimiento de Riesgos
@@ -111,6 +123,6 @@ La estimación de personal (90.984 €), más la licencia de datos (12.000 €),
 [cols="1,3,2,2,2", options="header"]
 |===
 | ID | Descripción del Issue | Propietario | Acción de Resolución | Estado
-| ISS-01 | Las credenciales de la API del proveedor de datos llegan con 2 días de retraso respecto al inicio de la tarea 2.1 (identificado el 05/04/2027) | Laura Benítez (jefa de proyecto del cliente) | Alta urgente con el proveedor y avance con datos de muestra hasta el 07/04/2027 | Cerrado
-| ISS-02 | Fallo de la carga nocturna por un cambio de formato de fechas en la API del proveedor (identificado el 12/05/2027) | Analista-Programador | Adaptación del proceso de carga, reintento automático y aviso al proveedor, resuelto el 13/05/2027 | Cerrado
+| ISS-01 (OP#900) | Las credenciales de la API del proveedor de datos llegan con 2 días de retraso respecto al inicio de la tarea 2.1 (identificado el 05/04/2027) | Laura Benítez (jefa de proyecto del cliente) | Alta urgente con el proveedor y avance con datos de muestra hasta el 07/04/2027 | Cerrado
+| ISS-02 (OP#901) | Fallo de la carga nocturna por un cambio de formato de fechas en la API del proveedor (identificado el 12/05/2027) | Analista-Programador | Adaptación del proceso de carga, reintento automático y aviso al proveedor, resuelto el 13/05/2027 | Cerrado
 |===
