@@ -50,3 +50,4 @@ MathUp Lab es una aplicación web de estadísticas deportivas interactiva dirigi
 * link:actas/acta-2026-12-11.adoc[Acta del 11/12/2026: coordinación del Mandato y la RFP]
 * link:actas/acta-2026-12-12.adoc[Acta del 12/12/2026: reglas de la presentación y plan hasta la entrega]
 * link:actas/acta-2026-12-15.adoc[Acta del 15/12/2026: cierre de pendientes y preparación de la entrega]
+* link:actas/acta-2026-12-17.adoc[Acta del 17/12/2026: plan de OpenProject y entrega final]
