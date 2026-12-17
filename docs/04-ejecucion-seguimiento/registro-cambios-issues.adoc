@@ -12,7 +12,7 @@ Las solicitudes de cambio siguen el procedimiento de la Planificación Detallada
 [cols="1,3,1,2,2,2,1", options="header"]
 |===
 | Ref. | Título y Descripción | Urgencia / Prioridad | Solicitante y Fecha | Impacto (Tiempo / Esfuerzo / Coste) | Autorizador y Fecha | Estado
-| RFC-01 | Logotipo del medio y fecha en las imágenes exportadas: incluir el logotipo de Cancha Datos Media y la fecha de generación en las imágenes PNG de las comparativas (RF-11) | Baja | Rubén Sandoval - 03/05/2027 | Sin impacto en hitos / +6 h / +240 €, absorbidos en el margen del 15 % | Comité de cambios (Laura Benítez) - 05/05/2027 | Aprobado e implementado
+| RFC-01 (OP#899) | Logotipo del medio y fecha en las imágenes exportadas: incluir el logotipo de Cancha Datos Media y la fecha de generación en las imágenes PNG de las comparativas (RF-11) | Baja | Rubén Sandoval - 03/05/2027 | Sin impacto en hitos / +6 h / +240 €, absorbidos en el margen del 15 % | Comité de cambios (Laura Benítez) - 05/05/2027 | Aprobado e implementado
 |===
 
 === Escenario fallido (corte en H3)
@@ -30,8 +30,8 @@ Las solicitudes de cambio siguen el procedimiento de la Planificación Detallada
 [cols="1,3,2,1,2,3,2,1", options="header"]
 |===
 | ID | Descripción del Tema | Fecha Identif. | Impacto | Propietario | Acciones para Resolverlo | Fecha Límite | Estatus
-| ISS-01 | Las credenciales de la API del proveedor de datos llegan con 2 días de retraso respecto al inicio de la tarea 2.1 | 05/04/2027 | Medio | Laura Benítez (jefa de proyecto del cliente) | Alta urgente con el proveedor y avance con datos de muestra mientras tanto | 07/04/2027 | Cerrado
-| ISS-02 | Fallo de la carga nocturna por un cambio de formato de fechas en la API del proveedor | 12/05/2027 | Bajo | Analista-Programador | Adaptación del proceso de carga, reintento automático y aviso al proveedor | 13/05/2027 | Cerrado
+| ISS-01 (OP#900) | Las credenciales de la API del proveedor de datos llegan con 2 días de retraso respecto al inicio de la tarea 2.1 | 05/04/2027 | Medio | Laura Benítez (jefa de proyecto del cliente) | Alta urgente con el proveedor y avance con datos de muestra mientras tanto | 07/04/2027 | Cerrado
+| ISS-02 (OP#901) | Fallo de la carga nocturna por un cambio de formato de fechas en la API del proveedor | 12/05/2027 | Bajo | Analista-Programador | Adaptación del proceso de carga, reintento automático y aviso al proveedor | 13/05/2027 | Cerrado
 |===
 
 === Escenario fallido (corte en H3)
