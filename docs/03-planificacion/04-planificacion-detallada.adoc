@@ -191,6 +191,15 @@ Coste de personal por hito, base de la línea base de coste que se usará en los
 
 El total de 121.000 € coincide con la oferta de la Propuesta y queda por debajo del presupuesto máximo de licitación de 140.000 € de la RFP y del Mandato. La reserva de contingencia solo se consume con la aprobación de la Jefa de Proyecto del cliente.
 
+[NOTE]
+====
+*Presupuesto en OpenProject y decisiones adoptadas (17/12/2026).* El presupuesto n.º 10 del proyecto `pgpi-2627-grupo17` reproduce los 121.000 € de esta tabla: un importe base de 31.250 € (licencia de datos 12.000, cloud 6.000, formación 1.250, documentación 1.000 y contingencia 11.000) y cuatro líneas de costes laborales planeados que suman 89.750 € (Jefe de Proyecto 300 h, Consultor Funcional 200 h, Arquitecto de Sistemas 250 h y Analistas-Programadores 1.200 h). Se hizo así por estas razones:
+
+* *Importes de las líneas laborales introducidos a mano.* OpenProject calcula el coste laboral con la tarifa de cada persona, y no con la del perfil. Valorar por perfil exige crear tipos de coste, lo que requiere ser administrador de la instancia, y ninguno de los dos lo somos (Administración devuelve el error 403). Para que el presupuesto coincida con esta tabla, cada línea lleva el importe del perfil (18.000, 10.000, 13.750 y 48.000 €) y se asigna a la persona que ejerce ese perfil en el escenario exitoso.
+* *Licencia, cloud, formación, documentación y contingencia en el importe base.* Son costes unitarios, que también necesitan tipos de coste, así que se agrupan en un único importe base que se desglosa en la descripción del presupuesto.
+* *Los 48 paquetes de trabajo del proyecto están vinculados a este presupuesto*, como pide el procedimiento de la asignatura.
+====
+
 == Organización, Gestión de Implicados y Gestión del Cambio
 === Mapa de Implicados (Stakeholders)
 [cols="2,1,1,1,2,3", options="header"]
