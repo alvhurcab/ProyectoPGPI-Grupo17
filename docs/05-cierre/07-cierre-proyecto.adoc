@@ -1,68 +1,148 @@
-= Informe de Cierre del Proyecto: [Nombre del Proyecto]
-:author: [Jefe de Proyecto]
+= Informe de Cierre del Proyecto: MathUp Lab (PRJ-2026-17)
+:author: Álvaro Hurtado Caballero (Director Funcional) y Pablo Camino Pavón (Patrocinador), Grupo 17
 :revnumber: 1.0
-:revdate: {docdate}
+:revdate: 27/08/2027
 :toc:
 :sectnums:
 :icons: font
 
 == Parte I: Cierre Ordinario (Escenario Exitoso)
+Este apartado documenta el cierre del proyecto en el escenario exitoso, como continuación del Informe de Seguimiento con corte en H2. Las cifras son una simulación construida sobre la misma línea base de la Planificación Detallada (1.950 horas y 121.000 €), con los hitos H3 y H4 alcanzados en la fecha comprometida en la RFP. El sistema se puso en producción el 16/07/2027, al terminar la tarea 4.1, y el proyecto se cerró en H4, el 27/08/2027.
 
 === 1. Etapa 1: Entrega y Aceptación Formal
 ==== Verificación de Finalización y Pruebas
-* **Resumen de pruebas ejecutadas:** [Confirmación de superación de pruebas funcionales, de rendimiento, carga y aceptación con usuarios (UAT).]
-* **Acta de aceptación de entregables:** [Listado de todos los productos entregados y firmados por el cliente.]
+* **Resumen de pruebas ejecutadas:**
+** *Pruebas unitarias y de integración:* 548 pruebas automáticas superadas, con una cobertura del 86 % de la lógica de negocio (objetivo mínimo: 80 %). El 100 % de los cambios de código pasó por revisión de otra persona del equipo.
+** *Rendimiento y carga (tarea 3.4, del 16/06 al 23/06/2027):* con 500 usuarios concurrentes sobre el histórico completo, el percentil 95 de respuesta fue de 1,6 segundos, por debajo de los 2 segundos exigidos en la RFP. R-03 se cerró sin materializarse.
+** *Seguridad, privacidad y accesibilidad:* sin vulnerabilidades de severidad alta en la revisión OWASP Top 10, sin incumplimientos de WCAG 2.1 AA en la revisión automática y manual, y pagos delegados en la pasarela certificada PCI DSS, sin datos de tarjeta en la plataforma. Compatibilidad verificada en las dos últimas versiones de Chrome, Firefox, Safari y Edge, en escritorio y en móvil.
+** *Pruebas de aceptación con usuarios (tarea 3.5, del 24/06 al 06/07/2027):* superados el 100 % de los casos de prioridad Alta (64 de 64) y el 94 % de los de prioridad Media (85 de 90), frente al 90 % exigido. Los 5 casos de prioridad Media pendientes se corrigieron antes del despliegue. Participaron el Director Funcional, los dos analistas y tres redactores, con el calendario de asistencia que firmó la patrocinadora para controlar R-10. La encuesta de satisfacción dio una media de 4,3 sobre 5 (objetivo de OBJ-NEG-02: 4).
+** *Producción:* durante la estabilización (del 19/07 al 20/08/2027) la disponibilidad fue del 99,9 % (mínimo exigido: 99,5 % mensual), y la carga automática de datos se ejecutó a diario y tras cada jornada sin intervención manual en el 98 % de las ejecuciones.
+* **Acta de aceptación de entregables:** cada entregable se aceptó en su hito, y la patrocinadora firmó el acta de aceptación final el 27/08/2027.
+
+[cols="3,1,2,2", options="header"]
+|===
+| Entregable | Hito | Fecha de aceptación | Aceptado por
+| Documento de diseño funcional y técnico, y entornos cloud en la UE operativos | H1 | 02/04/2027 | Rubén Sandoval (director funcional)
+| MVP con RF-01, RF-03, RF-05, RF-06 y RF-10 en el entorno de pruebas | H2 | 21/05/2027 | Rubén Sandoval
+| Sistema completo con RF-01 a RF-13 y RFC-01, con el acta de pruebas de integración, rendimiento y UAT | H3 | 09/07/2027 | Rubén Sandoval y Laura Benítez (jefa de proyecto del cliente)
+| Sistema en producción | H4 | 16/07/2027 | Laura Benítez
+| Manuales de diseño, de operación y despliegue, de usuario y de administración | H4 | 23/07/2027 | Laura Benítez
+| Formación de usuarios clave y administradores | H4 | 26/07/2027 | Rubén Sandoval
+| Código fuente, modelo de datos, casos de prueba y accesos a los entornos y licencias, a nombre del cliente | H4 | 27/08/2027 | Laura Benítez
+| Acta de aceptación final y cierre del proyecto | H4 | 27/08/2027 | Marta Olivares (patrocinadora)
+|===
 
 ==== Índice de Documentación Entregada
-* **Documentación del Diseño del Sistema:** [Especificaciones, lógica de desarrollo, diagramas de arquitectura, juegos de pruebas y procedimientos manuales.]
-* **Documentación de Operaciones del Sistema:** [Requisitos de ejecución, secuencia de procesos, tiempos y distribución de resultados.]
-* **Documentación de Usuarios:** [Guías de entrada/validación de datos, interpretación de resultados y gestión de errores orientadas al periodo de adaptación.]
+La documentación es la que exige la RFP. Se entregó en la tarea 4.3 en el repositorio del cliente, en formato editable y en PDF, y es propiedad de Cancha Datos Media, S.A.
+
+* **Documentación del Diseño del Sistema:** documento de diseño funcional y técnico, actualizado con RFC-01. Incluye los requisitos RF-01 a RF-13 con su trazabilidad a los objetivos de negocio, la arquitectura de la plataforma y de los tres entornos, el modelo de datos de jugadores, equipos, partidos, temporadas y eventos, la integración con la API del proveedor de datos, el catálogo de casos de prueba con sus resultados y los procedimientos manuales de corrección de datos maestros.
+* **Documentación de Operaciones del Sistema:** manual de operación y despliegue. Describe los requisitos de ejecución de cada entorno, la secuencia de la carga diaria y tras cada jornada con sus horarios y reintentos, el despliegue de nuevas versiones, las copias de seguridad y su restauración, la monitorización de disponibilidad y tiempos de respuesta, y el procedimiento ante fallos de la carga o de la pasarela de pago.
+* **Documentación de Usuarios:** manual de usuario y manual de administración. El primero explica la consulta de estadísticas, los comparadores, la vista de partido, los filtros, la búsqueda, la exportación en PNG y CSV y la suscripción premium. El segundo explica la gestión de usuarios y roles, la revisión del estado de las cargas, la corrección de datos maestros y la publicación de contenidos y espacios publicitarios, con un apartado de errores frecuentes y cómo resolverlos para el periodo de adaptación.
 
 ==== Apoyo al Cliente y Plan de Mantenimiento
-* **Soporte post-implantación (Estabilización / Help Desk):** [Equipo asignado, canales de atención y duración del periodo de garantía/estabilización.]
-* **Plan de Mantenimiento:**
-  * *Mantenimiento del Sistema / HW / Comunicaciones:* [Tareas de tuning, actualizaciones y monitorización.]
-  * *Mantenimiento Correctivo:* [Flujo de resolución de defectos en producción y SLAs.]
-  * *Mantenimiento Adaptativo y Evolutivo (Perfectivo):* [Bolsa de horas o procedimiento para futuras mejoras fuera del alcance cerrado.]
+* **Soporte post-implantación (Estabilización / Help Desk):** la estabilización (tarea 4.4) duró del 19/07 al 20/08/2027, con el Arquitecto de Sistemas y un Analista-Programador dedicados a la atención de incidencias y el Jefe de Proyecto como responsable. El cliente comunica las incidencias en el canal de soporte acordado con Laura Benítez, y cada una se registra con su prioridad. En ese periodo se registraron 11 incidencias, ninguna crítica, todas resueltas dentro de los plazos de la Propuesta. Desde H4 rige la garantía de seis meses, hasta el 27/02/2028, que cubre la corrección de defectos sin coste adicional.
+* **Plan de Mantenimiento:** el cliente ha aceptado la oferta de mantenimiento anual de la Propuesta, de 18.150 € al año sin IVA, con efecto desde el fin de la garantía (28/02/2028). La licencia de datos (12.000 € al año) y los servicios cloud en producción son costes del cliente y no forman parte del mantenimiento.
+** *Mantenimiento del Sistema / HW / Comunicaciones:* monitorización continua de la disponibilidad y de los tiempos de respuesta, aplicación mensual de actualizaciones de seguridad y de dependencias, revisión trimestral del consumo y del coste del cloud, y ajuste de índices y agregados precalculados antes del inicio de cada temporada, cuando se cargan los nuevos equipos y jugadores.
+** *Mantenimiento Correctivo:* cada incidencia se registra, se clasifica, se corrige en el entorno de desarrollo, se prueba en preproducción y se despliega en producción. Plazos de la Propuesta: incidencias críticas (plataforma caída, carga de datos o pagos bloqueados) atendidas en 4 horas laborables y resueltas en 2 días laborables, e incidencias no críticas respondidas en 2 días y resueltas en 10 días laborables.
+** *Mantenimiento Adaptativo y Evolutivo (Perfectivo):* la cuota anual cubre las adaptaciones a cambios en la API o en el formato de datos del proveedor y en los navegadores soportados. Las funcionalidades nuevas fuera del alcance cerrado se tramitan como solicitudes de cambio, valoradas y presupuestadas aparte antes de aprobarse.
 
 === 2. Etapa 2: Evaluación del Proyecto y Gestión del Conocimiento
 ==== Balance Final (Objetivos, Alcance, Tiempo y Coste)
 [cols="2,2,2,2", options="header"]
 |===
 | Dimensión | Planificado (Línea Base) | Resultado Real | Cumplimiento
-| Alcance | [100% requisitos RFP] | [100% entregados] | Cumplido
-| Plazo | [X meses (Fecha fin)] | [Fecha real entrega] | Cumplido
-| Coste | [XX.XXX €] | [XX.XXX €] | Cumplido
-| Calidad | [SLAs y criterios UAT] | [Validado por cliente] | Cumplido
+| Alcance | RF-01 a RF-13 de la RFP | 13 requisitos entregados y aceptados en la UAT, más RFC-01 aprobada por el comité de cambios | Cumplido
+| Plazo | H1 02/04/2027, H2 21/05/2027, H3 09/07/2027 y H4 27/08/2027 | Los cuatro hitos en la fecha planificada, con el sistema en producción desde el 16/07/2027 | Cumplido
+| Esfuerzo | 1.950 horas | 1.977 horas (+27 horas, +1,4 %), absorbidas en el margen del 15 % de capacidad | Cumplido
+| Coste | 121.000 € (110.000 € más 11.000 € de contingencia), con un máximo de 140.000 € en el Mandato | 111.120 € (8,2 % por debajo de la línea base), con 1.120 € consumidos de la contingencia (10,2 %) | Cumplido
+| Calidad | 100 % de casos Alta y 90 % de casos Media en la UAT, 2 segundos en el percentil 95 con 500 usuarios, 99,5 % de disponibilidad y WCAG 2.1 AA | 100 % y 94 % en la UAT, 1,6 segundos, 99,9 % de disponibilidad en la estabilización y sin incumplimientos de accesibilidad | Cumplido
 |===
 
+El coste real se compone de 90.870 € de personal (89.750 € previstos), 18.000 € de licencia de datos y cloud, y 2.250 € de formación y documentación. Los 1.120 € de más corresponden a las 15 horas de RFC-01, ISS-01 e ISS-02 hasta H2, recogidas en el Informe de Seguimiento, y a 12 horas de sesiones adicionales de la UAT para adaptarse al calendario de vacaciones de los usuarios clave (R-10).
+
+Los objetivos del proyecto del Mandato se han cumplido:
+
+* *OBJ-PRJ-01:* sistema en producción el 16/07/2027 y proyecto cerrado el 27/08/2027, sin superar el presupuesto.
+* *OBJ-PRJ-02:* modelo de datos de la liga española con carga automática diaria y tras cada jornada desde H2, sin incidencias abiertas.
+* *OBJ-PRJ-03:* comparación de jugadores y equipos, análisis de partidos con xG y mapas de tiros, pases y posesiones, y filtros por competición, equipo, jugador y temporada, aceptados en la UAT.
+* *OBJ-PRJ-04:* formación impartida al 100 % de los usuarios clave y administradores, y los cuatro manuales entregados y aceptados.
+
+Los objetivos de negocio (OBJ-NEG-01 a OBJ-NEG-04) solo se pueden medir con el sistema en uso, y se evalúan en el plan de seguimiento post-implantación de la Etapa 3.
+
 ==== Evaluación de la Actuación del Equipo y Lecciones Aprendidas
-* **Valoración del equipo:** [Desempeño por roles, colaboración y áreas de mejora.]
+* **Valoración del equipo:**
+** *Jefe de Proyecto:* entregó todos los informes quincenales, aplicó el procedimiento de cambios sin excepciones (ningún cambio se implementó sin una RFC aprobada) y escaló a tiempo las dependencias externas, como el alta de las credenciales de la API (ISS-01).
+** *Consultor Funcional:* coordinó la toma de requisitos y la UAT con el equipo editorial y ejerció la función de Responsable de Calidad con los indicadores al día en cada informe.
+** *Arquitecto de Sistemas:* resolvió el rendimiento desde el diseño, con agregados precalculados y caché, y fue el cuello de botella en las tareas 1.4 y 1.5. Para próximos proyectos conviene repartir antes parte de ese conocimiento con los Analistas-Programadores.
+** *Analistas-Programadores:* mantuvieron la cobertura de pruebas por encima del objetivo y la revisión de todo el código, y corrigieron los defectos de la demostración del MVP antes de llegar a la UAT.
+** *Colaboración con el cliente:* el Director Funcional dedicó una media de más de 4 horas semanales, como fija el Mandato, y los analistas pasaron de una actitud opositora a defender la herramienta tras participar en los requisitos, el MVP y la UAT. La carga máxima del equipo fue del 84 %, sin superar el 85 % de dedicación diaria de la planificación.
 * **Lecciones aprendidas (Base de Datos de Conocimiento):**
-  * *Qué funcionó bien (Asegurar éxitos):* [Ej. Uso de prototipos tempranos redujo la resistencia al cambio.]
-  * *Qué debe evitarse en futuros proyectos:* [Ej. Dependencia crítica de un único interlocutor en el área de sistemas.]
+** *Qué funcionó bien (Asegurar éxitos):*
+*** Enseñar pronto el prototipo y validar un MVP en H2 redujo la resistencia de los analistas (R-02) y adelantó la detección de defectos.
+*** Medir el rendimiento con el volumen real de datos ya en el MVP permitió llegar a la tarea 3.4 sin sorpresas (R-03).
+*** El procedimiento de cambios funcionó: RFC-01 se valoró en 3 días laborables, se decidió en el comité y no afectó a los hitos.
+*** Trabajar con datos de muestra mientras llegaban las credenciales de la API (ISS-01) evitó que el retraso afectara a H2.
+** *Qué debe evitarse en futuros proyectos:*
+*** Detectar tarde la coincidencia de la UAT con las vacaciones de julio: R-10 se añadió en el informe de H2. El calendario de disponibilidad de los usuarios clave debe pedirse en la planificación inicial.
+*** Pedir el alta de licencias y credenciales externas el mismo día en que empieza la tarea que las necesita. Hay que solicitarlas con al menos dos semanas de antelación.
+*** Depender de que el proveedor de datos avise de los cambios de formato (ISS-02). Conviene añadir pruebas automáticas del formato de la API que se ejecuten antes de cada carga.
 
 === 3. Etapa 3: Plan de Seguimiento Post-Implantación (3-6 meses)
-[Indicadores para evaluar el éxito real del proyecto tras su puesta en marcha:]
+El seguimiento lo coordina Laura Benítez, jefa de proyecto del cliente, que presenta un informe a la patrocinadora a los tres meses (16/10/2027) y a los seis meses (16/01/2028) de la puesta en producción. Durante la garantía, el proveedor aporta los datos técnicos de la monitorización. Los indicadores parten de los objetivos de negocio del Mandato:
 
-* **Resultados de Negocio:** [Medición de ahorros de costes tangibles, incremento de ingresos, ROI/VAN real vs. estimado e intangibles.]
-* **Resultados Operativos:** [Mejoras en eficacia y eficiencia de los procesos departamentales.]
+* **Resultados de Negocio:**
+** *Suscripción premium (OBJ-NEG-04):* objetivo de 1.200 suscriptores de pago a los doce meses del lanzamiento. Como referencia intermedia, 300 a los tres meses y 600 a los seis meses. Si a los seis meses no se llega a 450, se revisan con marketing el precio y los contenidos premium.
+** *Publicidad (OBJ-NEG-04):* objetivo de 20.000 € anuales de ingresos adicionales, es decir, unos 5.000 € por trimestre en los espacios publicitarios de las vistas de estadísticas.
+** *Ahorro y retorno:* el ahorro de horas de los analistas se estimó en 32.000 € al año. Con la inversión real de 111.120 € y el mantenimiento de 18.150 € al año, el beneficio neto anual previsto es de 105.850 € y la inversión se recuperaría en unos 13 meses, dentro de los 18 de OBJ-NEG-04. El retorno se recalcula a los seis meses con los ingresos y ahorros reales.
+* **Resultados Operativos:**
+** *Trabajo manual de la redacción (OBJ-NEG-03):* reducción de al menos un 70 % del tiempo dedicado a recopilar y preparar estadísticas, medida a los tres meses con los registros de dedicación de los dos analistas, comparados con los de antes del proyecto.
+** *Carga de datos:* al menos el 98 % de las cargas completadas sin intervención manual, y los datos de cada jornada publicados antes de 12 horas después del último partido.
 * **Resultados de Aceptación (Gestión del Cambio):**
-  * *Indicadores objetivos:* [% de usuarios activos, % de procesos tramitados por el nuevo sistema.]
-  * *Indicadores subjetivos:* [Encuestas de satisfacción y preferencia respecto al sistema anterior.]
-* **Resultados Técnicos:** [Tiempos de respuesta bajo carga real, estabilidad y escalabilidad.]
+** *Indicadores objetivos:* al menos el 90 % de las comparativas y gráficos de los artículos del medio generados con MathUp Lab a los tres meses, los dos analistas usando la plataforma a diario, y unos 5.000 usuarios registrados a los tres meses y 10.000 a los seis meses, en línea con los 20.000 estimados para el primer año en la RFP.
+** *Indicadores subjetivos:* encuesta a los lectores y al equipo editorial a los tres y a los seis meses, con el objetivo de mantener al menos 4 sobre 5 (OBJ-NEG-02), y una pregunta a la redacción sobre si prefiere la plataforma al método anterior de webs y hojas de cálculo.
+* **Resultados Técnicos:** percentil 95 de respuesta inferior a 2 segundos con la carga real, revisado sobre todo en los picos de las jornadas del fin de semana; disponibilidad de al menos el 99,5 % mensual; incidencias críticas resueltas en los plazos del mantenimiento; y crecimiento de los datos y del coste del cloud dentro de lo previsto al iniciar la temporada 2028/29.
 
 ---
 
 == Parte II: Protocolo de Cierre Abrupto (Análisis del Escenario Fallido)
-[Este apartado documenta cómo se ejecutaría la detención controlada del proyecto en caso de aprobarse la Opción B del Informe de Seguimiento Fallido:]
+Este apartado documenta cómo se ejecutaría la detención controlada del proyecto si el comité de dirección del 13/07/2027 aprueba la Opción B del Informe de Seguimiento Fallido. Las cifras proceden de ese informe y del Registro Vivo de RFC e Issues.
 
 === 1. Causas Justificativas de la Cancelación
-* [Desviación inasumible de coste (+48%) y plazo.]
-* [Pérdida de alineamiento estratégico / cambio de prioridades del patrocinador.]
+* **Desviación inasumible de coste:** el coste real es de 116.450 € frente a 90.810 € previstos a esa fecha (+28,2 %). La estimación a la conclusión es de 158.930 €, un 31,3 % por encima de la línea base de 121.000 € y 18.930 € por encima del máximo de 140.000 € que autorizó el Mandato. La reserva de contingencia de 11.000 € está agotada.
+* **Desviación inasumible de plazo:** H3 no se ha superado el 09/07/2027 y, con la tendencia actual, se alcanzaría el 13/08/2027 y H4 el 01/10/2027, 25 días laborables tarde.
+* **Pérdida de alineamiento estratégico:** el sistema no estaría en producción al inicio de la temporada 2027/28, a mediados de agosto, y el periodo de retorno superaría los 18 meses de OBJ-NEG-04. Las dos condiciones que justificaban el proyecto en el Mandato ya no se cumplen.
+* **Problemas técnicos y de calidad sin solución acotada:** el percentil 95 de respuesta es de 6,4 segundos frente a los 2 exigidos (ISS-06) y ha fallado el 41 % de los casos de prueba de prioridad Alta en la UAT (ISS-08). Con un CPI de 0,67, el esfuerzo de corregirlos es incierto y puede seguir creciendo.
+* **Criterio de decisión:** se decide sobre lo que queda por gastar y por obtener, no sobre lo ya invertido. El rescate (Opción A) costaría unos 39.000 € más y terminaría el 01/10/2027. El cierre (Opción B) cuesta unos 3.000 € y deja el coste final en unos 119.450 €.
 
 === 2. Ejecución del Plan de Salida
-* **Designación del Champion de salida:** [Responsable con autoridad para gestionar la cancelación y mitigar resistencias políticas.]
-* **Desmovilización ordenada de recursos:** [Reasignación del equipo técnico y cierre de contratos con terceros.]
-* **Inventario de activos recuperables:** [Código, análisis o licencias reutilizables en otros proyectos de la organización.]
-* **Lecciones aprendidas del fracaso:** [Análisis sin culpabilizar (poniendo los hechos sobre la mesa) para mejorar la estimación y el control en futuros proyectos.]
+* **Designación del Champion de salida:** Marta Olivares, patrocinadora, tiene la autoridad para decidir y comunicar la cancelación. Laura Benítez coordina el cierre por parte del cliente y el Jefe de Proyecto del proveedor ejecuta el plan. Las resistencias previsibles se gestionan con comunicación directa y sin culpabilizar: el Director Funcional, que impulsó el proyecto, recibe antes que nadie el inventario de lo que se conserva, y el equipo, tras cinco semanas de horas extra, conoce el plan y su reasignación antes del 15/07/2027.
+* **Calendario del plan de salida:**
+
+[cols="4,2,2", options="header"]
+|===
+| Acción | Responsable | Fecha
+| Acta de decisión del comité y comunicación al equipo, al proveedor de datos y al proveedor de cloud | Marta Olivares y Jefe de Proyecto | 13/07/2027 y 14/07/2027
+| Congelar el desarrollo y cerrar las RFC abiertas (RFC-05 queda rechazada) | Jefe de Proyecto | 14/07/2027
+| Notificar la terminación de los contratos de licencia de datos y de cloud, y negociar el periodo no consumido | Laura Benítez y Jefe de Proyecto | 14/07/2027 al 16/07/2027
+| Inventario y traspaso al cliente del código, el modelo de datos, la documentación y el MVP validado en H2 | Arquitecto de Sistemas | 15/07/2027 al 21/07/2027
+| Reasignación del equipo a otros proyectos del proveedor | Jefe de Proyecto | 19/07/2027 al 21/07/2027
+| Firma del acta de cierre abrupto y liquidación del contrato | Marta Olivares y Jefe de Proyecto | 22/07/2027
+| Copia final y retirada de los entornos cloud | Arquitecto de Sistemas | 23/07/2027
+|===
+
+* **Desmovilización ordenada de recursos:** el Arquitecto de Sistemas, el Consultor Funcional y los tres Analistas-Programadores se reasignan a otros proyectos del proveedor una vez entregado el traspaso, y el Jefe de Proyecto permanece hasta la firma del acta de cierre. Las horas extra de las últimas cinco semanas se compensan con descanso. Se cierran los contratos de licencia de datos y de cloud, sin renovación automática. El cierre cuesta unos 3.000 €: unas 58 horas, de ellas 20 del Jefe de Proyecto, 16 del Arquitecto y 22 de los Analistas-Programadores.
+* **Inventario de activos recuperables:** se entregan al cliente, en un repositorio con licencia de uso a su favor, el código del MVP validado en H2 y los avances de la fase 3 (comparador de equipos y panel de administración, cerca del 80-90 %), el modelo de datos y la carga automática desde el proveedor (RF-10), la capa de abstracción de datos, el diseño funcional y el prototipo, la documentación de requisitos y arquitectura, y los casos de prueba. El cliente puede relanzar el proyecto más adelante partiendo de estos activos y de la licencia de datos, que está a su nombre.
+* **Liquidación y cierre administrativo:** los hitos H1 y H2 ya están facturados (24.200 € y 36.300 €). La liquidación del trabajo de la fase 3 y de los costes de cierre se acuerda entre la patrocinadora y el proveedor, tomando como referencia las horas realmente trabajadas, y se recoge en el acta de cierre.
+* **Lecciones aprendidas del fracaso:** el análisis se centra en los hechos y no busca culpables, para mejorar la estimación y el control en futuros proyectos.
+
+[cols="3,3", options="header"]
+|===
+| Qué ocurrió | Qué hacer en futuros proyectos
+| Cambios sin control: RFC-02 se aprobó con 160 horas y costó 220, y RFC-04 (120 horas) se implementó sin autorización | Valorar cada RFC con el Arquitecto de Sistemas antes de aprobarla y no implementar nada sin una RFC aprobada, aunque lo pida el cliente en una demostración
+| La licencia de datos se dio de alta el 26/04/2027, tres semanas tarde (ISS-03) | Convertir el alta de las licencias en un hito previo al inicio de la tarea que depende de ellas, con seguimiento semanal y escalado a la patrocinadora
+| El Director Funcional dedicó una media de 1,5 horas semanales frente a las 4 comprometidas (ISS-07) | Fijar la dedicación del cliente como obligación del contrato, con escalado a la patrocinadora si baja dos semanas seguidas
+| El rendimiento se detectó tarde, el 24/06/2027 (ISS-06) | Probar la carga con el volumen real de datos ya en el MVP de H2, y no solo en las pruebas de H3
+| Defectos detectados en las pruebas finales y no en cada entrega (ISS-08) | Exigir revisión por pares y casos de prueba en cada entrega, y corregir los defectos de prioridad Alta antes del hito siguiente
+| Retrasos acumulados desde H1 (+5 días) y H2 (+10 días) sin una decisión del comité | Fijar un punto de decisión en H2: si el SPI baja de 0,9 o el coste se desvía más del 5 %, el comité decide entre replanificar y cerrar
+| La baja de un Analista-Programador (ISS-05) frenó al equipo dos semanas | Mantener documentación continua y conocimiento compartido entre analistas, como prevé R-05
+|===
