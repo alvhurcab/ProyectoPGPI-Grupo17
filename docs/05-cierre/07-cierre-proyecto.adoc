@@ -60,6 +60,16 @@ La documentación es la que exige la RFP. Se entregó en la tarea 4.3 en el repo
 
 El coste real se compone de 90.870 € de personal (89.750 € previstos), 18.000 € de licencia de datos y cloud, y 2.250 € de formación y documentación. Los 1.120 € de más corresponden a las 15 horas de RFC-01, ISS-01 e ISS-02 hasta H2, recogidas en el Informe de Seguimiento, y a 12 horas de sesiones adicionales de la UAT para adaptarse al calendario de vacaciones de los usuarios clave (R-10).
 
+[NOTE]
+====
+*Cierre en OpenProject y decisiones adoptadas (18/12/2026).* En el proyecto `pgpi-2627-grupo17` se han imputado las horas de las fases 3 y 4 y se han cerrado todos los paquetes de trabajo: tareas, hitos, requisitos RF-01 a RF-13, RFC-01, ISS-01 e ISS-02. El resumen final de horas estimadas frente a reales y de coste presupuestado frente a real por paquete de trabajo está en `recursos/hojas-calculo/informe-cierre-exitoso.csv`: 1.977 h frente a 1.950 h y 90.869,39 € de personal frente a 89.750 €. Se tomaron estas decisiones:
+
+* *Tarifa media por persona en dos tramos.* Como en el Informe de Seguimiento, cada persona tiene una tarifa media porque valorar por perfil exige tipos de coste, que requieren ser administrador de la instancia (error 403). La media del corte en H2 (Pablo 55,15 €/h y Álvaro 43,19 €/h) no vale para las fases 3 y 4, que tienen otra mezcla de perfiles, así que se añadió una segunda tarifa válida desde el 22/05/2027: 57,09 €/h para Pablo (Jefe de Proyecto y Consultor Funcional, 227 h) y 41,88 €/h para Álvaro (Arquitecto de Sistemas y Analista-Programador, 734 h). Así el informe de H2 sigue marcando 47.170,04 € y el total queda en 90.869,39 €, a 0,61 € de los 90.870 € de la tabla por el redondeo de las tarifas. Por la misma razón, el coste real de cada paquete puede diferir en unos euros del que da la tarifa de cada perfil; el total coincide.
+* *Horas imputadas igual que las planificadas.* Cada tarea de las fases 3 y 4 lleva las horas de la línea base, salvo la 3.5, con las 12 horas de sesiones adicionales de la UAT (R-10). Cada imputación indica en el comentario las horas de cada perfil. Las horas se imputaron el 18/12/2026 con las fechas del periodo simulado.
+* *Proyecto marcado como finalizado y no archivado.* La guía de uso de OpenProject pide archivar el proyecto, pero archivarlo lo deja inaccesible a los miembros, incluido el profesor, que tiene que poder revisarlo. Por eso su estado se ha puesto como «Terminado».
+* *Solo coste de personal.* Como en el Informe de Seguimiento, la licencia de datos, el cloud, la formación y la documentación son costes unitarios que también necesitan tipos de coste, y figuran solo en esta tabla.
+====
+
 Los objetivos del proyecto del Mandato se han cumplido:
 
 * *OBJ-PRJ-01:* sistema en producción el 16/07/2027 y proyecto cerrado el 27/08/2027, sin superar el presupuesto.
