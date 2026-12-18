@@ -49,6 +49,7 @@ MathUp Lab es una aplicación web de estadísticas deportivas interactiva dirigi
 * link:recursos/hojas-calculo/informe-costes-exitoso.csv[Informe de costes de OpenProject del escenario exitoso (CSV)]
 * link:recursos/openproject/gantt-seguimiento-fallido.png[Gantt de OpenProject del escenario de crisis, con H3 y H4 desplazados]
 * link:recursos/hojas-calculo/informe-costes-fallido.csv[Informe de costes de OpenProject del escenario de crisis (CSV)]
+* link:recursos/hojas-calculo/informe-cierre-exitoso.csv[Resumen final de OpenProject del escenario exitoso: horas y costes estimados frente a reales (CSV)]
 * link:recursos/hojas-calculo/linea-base-planificacion.csv[Línea base de la planificación (CSV)]
 * link:actas/acta-YYYY-MM-DD.adoc[Plantilla de Actas de Reunión]
 

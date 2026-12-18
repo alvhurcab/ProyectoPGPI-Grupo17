@@ -51,7 +51,7 @@ El comité de dirección debe decidir ahora entre un plan de rescate y el cierre
 
 Vista de Gantt del proyecto de crisis en OpenProject (`pgpi-2627-grupo17-crisis`), con las fechas reales de H1 y H2 y la previsión de H3 y H4. El retraso se introdujo alargando solo las tareas donde se produjo: 1.6 (firma del diseño, +5 días), 2.1 (integración con datos reales, +5 días más), 3.4 (rendimiento, ISS-06, +10 días) y 3.5 (defectos de la UAT, ISS-08, +5 días). El resto de fechas se desplaza en cascada por las relaciones de precedencia de la Planificación, y la gestión del proyecto se alarga hasta H4. H3 está bloqueado por ISS-06 (OP#976), ISS-08 (OP#978) y el riesgo R-03 (OP#979):
 
-image::gantt-seguimiento-fallido.png[Gantt del proyecto de crisis en OpenProject con H3 y H4 desplazados, width=800]
+image::gantt-seguimiento-fallido.png[Gantt del proyecto de crisis en OpenProject con H3 y H4 desplazados, width=100%]
 
 === 2. Seguimiento de Actividades y Problemas de Calidad
 * **Estado actual:**
