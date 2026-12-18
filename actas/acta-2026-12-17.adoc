@@ -16,7 +16,7 @@
 == Acuerdos y Decisiones Tomadas
 * **Estado del acta del 15/12/2026:** la entrega prevista para el 16/12/2026 no se ha hecho. Las PR del Cierre (#14) y de la presentación (#15) están aprobadas y pendientes de merge, y la PR de ajustes finales (#16) está pendiente de aprobación. No se ha escrito al profesor sobre la fecha de la defensa.
 * **Defensa:** el 11/12/2026, en una conversación en persona con el grupo en la universidad, el profesor indicó que la defensa será en enero. El día exacto está por confirmar.
-* **Entrega final:** antes de entregar se completa el trabajo de OpenProject que pide el documento del profesor sobre su uso (relaciones de precedencia, responsables, requisitos, presupuesto, horas imputadas, escenario de crisis y capturas de la comparativa con la línea base). La entrega se hace hoy, 17/12/2026, al terminar ese trabajo. El tag `v1.0-entrega-final` se crea al final, cuando todo esté mergeado en `main`.
+* **Entrega final:** antes de entregar se completa el trabajo de OpenProject que pide el documento del profesor sobre su uso (relaciones de precedencia, responsables, requisitos, presupuesto, horas imputadas, escenario de crisis y capturas de la comparativa con la línea base). La entrega se hace el 18/12/2026, al terminar ese trabajo. El tag `v1.0-entrega-final` se crea al final, cuando todo esté mergeado en `main`.
 * **Plan de OpenProject:**
 ** Álvaro: relaciones de precedencia entre tareas e hitos según la Planificación, responsable y asignado de cada paquete de trabajo, requisitos RF-01 a RF-13 como paquetes de trabajo enlazados a sus tareas, captura nueva del Gantt y copia del proyecto como `pgpi-2627-grupo17-crisis` para el escenario fallido.
 ** Pablo: presupuesto de 121.000 € y tarifas de los perfiles, y escenario exitoso (horas de H1 y H2, RFC-01, ISS-01 e ISS-02).
@@ -37,7 +37,7 @@
 | Imputar horas, cada uno con su usuario | Ambos | 17/12/2026
 | Añadir la captura de la comparativa con la línea base al Seguimiento exitoso (05) | Pablo Camino Pavón | 17/12/2026
 | Añadir la captura de la comparativa con la línea base al Seguimiento fallido (06) | Álvaro Hurtado Caballero | 17/12/2026
-| Comprobación final, crear el tag `v1.0-entrega-final` y subir el enlace a la plataforma docente | Ambos | 17/12/2026
+| Comprobación final, crear el tag `v1.0-entrega-final` y subir el enlace a la plataforma docente | Ambos | 18/12/2026
 | Confirmar con el profesor el día de la defensa | Ambos | Antes de la defensa
 | Enviar la copia en PDF de la presentación por la plataforma docente | Ambos | Antes de la defensa
 |===
@@ -51,3 +51,4 @@ Al ejecutar el plan en OpenProject, el grupo cambió estos puntos del acuerdo an
 * **Tipos de paquete Feature y Bug.** Las RFC se registran como Feature y los issues y riesgos como Bug. Motivo: los tipos Change Request, Issue y Risk no existen en la instancia y crearlos exige ser administrador.
 * **Informe de costes en CSV.** Motivo: la instancia solo exporta a XLS y el registro horario en PDF.
 * **Presupuestos con importe base.** Los presupuestos n.º 10 y n.º 11 reproducen los 121.000 € con un importe base de 31.250 € y cuatro líneas laborales. Motivo: la licencia, el cloud, la formación, la documentación y la contingencia son costes unitarios, y también necesitan tipos de coste.
+* **Entrega el 18/12/2026 y no el 17/12/2026.** Las tareas del plan con fecha límite 17/12/2026 terminaron el 18/12/2026. Motivo: el escenario de crisis (horas, informe de costes, Gantt y notas del Seguimiento fallido) y la revisión de su PR se cerraron la mañana del 18/12/2026, y la entrega y el tag se hacen cuando todo está en `main`.
