@@ -5,6 +5,7 @@
 :toc:
 :sectnums:
 :icons: font
+:imagesdir: ../../recursos/openproject
 
 [cols="1,3"]
 |===
@@ -48,9 +49,13 @@ El comité de dirección debe decidir ahora entre un plan de rescate y el cierre
 | H4 | Puesta en producción y cierre | 27/08/2027 | 01/10/2027 (+25d) | En riesgo
 |===
 
+Vista de Gantt del proyecto de crisis en OpenProject (`pgpi-2627-grupo17-crisis`), con las fechas reales de H1 y H2 y la previsión de H3 y H4. El retraso se introdujo alargando solo las tareas donde se produjo: 1.6 (firma del diseño, +5 días), 2.1 (integración con datos reales, +5 días más), 3.4 (rendimiento, ISS-06, +10 días) y 3.5 (defectos de la UAT, ISS-08, +5 días). El resto de fechas se desplaza en cascada por las relaciones de precedencia de la Planificación, y la gestión del proyecto se alarga hasta H4. H3 está bloqueado por ISS-06 (OP#976), ISS-08 (OP#978) y el riesgo R-03 (OP#979):
+
+image::gantt-seguimiento-fallido.png[Gantt del proyecto de crisis en OpenProject con H3 y H4 desplazados, width=800]
+
 === 2. Seguimiento de Actividades y Problemas de Calidad
 * **Estado actual:**
-** Avance de las tareas de la fase 3 frente a lo planificado para el 09/07/2027: comparador de equipos, pases y posesiones (3.1) al 90 %; cuentas, roles, suscripción premium y publicidad (3.2) al 70 %; panel de administración y exportación (3.3) al 80 %; pruebas de integración y rendimiento (3.4) al 50 %; UAT (3.5) al 20 %; aceptación en pruebas (3.6) sin empezar.
+** Avance de las tareas de la fase 3 frente a lo planificado para el 09/07/2027: comparador de equipos, pases y posesiones (3.1) al 90 %; cuentas, roles, suscripción premium y publicidad (3.2) al 70 %; panel de administración y exportación (3.3) al 80 %; pruebas de integración y rendimiento (3.4) al 50 %; UAT (3.5) al 20 %; aceptación en pruebas (3.6) solo con la preparación de la aceptación (10 h).
 ** En la UAT han fallado 26 de los 64 casos de prioridad Alta (41 %) y 19 de los 90 casos de prioridad Media (se supera el 79 %, frente al 90 % exigido). Hay 146 defectos abiertos, 38 de ellos de prioridad Alta.
 ** La mayoría de los defectos se ha detectado en las pruebas finales y no en las revisiones de cada entrega. Corregirlos en esta fase cuesta varias veces más que haberlos evitado en el diseño o en el desarrollo (curva de Boehm). Una parte procede de los cambios de RFC-04, que se implementaron sin diseño ni casos de prueba.
 ** La productividad del equipo ha bajado por la baja de un Analista-Programador el 04/06/2027 y las dos semanas de aprendizaje de su sustituto (ISS-05). El equipo ha hecho horas extra durante cinco semanas, y el Arquitecto de Sistemas, que ya era un cuello de botella en la planificación, supera su carga máxima desde junio.
@@ -68,6 +73,19 @@ El comité de dirección debe decidir ahora entre un plan de rescate y el cierre
 |===
 
 La reserva de contingencia de 11.000 € se ha consumido por completo para cubrir parte de esta desviación, y quedan 14.640 € de sobrecoste sin cobertura.
+
+[NOTE]
+====
+*Medición en OpenProject y decisiones adoptadas (17/12/2026).* Este escenario se registró en una copia del proyecto, `pgpi-2627-grupo17-crisis`, para no alterar el escenario exitoso. Las horas están imputadas hasta el corte del 09/07/2027 y el presupuesto n.º 11 de esa copia marca 97.950 € de personal gastados, la misma cifra que la tabla anterior. Para hacerlo posible se tomaron estas decisiones, cada una por una limitación de la instancia del curso:
+
+* *Tarifa media por persona en lugar de tarifa por perfil.* Valorar por perfil exige crear tipos de coste, y eso requiere ser administrador de la instancia, algo que ninguno de los dos somos (Administración devuelve el error 403). Se usó una tarifa media por persona, ponderada por sus horas reales: 55,65 €/h para Álvaro (280 h de Jefe de Proyecto y 240 h de Consultor Funcional) y 42,60 €/h para Pablo (290 h de Arquitecto de Sistemas y 1.330 h de Analista-Programador). Con ellas el personal suma exactamente 97.950 €: 520 h y 28.938 € de Álvaro, y 1.620 h y 69.012 € de Pablo.
+* *Roles intercambiados respecto al escenario exitoso.* En este informe el Jefe de Proyecto es Álvaro, así que es él quien imputa las horas de Jefe de Proyecto y Consultor Funcional y figura como responsable de los paquetes. En el escenario exitoso es al revés.
+* *Informe de costes de OpenProject volcado a CSV.* El informe de Tiempo y costos, por paquete de trabajo y usuario, está en `recursos/hojas-calculo/informe-costes-fallido.csv`: 2.140 h y 97.950 € de personal. Se pasó a CSV porque la instancia solo ofrece exportar a XLS y el registro horario en PDF. Al valorar con la tarifa media, el coste de cada paquete puede diferir en unos euros del que da la tarifa de cada perfil; por ejemplo, RFC-02 sale por 9.894 € en OpenProject frente a los 9.900 € del apartado 4. El total coincide.
+* *El informe de costes de OpenProject recoge solo el personal.* La licencia de datos, el cloud y el entorno de pruebas de carga (18.500 €) son costes unitarios, que también necesitan tipos de coste, y por eso figuran únicamente en la tabla anterior.
+* *Sin comparativa Baseline.* La instancia no ofrece esta función: el botón «Referencia» del Gantt indica «Disponible a partir del Plan Enterprise Basic». Por eso el desplazamiento se muestra con el Gantt del apartado 1 frente a la línea base documentada en la Planificación Detallada (el Gantt cargado en OpenProject y `recursos/hojas-calculo/linea-base-planificacion.csv`).
+* *Tipos de paquete de trabajo.* RFC-02 a RFC-05 son de tipo Feature (OP#980 a OP#983) y los issues ISS-03 a ISS-08 y el riesgo R-03 son de tipo Bug (OP#973 a OP#979), porque los tipos Change Request, Issue y Risk no existen en la instancia y crearlos también exige ser administrador. ISS-06, ISS-08 y R-03 tienen una relación «bloquea» sobre H3 (OP#947).
+* *Horas simuladas.* Las horas se imputaron el 17/12/2026 con las fechas del periodo simulado, del 01/03/2027 al 09/07/2027, porque este escenario es una simulación.
+====
 
 *Análisis del valor ganado (solo personal):*
 
@@ -96,7 +114,7 @@ La reserva de contingencia de 11.000 € se ha consumido por completo para cubri
 * **Riesgos materializados:** siete de los nueve riesgos del plan se han convertido en problemas reales.
 ** *R-01 (licencia y API del proveedor de datos):* alta el 26/04/2027, tres semanas tarde (ISS-03).
 ** *R-02 (resistencia de los analistas):* han faltado a las sesiones de la UAT y siguen preparando las estadísticas en sus hojas de cálculo (ISS-07).
-** *R-03 (rendimiento):* 6,4 segundos en el percentil 95 frente a los 2 exigidos (ISS-06).
+** *R-03 (rendimiento, OP#979):* 6,4 segundos en el percentil 95 frente a los 2 exigidos (ISS-06). Bloquea H3.
 ** *R-04 (retrasos del cliente en las validaciones):* firma del diseño con 5 días de retraso y validación del MVP con 10.
 ** *R-05 (sobrecarga o ausencia de personal):* baja de un Analista-Programador y sobrecarga del Arquitecto (ISS-05).
 ** *R-06 (cambios de alcance sin control):* RFC-02 infravalorada y RFC-04 sin autorización.
@@ -112,10 +130,10 @@ La reserva de contingencia de 11.000 € se ha consumido por completo para cubri
 [cols="1,3,2,2,2", options="header"]
 |===
 | ID | Descripción del Issue | Propietario | Impacto | Estado
-| ISS-04 | El xG falta en el 8 % de los partidos de las temporadas 2022/23 y 2023/24 del proveedor de datos | Arquitecto de Sistemas | Comparadores y vista de partido incompletos en el histórico | Abierto
-| ISS-06 | El percentil 95 de respuesta es de 6,4 segundos con 500 usuarios concurrentes (objetivo: 2 segundos) | Arquitecto de Sistemas | Bloquea las pruebas de H3 | Abierto (Crítico)
-| ISS-07 | Los usuarios clave de la redacción no están disponibles para la UAT | Rubén Sandoval (director funcional) | Impide completar la UAT de H3 | Abierto
-| ISS-08 | Ha fallado el 41 % de los casos de prueba de prioridad Alta en la UAT | Consultor Funcional (responsable de calidad) | Bloquea la aceptación de H3 | Abierto (Crítico)
+| ISS-04 (OP#974) | El xG falta en el 8 % de los partidos de las temporadas 2022/23 y 2023/24 del proveedor de datos | Arquitecto de Sistemas | Comparadores y vista de partido incompletos en el histórico | Abierto
+| ISS-06 (OP#976) | El percentil 95 de respuesta es de 6,4 segundos con 500 usuarios concurrentes (objetivo: 2 segundos) | Arquitecto de Sistemas | Bloquea las pruebas de H3 | Abierto (Crítico)
+| ISS-07 (OP#977) | Los usuarios clave de la redacción no están disponibles para la UAT | Rubén Sandoval (director funcional) | Impide completar la UAT de H3 | Abierto
+| ISS-08 (OP#978) | Ha fallado el 41 % de los casos de prueba de prioridad Alta en la UAT | Consultor Funcional (responsable de calidad) | Bloquea la aceptación de H3 | Abierto (Crítico)
 |===
 
 == Propuesta de Decisión al Comité de Dirección (Replanificación vs. Cierre Abrupto)
